@@ -1,0 +1,803 @@
+{
+    "chunks": [
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 0.0,
+            "end": 5.96,
+            "text": " Hey, what's going on everybody? How's it going? In this video, I wanted to talk to you about virtual ENB"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 6.48,
+            "end": 8.16,
+            "text": " So what is virtual ENB?"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 8.64,
+            "end": 11.040000000000001,
+            "text": " virtual ENB is a way that you can"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 11.96,
+            "end": 16.44,
+            "text": " Separate different Python environments for different projects"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 16.68,
+            "end": 18.68,
+            "text": " So why would you want to do something like this?"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 18.96,
+            "end": 20.76,
+            "text": " For example, say that you have"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 21.76,
+            "end": 25.26,
+            "text": " multiple projects and they all rely on a"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 25.5,
+            "end": 30.3,
+            "text": " On a single package say it's flask or Django or something like that"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 31.1,
+            "end": 37.260000000000005,
+            "text": " Each one of these projects may be using a different version of Django or a different version of flask"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 38.38,
+            "end": 42.540000000000006,
+            "text": " Now if you go and upgrade that package and your global"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 43.18000000000001,
+            "end": 47.18000000000001,
+            "text": " Sides packages then it could break a couple of your websites"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 47.58,
+            "end": 49.58,
+            "text": " That might not be what you want to do"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 50.14,
+            "end": 55.58,
+            "text": " It would be better if each of those projects had an isolated environment where they had"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 56.06,
+            "end": 59.42,
+            "text": " Only the dependencies and the packages that they need and"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 59.98,
+            "end": 64.7,
+            "text": " The specific versions that they needed and that's what virtual ENB allows us to do it"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 64.7,
+            "end": 67.66,
+            "text": " It allows us to make those different Python environments"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 68.3,
+            "end": 71.34,
+            "text": " So let's go ahead and get started and I'll kind of show you how this works"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 71.98,
+            "end": 76.62,
+            "text": " Now already have virtual ENV and stalled on my machine if you don't have it installed on your machine"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 76.62,
+            "end": 78.62,
+            "text": " Just do a pip install virtual ENV"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 79.74,
+            "end": 86.14,
+            "text": " Now the first thing I'm going to do here is I'm going to do a pip list and you can see in my global site packages"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 86.14,
+            "end": 90.38,
+            "text": " I have all these different packages all at a specific version"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 91.66,
+            "end": 95.42,
+            "text": " Now let's use virtual ENV to make a few different Python environments"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 95.66,
+            "end": 98.46,
+            "text": " First I like to make a directory"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 99.25999999999999,
+            "end": 104.78,
+            "text": " That is called environments to keep all these in one place and I'll go ahead and"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 105.74,
+            "end": 107.74,
+            "text": " CD to that directory"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 107.82,
+            "end": 111.89999999999999,
+            "text": " Now if I do an LS here you can see that this directory is currently empty"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 112.53999999999999,
+            "end": 119.25999999999999,
+            "text": " So to make our first virtual environment let's just type in virtual ENV and I'm just going to call this one"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 119.74,
+            "end": 123.33999999999999,
+            "text": " Project one underscore ENV hit enter"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 124.46,
+            "end": 129.5,
+            "text": " And you can see what this said here is that it was it went ahead and installed setup tools and pip for you"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 130.06,
+            "end": 135.66,
+            "text": " So as soon as you go into that environment then you can use those to start installing packages"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 136.29999999999998,
+            "end": 145.5,
+            "text": " So in order to activate this this new Python environment I have to do as type in source and then the name of the environment"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 145.5,
+            "end": 150.7,
+            "text": " We chose project one underscore ENV then go into bin and then"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 151.57999999999998,
+            "end": 159.18,
+            "text": " Activate hit enter and now we're in our new Python environment the way that you can tell this is it will now"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 160.14000000000001,
+            "end": 166.54000000000002,
+            "text": " Add this to your prompt even in when I clear out my prompt it still says project one ENV here at the top and"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 166.94,
+            "end": 172.38,
+            "text": " That's one indicator that we are currently in that environment we can also type in"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 173.02,
+            "end": 181.5,
+            "text": " Which Python and if we type in which Python you can see that the path to the Python that we're using is within our"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 181.66,
+            "end": 188.46,
+            "text": " Environment and project one ENV slash bin slash Python. I can do the same thing with pip and"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 188.7,
+            "end": 196.62,
+            "text": " You can see that the pip that we're using is inside of our project one environment so now if I do a tip list here"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 199.26,
+            "end": 201.26,
+            "text": " Then you can see we only have"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 201.74,
+            "end": 204.22,
+            "text": " Pip and setup tools we don't have all those"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 204.94,
+            "end": 210.14,
+            "text": " Global pack site packages that were listed earlier whenever we were outside of this environment"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 210.85999999999999,
+            "end": 214.85999999999999,
+            "text": " So let's go ahead and install a few packages into"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 215.66,
+            "end": 222.14,
+            "text": " This new Python environment so there we have numpy installed and now I'll go ahead and install"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 222.54,
+            "end": 229.57999999999998,
+            "text": " Pytz and let me install one more just so that we have a few packages to work with I'll do psutill"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 231.73999999999998,
+            "end": 236.06,
+            "text": " So now let's go ahead and do a pip list and you can see all the"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 236.94,
+            "end": 240.94,
+            "text": " Packages that was just installed in this environment now let's say I wanted to"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 242.7,
+            "end": 249.02,
+            "text": " Export all these packages and their version numbers to use in another project with that I can just do"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 249.42000000000002,
+            "end": 251.1,
+            "text": " Pip freeze and"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 251.66,
+            "end": 257.18,
+            "text": " Let's do this tag tag local here and what this does is you can also"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 257.9,
+            "end": 260.62,
+            "text": " Use your global site packages within a"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 261.74,
+            "end": 263.74,
+            "text": " virtual Python environment"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 264.22,
+            "end": 269.82,
+            "text": " We didn't choose to do that but if we had then we would have all those global site packages available to us"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 269.82,
+            "end": 276.14,
+            "text": " If you do a get freeze local then what that does is it takes only the local dependencies"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 277.02,
+            "end": 279.74,
+            "text": " That you had in your Python environment"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 280.06,
+            "end": 282.3,
+            "text": " Let's go ahead and output this to a"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 282.94,
+            "end": 284.94,
+            "text": " Requirements dot txt file"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 286.06,
+            "end": 291.1,
+            "text": " And let me do an LLS to make sure we got that if we do a cat on the requirements file"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 291.42,
+            "end": 298.14000000000004,
+            "text": " You can see that we have all of our packages and version numbers there and now say that you wanted to get out of your"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 298.54,
+            "end": 307.34000000000003,
+            "text": " Python environment you want to go back to being in the global environment all you have to do to get out of your virtual environment is to type in"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 308.06,
+            "end": 315.82000000000005,
+            "text": " Deactivate and now you can see that our prompt no longer shows up if I type in which Python"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 316.3,
+            "end": 320.62,
+            "text": " Then this is the python that I'm using in my global environment"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 321.26000000000005,
+            "end": 323.26000000000005,
+            "text": " Also if I do a"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 323.82000000000005,
+            "end": 328.54,
+            "text": " Pip list then you can see that it goes back to all my global site packages"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 329.34000000000003,
+            "end": 331.74,
+            "text": " So now you can see if I do an LLS here"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 332.06,
+            "end": 336.14000000000004,
+            "text": " We still have this project one environment what if I wanted to get rid of that all together?"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 336.14000000000004,
+            "end": 341.66,
+            "text": " I just wanted to play around and a Python environment for a little while to test something out and"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 341.98,
+            "end": 346.70000000000005,
+            "text": " Now I want to get rid of it. Well, we already deactivated it and after you deactivate it"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 347.26,
+            "end": 354.3,
+            "text": " All you have to do is delete it so I can just do an Rm RF type in project one environment there"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 354.62,
+            "end": 357.02,
+            "text": " If I do an LLS then it's gone and"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 357.42,
+            "end": 360.21999999999997,
+            "text": " That's it. That's all it takes to get rid of"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 361.26,
+            "end": 363.26,
+            "text": " a virtual environment"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 363.26,
+            "end": 366.3,
+            "text": " So now we still have this requirements dot txt file here"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 366.78,
+            "end": 368.78,
+            "text": " Let's go ahead and make a"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 368.78,
+            "end": 370.78,
+            "text": " Another virtual environment"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 370.78,
+            "end": 373.41999999999996,
+            "text": " But instead of just typing in the project name here"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 373.74,
+            "end": 380.78000000000003,
+            "text": " Let's do a pack p and what we can do here is we can specify a specific version of"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 381.66,
+            "end": 386.78000000000003,
+            "text": " Python to you so let's do user bin and I'll do python"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 387.74,
+            "end": 389.74,
+            "text": " 2.6"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 389.74,
+            "end": 396.70000000000005,
+            "text": " and it looks like I did that path wrong. Let me go back here and put that in and that should do it"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 397.58000000000004,
+            "end": 401.18,
+            "text": " Oh, sorry about that and that time I forgot to do the project name"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 401.82,
+            "end": 409.1,
+            "text": " So anyways, yeah, we have so we can specify the version of python that we want to use and now I have to put in a project name here"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 409.1,
+            "end": 412.86,
+            "text": " So I'll just call this pie 2 6 underscore e and v"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 415.18,
+            "end": 416.94,
+            "text": " So now if I do an LLS"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 417.34000000000003,
+            "end": 423.82,
+            "text": " You can see that we have our pie 2 6 underscore e and v and just like before we can do source"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 425.1,
+            "end": 429.42,
+            "text": " And the name of our environment bin and activate"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 431.18,
+            "end": 439.66,
+            "text": " And now you can see that our prompt has changed and we have this pie 2 6 underscore e and v up here and princies"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 440.06,
+            "end": 445.58,
+            "text": " If I do which python then you can see that we are currently in this"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 446.3,
+            "end": 449.66,
+            "text": " Python environment if I do a python"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 450.38,
+            "end": 451.98,
+            "text": " dash dash version"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 451.98,
+            "end": 454.38,
+            "text": " Then now you can see that we are in fact"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 455.1,
+            "end": 457.82,
+            "text": " Using this python 2.6.9"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 458.54,
+            "end": 460.54,
+            "text": " So with that requirements"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 461.42,
+            "end": 466.94,
+            "text": " dot text file that we had earlier if we want to install those packages within"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 468.06,
+            "end": 471.58,
+            "text": " This virtual environment we can just do a pip install tag r"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 472.86,
+            "end": 477.26,
+            "text": " Then requirements dot txt and it should go out and grab all of those force"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 478.21999999999997,
+            "end": 482.94,
+            "text": " And now you can see if I do a pip list after those are installed"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 483.18,
+            "end": 487.74,
+            "text": " Then you can see that we have all of our packages here and all of the correct versions"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 488.7,
+            "end": 491.9,
+            "text": " So at this point you could begin working on your project"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 492.86,
+            "end": 499.42,
+            "text": " In whatever environment that you want and as soon as you are done working on that project or you want to switch projects"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 499.65999999999997,
+            "end": 505.26,
+            "text": " You can just go to deactivate and now you can see that our prompt has disappeared and we're back"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 505.9,
+            "end": 510.46,
+            "text": " Using our global installation of python and all of our global packages"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 511.34,
+            "end": 514.62,
+            "text": " I do want to point one thing out that I probably should have pointed out earlier"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 515.18,
+            "end": 519.66,
+            "text": " If I do it an L.S. here our pie 2 6 underscore e and v"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 520.62,
+            "end": 525.5,
+            "text": " What these these virtual environments they are there meant to be environments for"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 526.62,
+            "end": 530.86,
+            "text": " Your dependencies and your packages and things like that for your project"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 530.86,
+            "end": 536.0600000000001,
+            "text": " But they're not actually for your project files you wouldn't want to go in and start"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 536.78,
+            "end": 539.82,
+            "text": " building your project files within your"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 540.62,
+            "end": 543.98,
+            "text": " Within your virtual environment because you know you want to be able to"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 545.26,
+            "end": 552.0600000000001,
+            "text": " Pass these along and throw them away whenever you want so you don't want to have all of your project files in these virtual environments"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 552.54,
+            "end": 555.58,
+            "text": " They're really just intended to separate out"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 556.3000000000001,
+            "end": 561.34,
+            "text": " The packages dependencies and the versions that you're going to use from project project"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 562.14,
+            "end": 567.9000000000001,
+            "text": " So with that said that pretty much touches on the basics of virtual environments and python"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 568.7800000000001,
+            "end": 574.46,
+            "text": " You know if you have any questions or if I left anything out feel free to ask in the comments section below"
+        },
+        {
+            "number": 14,
+            "title": " virtualenv and why you should use virtual environments",
+            "start": 575.4200000000001,
+            "end": 579.74,
+            "text": " You sure to subscribe for future tips and tutorials and thank you guys for watching"
+        }
+    ],
+    "text": " Hey, what's going on everybody? How's it going? In this video, I wanted to talk to you about virtual ENB So what is virtual ENB? virtual ENB is a way that you can Separate different Python environments for different projects So why would you want to do something like this? For example, say that you have multiple projects and they all rely on a On a single package say it's flask or Django or something like that Each one of these projects may be using a different version of Django or a different version of flask Now if you go and upgrade that package and your global Sides packages then it could break a couple of your websites That might not be what you want to do It would be better if each of those projects had an isolated environment where they had Only the dependencies and the packages that they need and The specific versions that they needed and that's what virtual ENB allows us to do it It allows us to make those different Python environments So let's go ahead and get started and I'll kind of show you how this works Now already have virtual ENV and stalled on my machine if you don't have it installed on your machine Just do a pip install virtual ENV Now the first thing I'm going to do here is I'm going to do a pip list and you can see in my global site packages I have all these different packages all at a specific version Now let's use virtual ENV to make a few different Python environments First I like to make a directory That is called environments to keep all these in one place and I'll go ahead and CD to that directory Now if I do an LS here you can see that this directory is currently empty So to make our first virtual environment let's just type in virtual ENV and I'm just going to call this one Project one underscore ENV hit enter And you can see what this said here is that it was it went ahead and installed setup tools and pip for you So as soon as you go into that environment then you can use those to start installing packages So in order to activate this this new Python environment I have to do as type in source and then the name of the environment We chose project one underscore ENV then go into bin and then Activate hit enter and now we're in our new Python environment the way that you can tell this is it will now Add this to your prompt even in when I clear out my prompt it still says project one ENV here at the top and That's one indicator that we are currently in that environment we can also type in Which Python and if we type in which Python you can see that the path to the Python that we're using is within our Environment and project one ENV slash bin slash Python. I can do the same thing with pip and You can see that the pip that we're using is inside of our project one environment so now if I do a tip list here Then you can see we only have Pip and setup tools we don't have all those Global pack site packages that were listed earlier whenever we were outside of this environment So let's go ahead and install a few packages into This new Python environment so there we have numpy installed and now I'll go ahead and install Pytz and let me install one more just so that we have a few packages to work with I'll do psutill So now let's go ahead and do a pip list and you can see all the Packages that was just installed in this environment now let's say I wanted to Export all these packages and their version numbers to use in another project with that I can just do Pip freeze and Let's do this tag tag local here and what this does is you can also Use your global site packages within a virtual Python environment We didn't choose to do that but if we had then we would have all those global site packages available to us If you do a get freeze local then what that does is it takes only the local dependencies That you had in your Python environment Let's go ahead and output this to a Requirements dot txt file And let me do an LLS to make sure we got that if we do a cat on the requirements file You can see that we have all of our packages and version numbers there and now say that you wanted to get out of your Python environment you want to go back to being in the global environment all you have to do to get out of your virtual environment is to type in Deactivate and now you can see that our prompt no longer shows up if I type in which Python Then this is the python that I'm using in my global environment Also if I do a Pip list then you can see that it goes back to all my global site packages So now you can see if I do an LLS here We still have this project one environment what if I wanted to get rid of that all together? I just wanted to play around and a Python environment for a little while to test something out and Now I want to get rid of it. Well, we already deactivated it and after you deactivate it All you have to do is delete it so I can just do an Rm RF type in project one environment there If I do an LLS then it's gone and That's it. That's all it takes to get rid of a virtual environment So now we still have this requirements dot txt file here Let's go ahead and make a Another virtual environment But instead of just typing in the project name here Let's do a pack p and what we can do here is we can specify a specific version of Python to you so let's do user bin and I'll do python 2.6 and it looks like I did that path wrong. Let me go back here and put that in and that should do it Oh, sorry about that and that time I forgot to do the project name So anyways, yeah, we have so we can specify the version of python that we want to use and now I have to put in a project name here So I'll just call this pie 2 6 underscore e and v So now if I do an LLS You can see that we have our pie 2 6 underscore e and v and just like before we can do source And the name of our environment bin and activate And now you can see that our prompt has changed and we have this pie 2 6 underscore e and v up here and princies If I do which python then you can see that we are currently in this Python environment if I do a python dash dash version Then now you can see that we are in fact Using this python 2.6.9 So with that requirements dot text file that we had earlier if we want to install those packages within This virtual environment we can just do a pip install tag r Then requirements dot txt and it should go out and grab all of those force And now you can see if I do a pip list after those are installed Then you can see that we have all of our packages here and all of the correct versions So at this point you could begin working on your project In whatever environment that you want and as soon as you are done working on that project or you want to switch projects You can just go to deactivate and now you can see that our prompt has disappeared and we're back Using our global installation of python and all of our global packages I do want to point one thing out that I probably should have pointed out earlier If I do it an L.S. here our pie 2 6 underscore e and v What these these virtual environments they are there meant to be environments for Your dependencies and your packages and things like that for your project But they're not actually for your project files you wouldn't want to go in and start building your project files within your Within your virtual environment because you know you want to be able to Pass these along and throw them away whenever you want so you don't want to have all of your project files in these virtual environments They're really just intended to separate out The packages dependencies and the versions that you're going to use from project project So with that said that pretty much touches on the basics of virtual environments and python You know if you have any questions or if I left anything out feel free to ask in the comments section below You sure to subscribe for future tips and tutorials and thank you guys for watching"
+}

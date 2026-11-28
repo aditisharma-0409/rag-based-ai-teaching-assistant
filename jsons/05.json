@@ -1,0 +1,1510 @@
+{
+    "chunks": [
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 0.0,
+            "end": 1.68,
+            "text": " Hey there, how's it going everybody?"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 1.68,
+            "end": 3.72,
+            "text": " And this video will be learning about dictionaries"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 3.72,
+            "end": 5.64,
+            "text": " and how we can work with them and Python."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 5.64,
+            "end": 8.36,
+            "text": " So dictionaries allow us to work with key value pairs."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 8.36,
+            "end": 10.44,
+            "text": " And if you're coming from another programming language,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 10.44,
+            "end": 12.200000000000001,
+            "text": " then you may have heard these called hash maps"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 12.200000000000001,
+            "end": 13.76,
+            "text": " or associative arrays."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 13.76,
+            "end": 16.56,
+            "text": " So when I say that we'll be working with key value pairs,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 16.56,
+            "end": 20.32,
+            "text": " these are two linked values where the key is a unique identifier"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 20.32,
+            "end": 21.88,
+            "text": " where we can find our data."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 21.88,
+            "end": 23.72,
+            "text": " And the value is that data."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 23.72,
+            "end": 25.2,
+            "text": " So we can actually think of that almost"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 25.2,
+            "end": 27.32,
+            "text": " like a real physical dictionary,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 27.32,
+            "end": 29.12,
+            "text": " where we look up word definitions."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 29.12,
+            "end": 30.32,
+            "text": " So in that example,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 30.32,
+            "end": 32.6,
+            "text": " each word that we look up would be the key"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 32.6,
+            "end": 35.24,
+            "text": " and the definition of that word would be the value."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 35.24,
+            "end": 37.64,
+            "text": " So let's go ahead and take a look at some examples."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 37.64,
+            "end": 40.0,
+            "text": " So let's say that we wanted to represent a student"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 40.0,
+            "end": 41.400000000000006,
+            "text": " using a dictionary."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 41.400000000000006,
+            "end": 44.28,
+            "text": " So to do this, we could just create a student variable"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 44.28,
+            "end": 47.0,
+            "text": " and set this equal to these curly braces."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 47.0,
+            "end": 48.92,
+            "text": " And that's how we start our dictionary."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 48.92,
+            "end": 52.28,
+            "text": " Now within our curly braces here, we will first put in our key."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 52.28,
+            "end": 55.52,
+            "text": " So let's say that we want a key of name."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 55.52,
+            "end": 58.52,
+            "text": " Now we're going to put in a colon to separate our key"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 58.52,
+            "end": 59.56,
+            "text": " from our value."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 59.56,
+            "end": 62.32,
+            "text": " And for the name here, we'll just start off with John."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 62.32,
+            "end": 64.08,
+            "text": " And now let's add some more keys and values."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 64.08,
+            "end": 65.96000000000001,
+            "text": " And to separate these keys and values,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 65.96000000000001,
+            "end": 67.60000000000001,
+            "text": " we're going to put in a comma."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 67.60000000000001,
+            "end": 73.36,
+            "text": " So next, let's put in a key of age and a value of 25."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 73.36,
+            "end": 76.88,
+            "text": " And lastly, we'll put in a key of courses."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 76.88,
+            "end": 80.84,
+            "text": " And for this value, we'll pass in a list of courses here."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 80.84,
+            "end": 83.76,
+            "text": " So we'll say math and compsci."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 83.76,
+            "end": 87.56,
+            "text": " So now let's print out our student and see how that looks."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 87.56,
+            "end": 90.72,
+            "text": " So if we save that and run it, then we can see that it prints out"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 90.72,
+            "end": 92.64,
+            "text": " all of our keys and values."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 92.64,
+            "end": 96.32000000000001,
+            "text": " Now let's just get a value of one key."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 96.32000000000001,
+            "end": 100.08,
+            "text": " So to do this, we can add square brackets after our dictionary."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 100.08,
+            "end": 102.68,
+            "text": " And then specify the key that we want to access."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 102.68,
+            "end": 104.52000000000001,
+            "text": " So I can put in square brackets here."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 104.52000000000001,
+            "end": 106.80000000000001,
+            "text": " And let's say that we want to access the name"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 106.80000000000001,
+            "end": 108.28,
+            "text": " of that student dictionary."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 108.28,
+            "end": 111.12,
+            "text": " So I'll just pass in the name key and run that."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 111.12,
+            "end": 114.44,
+            "text": " And we can see that that gave us that value of that name key."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 114.44,
+            "end": 118.84,
+            "text": " Now if I wanted the courses instead, then I could just pass in that"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 118.84,
+            "end": 120.12,
+            "text": " courses for the key."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 120.12,
+            "end": 123.2,
+            "text": " And if I run that, then you can see that we got this list of math"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 123.2,
+            "end": 124.24,
+            "text": " and compsci."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 124.24,
+            "end": 127.12,
+            "text": " So we can see that these values in our dictionary can be just"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 127.12,
+            "end": 128.2,
+            "text": " about anything."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 128.2,
+            "end": 130.28,
+            "text": " Our name is a string."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 130.28,
+            "end": 132.12,
+            "text": " Our age is an integer."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 132.12,
+            "end": 134.44,
+            "text": " And the courses are a list."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 134.44,
+            "end": 137.28,
+            "text": " Now all of our keys are currently strings."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 137.28,
+            "end": 140.04,
+            "text": " But they can actually be any immutable data type."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 140.04,
+            "end": 142.68,
+            "text": " So usually, these will either be strings or integers."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 142.68,
+            "end": 145.36,
+            "text": " But there are a few more data types that they can be as well."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 145.36,
+            "end": 148.68,
+            "text": " So for example, instead of name as our key here,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 148.68,
+            "end": 151.52,
+            "text": " if for some reason, we wanted this to be an integer."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 151.52,
+            "end": 153.28,
+            "text": " So I'll just pass in one."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 153.28,
+            "end": 155.20000000000002,
+            "text": " So a one is a valid key."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 155.20000000000002,
+            "end": 158.6,
+            "text": " And now if I access that key of one and run that,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 158.6,
+            "end": 160.8,
+            "text": " and you can see that that gave us John."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 160.8,
+            "end": 165.16,
+            "text": " But I'm going to set that back to be a string for now"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 165.16,
+            "end": 166.72,
+            "text": " and keep that as name."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 166.72,
+            "end": 170.08,
+            "text": " So what happens if we try to access a key that doesn't exist?"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 170.08,
+            "end": 171.92000000000002,
+            "text": " So for example, I'll try to access"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 171.92,
+            "end": 174.48,
+            "text": " a key of phone for a phone number."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 174.48,
+            "end": 177.76,
+            "text": " So if we run this, then we can see that we get a key error"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 177.76,
+            "end": 180.44,
+            "text": " because that phone key doesn't exist."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 180.44,
+            "end": 183.2,
+            "text": " Now throwing an error when a key doesn't exist"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 183.2,
+            "end": 185.11999999999998,
+            "text": " might not always be what we want."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 185.11999999999998,
+            "end": 187.72,
+            "text": " So sometimes we might just want to return none"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 187.72,
+            "end": 189.2,
+            "text": " or a default value."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 189.2,
+            "end": 192.56,
+            "text": " So to do this, we can use the dictionaries get method."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 192.56,
+            "end": 196.35999999999999,
+            "text": " So instead of accessing this key this way,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 196.35999999999999,
+            "end": 201.2,
+            "text": " if we were instead to say dot get and use the get method."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 201.2,
+            "end": 202.92,
+            "text": " So let's just go ahead and get the name"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 202.92,
+            "end": 205.16,
+            "text": " since we know that that key already exists."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 205.16,
+            "end": 207.76,
+            "text": " So if I run that, then we could see that that works just"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 207.76,
+            "end": 210.35999999999999,
+            "text": " like four and gave us the value of John."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 210.35999999999999,
+            "end": 212.92,
+            "text": " But if I try to access a key that doesn't exist,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 212.92,
+            "end": 215.35999999999999,
+            "text": " so we'll try to access that phone key again."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 215.35999999999999,
+            "end": 218.51999999999998,
+            "text": " If I save that and run it, then by default,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 218.51999999999998,
+            "end": 221.67999999999998,
+            "text": " this get method returns none instead of an error."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 221.67999999999998,
+            "end": 224.0,
+            "text": " And we can also specify a default value"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 224.0,
+            "end": 225.64,
+            "text": " for keys that don't exist."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 225.64,
+            "end": 228.23999999999998,
+            "text": " So to do this, we can just pass the default value"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 228.23999999999998,
+            "end": 230.39999999999998,
+            "text": " that we want as a second argument"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 230.4,
+            "end": 231.64000000000001,
+            "text": " to just get method."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 231.64000000000001,
+            "end": 233.28,
+            "text": " So I'll just put in a comma here,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 233.28,
+            "end": 237.0,
+            "text": " and we'll put in a string that just says not found."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 237.0,
+            "end": 238.72,
+            "text": " So if I save that and run it,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 238.72,
+            "end": 240.76,
+            "text": " now we can see that for keys that don't exist,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 240.76,
+            "end": 242.84,
+            "text": " it returns not found."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 242.84,
+            "end": 245.52,
+            "text": " Okay, so let's look at how we can add a new entry"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 245.52,
+            "end": 246.6,
+            "text": " to our dictionary."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 246.6,
+            "end": 249.0,
+            "text": " So let's say that we wanted to add that phone number"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 249.0,
+            "end": 250.4,
+            "text": " to our student dictionary."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 250.4,
+            "end": 253.4,
+            "text": " And we'll set this just above our print statement here."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 253.4,
+            "end": 256.76,
+            "text": " So to do this, it's just as easy as saying student."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 256.76,
+            "end": 259.76,
+            "text": " And then we will set the key that we want to set."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 259.76,
+            "end": 262.36,
+            "text": " And set this equal to, and we'll just set this equal to"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 262.36,
+            "end": 265.88,
+            "text": " a string of 5, 5, 5, 5, 5, 5, 5, 5."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 265.88,
+            "end": 268.0,
+            "text": " And if I save that and run it,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 268.0,
+            "end": 269.92,
+            "text": " then we can see that it found that value of the phone key"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 269.92,
+            "end": 271.64,
+            "text": " when we ran our print statement."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 271.64,
+            "end": 276.2,
+            "text": " Now if a key already exists, if we set its value like this,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 276.2,
+            "end": 278.68,
+            "text": " then it will update the value of that key."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 278.68,
+            "end": 281.36,
+            "text": " So for example, if right below this,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 281.36,
+            "end": 286.15999999999997,
+            "text": " I was to say student and name is equal to,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 286.15999999999997,
+            "end": 288.71999999999997,
+            "text": " and we'll just pass in Jane."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 288.72,
+            "end": 291.12,
+            "text": " If I save that and then print out,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 291.12,
+            "end": 292.68,
+            "text": " I'll comment out that for now."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 292.68,
+            "end": 295.48,
+            "text": " If I print out our entire student variable,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 296.64000000000004,
+            "end": 299.24,
+            "text": " then we can see down here that the value for name"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 299.24,
+            "end": 302.04,
+            "text": " was updated when we assigned it to Jane."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 302.04,
+            "end": 305.52000000000004,
+            "text": " Now we can also update values using the update method."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 305.52000000000004,
+            "end": 306.96000000000004,
+            "text": " Now this is especially useful"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 306.96000000000004,
+            "end": 310.04,
+            "text": " when we want to update multiple values at a time."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 310.04,
+            "end": 313.96000000000004,
+            "text": " So for example, let's say that we wanted to add this phone number,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 313.96000000000004,
+            "end": 317.36,
+            "text": " update this name and also update the age as well."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 317.36,
+            "end": 319.68,
+            "text": " So to do this all in one shot,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 319.68,
+            "end": 322.32,
+            "text": " we could say student.update."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 322.32,
+            "end": 325.28000000000003,
+            "text": " And this takes in a dictionary as an argument."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 325.28000000000003,
+            "end": 326.92,
+            "text": " And the dictionary is just everything"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 326.92,
+            "end": 329.0,
+            "text": " that we either want to add or update."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 329.0,
+            "end": 332.6,
+            "text": " So we can say that we want to update that name to Jane."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 332.6,
+            "end": 337.0,
+            "text": " And we will update the age to, let's say, 26."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 337.0,
+            "end": 340.04,
+            "text": " And we also want to add this phone key."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 340.04,
+            "end": 343.0,
+            "text": " And that phone key will just set as what we had for,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 343.0,
+            "end": 344.76,
+            "text": " 5, 5, 5, 5, 5, 5, 5."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 344.76,
+            "end": 346.72,
+            "text": " Now if I save that and run it,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 346.72,
+            "end": 350.12,
+            "text": " then we can see that just by running this one statement,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 350.12,
+            "end": 352.6,
+            "text": " we updated the name to Jane."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 352.6,
+            "end": 354.48,
+            "text": " The age is now 26."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 354.48,
+            "end": 357.16,
+            "text": " And it has this new key of phone number."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 357.16,
+            "end": 359.8,
+            "text": " Okay, so now let's say that we wanted to delete"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 359.8,
+            "end": 361.84000000000003,
+            "text": " a specific key and its value."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 361.84000000000003,
+            "end": 365.68,
+            "text": " Now one way that we can do this is by using the Dell Keyword"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 365.68,
+            "end": 367.20000000000005,
+            "text": " which stands for Delete."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 367.20000000000005,
+            "end": 370.52000000000004,
+            "text": " So let me just remove these updates here."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 370.52000000000004,
+            "end": 374.48,
+            "text": " And then we can say, so let's say that we wanted to delete"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 374.48,
+            "end": 375.64000000000004,
+            "text": " the student's age."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 375.64,
+            "end": 379.24,
+            "text": " So it's easy as just saying Dell, student age."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 379.24,
+            "end": 382.2,
+            "text": " And now if we run this, then we can see that now"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 382.2,
+            "end": 384.52,
+            "text": " the only keys that exist are name and courses."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 384.52,
+            "end": 386.32,
+            "text": " So that age key was deleted."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 386.32,
+            "end": 388.8,
+            "text": " Now another way that we can remove a key and value"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 388.8,
+            "end": 390.32,
+            "text": " is with the pot method."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 390.32,
+            "end": 392.64,
+            "text": " So if you remember from our video on list,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 392.64,
+            "end": 396.15999999999997,
+            "text": " the pot method will remove but also return that value."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 396.15999999999997,
+            "end": 399.68,
+            "text": " So that allows us to grab the removed value with a variable."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 399.68,
+            "end": 404.24,
+            "text": " So we could say age is equal to"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 404.24,
+            "end": 407.32,
+            "text": " n do a student dot pop."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 407.32,
+            "end": 410.0,
+            "text": " And what we want to pop is that age."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 410.0,
+            "end": 415.36,
+            "text": " So if I save that, then we'll also print the age here below"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 415.36,
+            "end": 417.28000000000003,
+            "text": " student if I run that."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 417.28000000000003,
+            "end": 419.76,
+            "text": " And we can see that the age and value were removed"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 419.76,
+            "end": 421.04,
+            "text": " from our dictionary."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 421.04,
+            "end": 424.64,
+            "text": " But we also created that age variable that contained"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 424.64,
+            "end": 425.92,
+            "text": " the value that we popped off."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 425.92,
+            "end": 427.76,
+            "text": " So that popped off 25."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 427.76,
+            "end": 430.2,
+            "text": " Okay, now let's look at how we can loop through"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 430.2,
+            "end": 433.0,
+            "text": " all the keys and values of our dictionary."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 433.0,
+            "end": 436.8,
+            "text": " So first, if we want to see how many keys we have in our dictionary,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 436.8,
+            "end": 440.64,
+            "text": " then we can just print out its length with the Lian function."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 440.64,
+            "end": 445.8,
+            "text": " So if I was to say print, Lian of student and run that,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 445.8,
+            "end": 448.8,
+            "text": " then we can see that it returns three because we have three keys"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 448.8,
+            "end": 450.16,
+            "text": " in our student dictionary."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 450.16,
+            "end": 452.48,
+            "text": " Now if we wanted to see all of these keys,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 452.48,
+            "end": 457.16,
+            "text": " then we could just print out student dot keys if I run that."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 457.16,
+            "end": 460.4,
+            "text": " Then we can see that that gave us all of the keys of our dictionary."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 460.4,
+            "end": 461.8,
+            "text": " If we wanted all of our values,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 461.8,
+            "end": 464.16,
+            "text": " then we could print out student dot values."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 464.16,
+            "end": 467.64,
+            "text": " And if I run that, you can see that that gives us only the values."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 467.64,
+            "end": 470.12,
+            "text": " Now if we wanted to see the keys and values,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 470.12,
+            "end": 474.2,
+            "text": " then we could use this items method if I run this."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 474.2,
+            "end": 479.12,
+            "text": " Then we can see that now we have these pairs of key and value pairs."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 479.12,
+            "end": 484.12,
+            "text": " So we have name, John age 25, courses with the list."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 484.12,
+            "end": 487.12,
+            "text": " And we'll be coming back to these pairs in just one second."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 487.12,
+            "end": 491.2,
+            "text": " So if we wanted to loop through all of the keys and values in our dictionary,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 491.2,
+            "end": 494.96,
+            "text": " we might be tempted to loop through the same way we loop through our list."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 494.96,
+            "end": 498.96,
+            "text": " But if we just loop through our list without using any method,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 498.96,
+            "end": 500.88,
+            "text": " then it'll just loop through the keys."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 500.88,
+            "end": 505.59999999999997,
+            "text": " So for example, if you were to say four key in student"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 505.59999999999997,
+            "end": 509.84,
+            "text": " and then print out that key if we run this,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 509.84,
+            "end": 513.52,
+            "text": " then we can see that it just loop through and print it out all of those keys."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 513.52,
+            "end": 516.4,
+            "text": " Now in order to loop through the keys and values,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 516.4,
+            "end": 520.24,
+            "text": " we'll need to use that items method that we just saw a second ago."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 520.24,
+            "end": 522.64,
+            "text": " And so we'll just plug that in there."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 522.64,
+            "end": 524.4,
+            "text": " We'll say student.items."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 524.4,
+            "end": 527.76,
+            "text": " And now these come in a pair of two values."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 527.76,
+            "end": 531.2,
+            "text": " So instead of just key, we're also going to have to access the value."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 531.2,
+            "end": 534.5600000000001,
+            "text": " So we can say four key value in student.items."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 534.5600000000001,
+            "end": 537.04,
+            "text": " And now we'll print out the key and that value."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 537.04,
+            "end": 542.32,
+            "text": " So if I run that, so we can see that each loop through this key variable was equal to each key."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 542.32,
+            "end": 545.52,
+            "text": " And this value variable was equal to each value."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 545.52,
+            "end": 547.6800000000001,
+            "text": " Okay, so I think that's going to do it for this video."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 547.68,
+            "end": 550.0799999999999,
+            "text": " I hope that now everyone fills comfortable working with"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 550.0799999999999,
+            "end": 552.56,
+            "text": " dictionaries and the functionality that's available to us."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 552.56,
+            "end": 555.3599999999999,
+            "text": " And in the next video, we'll be going over conditionals"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 555.3599999999999,
+            "end": 558.64,
+            "text": " and how to write if else and L if statements."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 558.64,
+            "end": 562.3199999999999,
+            "text": " We'll also be learning more about booleans and boolean operators."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 562.3199999999999,
+            "end": 565.12,
+            "text": " Now if anyone has any questions about what we covered in this video,"
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 565.12,
+            "end": 568.4,
+            "text": " then feel free to ask in the comment section below and I'll do my best to answer those."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 568.4,
+            "end": 570.8,
+            "text": " And if you enjoy these tutorials, I'd like to support them."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 570.8,
+            "end": 572.3199999999999,
+            "text": " Then there are several ways you can do that."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 572.3199999999999,
+            "end": 575.12,
+            "text": " These are ways to simply like the video and give it a thumbs up."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 575.2,
+            "end": 578.64,
+            "text": " And also it's a huge help to share these videos with anyone who you think would find them useful."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 578.64,
+            "end": 580.96,
+            "text": " And if you have the means, you can contribute through Patreon."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 580.96,
+            "end": 583.52,
+            "text": " And there's a link to that page in the description section below."
+        },
+        {
+            "number": 5,
+            "title": " Dictionaries - Working with Key-Value Pairs",
+            "start": 583.52,
+            "end": 586.08,
+            "text": " Be sure to subscribe for future videos and thank you all for watching."
+        }
+    ],
+    "text": " Hey there, how's it going everybody? And this video will be learning about dictionaries and how we can work with them and Python. So dictionaries allow us to work with key value pairs. And if you're coming from another programming language, then you may have heard these called hash maps or associative arrays. So when I say that we'll be working with key value pairs, these are two linked values where the key is a unique identifier where we can find our data. And the value is that data. So we can actually think of that almost like a real physical dictionary, where we look up word definitions. So in that example, each word that we look up would be the key and the definition of that word would be the value. So let's go ahead and take a look at some examples. So let's say that we wanted to represent a student using a dictionary. So to do this, we could just create a student variable and set this equal to these curly braces. And that's how we start our dictionary. Now within our curly braces here, we will first put in our key. So let's say that we want a key of name. Now we're going to put in a colon to separate our key from our value. And for the name here, we'll just start off with John. And now let's add some more keys and values. And to separate these keys and values, we're going to put in a comma. So next, let's put in a key of age and a value of 25. And lastly, we'll put in a key of courses. And for this value, we'll pass in a list of courses here. So we'll say math and compsci. So now let's print out our student and see how that looks. So if we save that and run it, then we can see that it prints out all of our keys and values. Now let's just get a value of one key. So to do this, we can add square brackets after our dictionary. And then specify the key that we want to access. So I can put in square brackets here. And let's say that we want to access the name of that student dictionary. So I'll just pass in the name key and run that. And we can see that that gave us that value of that name key. Now if I wanted the courses instead, then I could just pass in that courses for the key. And if I run that, then you can see that we got this list of math and compsci. So we can see that these values in our dictionary can be just about anything. Our name is a string. Our age is an integer. And the courses are a list. Now all of our keys are currently strings. But they can actually be any immutable data type. So usually, these will either be strings or integers. But there are a few more data types that they can be as well. So for example, instead of name as our key here, if for some reason, we wanted this to be an integer. So I'll just pass in one. So a one is a valid key. And now if I access that key of one and run that, and you can see that that gave us John. But I'm going to set that back to be a string for now and keep that as name. So what happens if we try to access a key that doesn't exist? So for example, I'll try to access a key of phone for a phone number. So if we run this, then we can see that we get a key error because that phone key doesn't exist. Now throwing an error when a key doesn't exist might not always be what we want. So sometimes we might just want to return none or a default value. So to do this, we can use the dictionaries get method. So instead of accessing this key this way, if we were instead to say dot get and use the get method. So let's just go ahead and get the name since we know that that key already exists. So if I run that, then we could see that that works just like four and gave us the value of John. But if I try to access a key that doesn't exist, so we'll try to access that phone key again. If I save that and run it, then by default, this get method returns none instead of an error. And we can also specify a default value for keys that don't exist. So to do this, we can just pass the default value that we want as a second argument to just get method. So I'll just put in a comma here, and we'll put in a string that just says not found. So if I save that and run it, now we can see that for keys that don't exist, it returns not found. Okay, so let's look at how we can add a new entry to our dictionary. So let's say that we wanted to add that phone number to our student dictionary. And we'll set this just above our print statement here. So to do this, it's just as easy as saying student. And then we will set the key that we want to set. And set this equal to, and we'll just set this equal to a string of 5, 5, 5, 5, 5, 5, 5, 5. And if I save that and run it, then we can see that it found that value of the phone key when we ran our print statement. Now if a key already exists, if we set its value like this, then it will update the value of that key. So for example, if right below this, I was to say student and name is equal to, and we'll just pass in Jane. If I save that and then print out, I'll comment out that for now. If I print out our entire student variable, then we can see down here that the value for name was updated when we assigned it to Jane. Now we can also update values using the update method. Now this is especially useful when we want to update multiple values at a time. So for example, let's say that we wanted to add this phone number, update this name and also update the age as well. So to do this all in one shot, we could say student.update. And this takes in a dictionary as an argument. And the dictionary is just everything that we either want to add or update. So we can say that we want to update that name to Jane. And we will update the age to, let's say, 26. And we also want to add this phone key. And that phone key will just set as what we had for, 5, 5, 5, 5, 5, 5, 5. Now if I save that and run it, then we can see that just by running this one statement, we updated the name to Jane. The age is now 26. And it has this new key of phone number. Okay, so now let's say that we wanted to delete a specific key and its value. Now one way that we can do this is by using the Dell Keyword which stands for Delete. So let me just remove these updates here. And then we can say, so let's say that we wanted to delete the student's age. So it's easy as just saying Dell, student age. And now if we run this, then we can see that now the only keys that exist are name and courses. So that age key was deleted. Now another way that we can remove a key and value is with the pot method. So if you remember from our video on list, the pot method will remove but also return that value. So that allows us to grab the removed value with a variable. So we could say age is equal to n do a student dot pop. And what we want to pop is that age. So if I save that, then we'll also print the age here below student if I run that. And we can see that the age and value were removed from our dictionary. But we also created that age variable that contained the value that we popped off. So that popped off 25. Okay, now let's look at how we can loop through all the keys and values of our dictionary. So first, if we want to see how many keys we have in our dictionary, then we can just print out its length with the Lian function. So if I was to say print, Lian of student and run that, then we can see that it returns three because we have three keys in our student dictionary. Now if we wanted to see all of these keys, then we could just print out student dot keys if I run that. Then we can see that that gave us all of the keys of our dictionary. If we wanted all of our values, then we could print out student dot values. And if I run that, you can see that that gives us only the values. Now if we wanted to see the keys and values, then we could use this items method if I run this. Then we can see that now we have these pairs of key and value pairs. So we have name, John age 25, courses with the list. And we'll be coming back to these pairs in just one second. So if we wanted to loop through all of the keys and values in our dictionary, we might be tempted to loop through the same way we loop through our list. But if we just loop through our list without using any method, then it'll just loop through the keys. So for example, if you were to say four key in student and then print out that key if we run this, then we can see that it just loop through and print it out all of those keys. Now in order to loop through the keys and values, we'll need to use that items method that we just saw a second ago. And so we'll just plug that in there. We'll say student.items. And now these come in a pair of two values. So instead of just key, we're also going to have to access the value. So we can say four key value in student.items. And now we'll print out the key and that value. So if I run that, so we can see that each loop through this key variable was equal to each key. And this value variable was equal to each value. Okay, so I think that's going to do it for this video. I hope that now everyone fills comfortable working with dictionaries and the functionality that's available to us. And in the next video, we'll be going over conditionals and how to write if else and L if statements. We'll also be learning more about booleans and boolean operators. Now if anyone has any questions about what we covered in this video, then feel free to ask in the comment section below and I'll do my best to answer those. And if you enjoy these tutorials, I'd like to support them. Then there are several ways you can do that. These are ways to simply like the video and give it a thumbs up. And also it's a huge help to share these videos with anyone who you think would find them useful. And if you have the means, you can contribute through Patreon. And there's a link to that page in the description section below. Be sure to subscribe for future videos and thank you all for watching."
+}

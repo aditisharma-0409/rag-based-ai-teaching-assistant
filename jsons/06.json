@@ -1,0 +1,2455 @@
+{
+    "chunks": [
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 0.0,
+            "end": 1.68,
+            "text": " Hey there, how's it going everybody?"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 1.68,
+            "end": 3.68,
+            "text": " In this video, we'll be learning about conditionals"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 3.68,
+            "end": 6.4,
+            "text": " and how we can control what statements get executed,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 6.4,
+            "end": 7.96,
+            "text": " depending on whether certain values"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 7.96,
+            "end": 9.84,
+            "text": " evaluate to true or false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 9.84,
+            "end": 11.6,
+            "text": " And we've mentioned in previous videos"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 11.6,
+            "end": 14.52,
+            "text": " that these true and false values are called booleans."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 14.52,
+            "end": 16.56,
+            "text": " So let's look at one of the simplest conditionals"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 16.56,
+            "end": 17.48,
+            "text": " that we can write."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 17.48,
+            "end": 19.36,
+            "text": " So we're going to write an if statement,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 19.36,
+            "end": 20.92,
+            "text": " and we'll say if."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 20.92,
+            "end": 23.04,
+            "text": " And now the condition that we want to check"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 23.04,
+            "end": 25.240000000000002,
+            "text": " whether it evaluates to true or false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 25.240000000000002,
+            "end": 27.44,
+            "text": " So we're just going to make this obvious for now"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 27.44,
+            "end": 29.72,
+            "text": " and just say true, then we'll put in"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 29.72,
+            "end": 31.36,
+            "text": " a colon and hit enter."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 31.36,
+            "end": 32.839999999999996,
+            "text": " And now in the next line, we want to be sure"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 32.839999999999996,
+            "end": 35.24,
+            "text": " that we're end in an over so that we're writing code"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 35.24,
+            "end": 36.68,
+            "text": " within our if block."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 36.68,
+            "end": 39.92,
+            "text": " So now we'll just print out a string here."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 39.92,
+            "end": 43.12,
+            "text": " And I'll just say conditional was true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 43.12,
+            "end": 45.879999999999995,
+            "text": " So now if I save that and run it,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 45.879999999999995,
+            "end": 49.239999999999995,
+            "text": " then we can see that it printed out that our condition was true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 49.239999999999995,
+            "end": 51.76,
+            "text": " Now this print statement will only be executed"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 51.76,
+            "end": 54.239999999999995,
+            "text": " if the condition after our if statement"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 54.239999999999995,
+            "end": 55.76,
+            "text": " evaluates to true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 55.76,
+            "end": 60.08,
+            "text": " So what if I was to instead change this over to false?"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 60.08,
+            "end": 63.199999999999996,
+            "text": " Now if I run this, then we can see that it didn't print out"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 63.199999999999996,
+            "end": 65.6,
+            "text": " the statement within our if block."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 65.6,
+            "end": 68.4,
+            "text": " Now conditionals are usually not hard coded"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 68.4,
+            "end": 70.52,
+            "text": " to true and false values like this."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 70.52,
+            "end": 73.28,
+            "text": " We really want to put in some code that evaluates"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 73.28,
+            "end": 74.47999999999999,
+            "text": " to true or false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 74.47999999999999,
+            "end": 78.12,
+            "text": " So for example, I'm going to create a variable here."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 78.12,
+            "end": 80.28,
+            "text": " And I'll just call this variable language."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 80.28,
+            "end": 82.64,
+            "text": " And I'll set this equal to Python."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 82.64,
+            "end": 85.6,
+            "text": " So now let's say that we only want to execute this print"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 85.6,
+            "end": 89.03999999999999,
+            "text": " statement if the language is equal to Python."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 89.03999999999999,
+            "end": 94.03999999999999,
+            "text": " So to do this, we can say if language equals equals Python."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 94.03999999999999,
+            "end": 96.83999999999999,
+            "text": " Now notice that we have a double equals here."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 96.83999999999999,
+            "end": 98.8,
+            "text": " So this test for equality."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 98.8,
+            "end": 101.52,
+            "text": " Now this is different from the single equal sign,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 101.52,
+            "end": 104.44,
+            "text": " which is for assigning values."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 104.44,
+            "end": 108.11999999999999,
+            "text": " So with this double equals here, we're testing for equality."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 108.11999999999999,
+            "end": 110.96,
+            "text": " And this will evaluate to true or false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 110.96,
+            "end": 113.72,
+            "text": " And that will determine if the code in our if statement"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 113.72,
+            "end": 114.91999999999999,
+            "text": " is executed."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 114.92,
+            "end": 118.36,
+            "text": " So if we run this, then we can see that executed our print"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 118.36,
+            "end": 120.96000000000001,
+            "text": " statement that the condition was true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 120.96000000000001,
+            "end": 122.52,
+            "text": " Now there are a lot of different comparisons"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 122.52,
+            "end": 123.76,
+            "text": " that we can test for."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 123.76,
+            "end": 126.6,
+            "text": " And I've got these written out in a snippet file here."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 126.6,
+            "end": 129.0,
+            "text": " So I'm just going to copy these and paste them in"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 129.0,
+            "end": 131.76,
+            "text": " so that we have them as a reference."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 131.76,
+            "end": 134.4,
+            "text": " Now we went over some of these in our numbers tutorial."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 134.4,
+            "end": 136.88,
+            "text": " But let's go ahead and just look through here really quick."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 136.88,
+            "end": 139.6,
+            "text": " So double equals test for equality."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 139.6,
+            "end": 143.2,
+            "text": " Exclamation point equals test if something is not equal."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 143.2,
+            "end": 145.95999999999998,
+            "text": " Greater than sign is for greater than, less than sign is"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 145.95999999999998,
+            "end": 149.48,
+            "text": " for less than greater than equal to, is for greater than or equal"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 149.48,
+            "end": 152.39999999999998,
+            "text": " to, less than equal to, is for less or equal."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 152.39999999999998,
+            "end": 155.51999999999998,
+            "text": " And then we have this object identity."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 155.51999999999998,
+            "end": 157.39999999999998,
+            "text": " Now some people wonder what the difference is"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 157.39999999999998,
+            "end": 160.12,
+            "text": " between this and the double equals signs."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 160.12,
+            "end": 163.23999999999998,
+            "text": " But when we use this is keyword check,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 163.23999999999998,
+            "end": 166.44,
+            "text": " we're actually checking if values have the same ID"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 166.44,
+            "end": 169.6,
+            "text": " or basically whether they're the same object in memory."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 169.6,
+            "end": 171.32,
+            "text": " And we're going to look at an example of this"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 171.32,
+            "end": 172.32,
+            "text": " and just a bit."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 172.32,
+            "end": 174.84,
+            "text": " But right now let's move on to L statements."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 174.84,
+            "end": 177.68,
+            "text": " So what if we wanted to execute one portion of our code"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 177.68,
+            "end": 180.95999999999998,
+            "text": " if our language was equal to Python, but another portion"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 180.95999999999998,
+            "end": 182.6,
+            "text": " of our code if it wasn't?"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 182.6,
+            "end": 185.28,
+            "text": " So to do this, we're going to use an L statement."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 185.28,
+            "end": 188.12,
+            "text": " So first, I'm going to change my print statement here"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 188.12,
+            "end": 193.12,
+            "text": " and just print this to say that the language is Python."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 193.51999999999998,
+            "end": 196.68,
+            "text": " And now we want to execute some code if the language is not"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 196.68,
+            "end": 197.88,
+            "text": " equal to Python."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 197.88,
+            "end": 201.07999999999998,
+            "text": " So to do this, we're just going to put in an L statement."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 201.08,
+            "end": 204.44000000000003,
+            "text": " And make sure that your L's is back here on our baseline"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 204.44000000000003,
+            "end": 207.24,
+            "text": " and not within our if statement."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 207.24,
+            "end": 210.92000000000002,
+            "text": " So now we'll say L's and now within our L's block,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 210.92000000000002,
+            "end": 214.32000000000002,
+            "text": " we will print out a string that just says no match."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 214.32000000000002,
+            "end": 217.84,
+            "text": " So now if we run this, we can see that it printed out"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 217.84,
+            "end": 220.04000000000002,
+            "text": " that the language is Python."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 220.04000000000002,
+            "end": 222.60000000000002,
+            "text": " So our check if the language is equal to Python"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 222.60000000000002,
+            "end": 224.32000000000002,
+            "text": " is evaluating to true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 224.32000000000002,
+            "end": 226.8,
+            "text": " So it's printing the code within that block."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 226.8,
+            "end": 228.68,
+            "text": " And since it meets that conditional,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 228.68,
+            "end": 231.64000000000001,
+            "text": " it never executes the code within our L's block."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 231.64000000000001,
+            "end": 234.48000000000002,
+            "text": " Now if I was instead to change this language"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 234.48000000000002,
+            "end": 237.56,
+            "text": " and set that equal to Java and rerun this,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 237.56,
+            "end": 239.88,
+            "text": " then we can see that it didn't meet the conditional"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 239.88,
+            "end": 241.36,
+            "text": " for our if statement."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 241.36,
+            "end": 243.24,
+            "text": " So that evaluated to false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 243.24,
+            "end": 245.4,
+            "text": " So then it dropped down to our L statement"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 245.4,
+            "end": 247.08,
+            "text": " and executed that code."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 247.08,
+            "end": 248.60000000000002,
+            "text": " Okay, so what if we wanted to check"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 248.60000000000002,
+            "end": 251.60000000000002,
+            "text": " for multiple languages and execute different code"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 251.60000000000002,
+            "end": 253.24,
+            "text": " for each one that we encountered?"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 253.24,
+            "end": 256.2,
+            "text": " So this is where an L-lift statement comes in."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 256.2,
+            "end": 257.76,
+            "text": " So let's say that we wanted to check"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 257.76,
+            "end": 259.71999999999997,
+            "text": " if the language was equal to Python"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 259.71999999999997,
+            "end": 262.59999999999997,
+            "text": " and if it wasn't, then we wanted to check"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 262.59999999999997,
+            "end": 265.88,
+            "text": " if it was equal to Java and if it was neither of those"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 265.88,
+            "end": 267.84,
+            "text": " and we would just print out no match."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 267.84,
+            "end": 271.68,
+            "text": " So we'll add our additional check after our if statement"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 271.68,
+            "end": 275.08,
+            "text": " by putting in an L-lift and again,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 275.08,
+            "end": 278.56,
+            "text": " make sure that your indentation is back to this base level"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 278.56,
+            "end": 280.8,
+            "text": " because we're no longer in the if block."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 280.8,
+            "end": 284.4,
+            "text": " So now I'm just going to copy this code here"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 284.4,
+            "end": 287.64,
+            "text": " and say if the language is equal to Java"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 287.64,
+            "end": 290.84,
+            "text": " and put in our colon and then we'll grab this"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 290.84,
+            "end": 294.32,
+            "text": " and just say print language is Java."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 294.32,
+            "end": 296.36,
+            "text": " So basically what this is saying is"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 296.36,
+            "end": 298.47999999999996,
+            "text": " if the language is equal to Python"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 298.47999999999996,
+            "end": 301.44,
+            "text": " then execute this code if it's not"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 301.44,
+            "end": 303.47999999999996,
+            "text": " then run a second conditional"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 303.47999999999996,
+            "end": 306.2,
+            "text": " and see if it's equal to Java and if it is"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 306.2,
+            "end": 309.44,
+            "text": " then run this code and if none of those conditionals are met"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 309.44,
+            "end": 310.91999999999996,
+            "text": " then print no match."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 310.91999999999996,
+            "end": 314.15999999999997,
+            "text": " So now if we run this then we can see that it executed"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 314.15999999999997,
+            "end": 316.59999999999997,
+            "text": " the print statement that the language is Java"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 316.6,
+            "end": 319.20000000000005,
+            "text": " and none of these other statements were executed."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 319.20000000000005,
+            "end": 321.04,
+            "text": " Now if you're coming from another language"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 321.04,
+            "end": 324.64000000000004,
+            "text": " you might be wondering if Python has a switch case statement."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 324.64000000000004,
+            "end": 326.56,
+            "text": " Now if you don't know what a switch case statement is"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 326.56,
+            "end": 327.84000000000003,
+            "text": " then it's not a big deal."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 327.84000000000003,
+            "end": 330.56,
+            "text": " Basically it's just a way to check multiple values"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 330.56,
+            "end": 333.08000000000004,
+            "text": " and Python doesn't have a switch case"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 333.08000000000004,
+            "end": 336.76000000000005,
+            "text": " and the reason is because the if, L-lift and L statements"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 336.76000000000005,
+            "end": 339.48,
+            "text": " are plenty clean enough to do this already."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 339.48,
+            "end": 341.8,
+            "text": " So if we wanted to check another language"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 341.8,
+            "end": 344.52000000000004,
+            "text": " then we could just keep adding L-lift statements."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 344.52,
+            "end": 349.08,
+            "text": " So if I wanted to add a JavaScript check to the list"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 349.08,
+            "end": 351.24,
+            "text": " then I could just come down here"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 351.24,
+            "end": 353.56,
+            "text": " if I copy all of this"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 353.56,
+            "end": 357.88,
+            "text": " then I could just do another test here for JavaScript"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 357.88,
+            "end": 359.84,
+            "text": " and then say if the language is JavaScript"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 359.84,
+            "end": 361.79999999999995,
+            "text": " then execute this code here."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 361.79999999999995,
+            "end": 364.2,
+            "text": " And this basically gives us the same functionality"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 364.2,
+            "end": 366.64,
+            "text": " as a switch case from another language."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 366.64,
+            "end": 369.03999999999996,
+            "text": " Okay so now I'm going to remove some code here"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 369.03999999999996,
+            "end": 371.91999999999996,
+            "text": " so that we can take a look at another example."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 371.91999999999996,
+            "end": 373.84,
+            "text": " Now in addition to these comparisons"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 373.84,
+            "end": 374.96,
+            "text": " that we have here,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 374.96,
+            "end": 378.08,
+            "text": " we also have some Boolean operations that we can use."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 378.08,
+            "end": 382.76,
+            "text": " And these are and or and not."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 382.76,
+            "end": 385.79999999999995,
+            "text": " So for example let me create two variables here"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 385.79999999999995,
+            "end": 387.56,
+            "text": " and I'll call one of these user"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 387.56,
+            "end": 391.52,
+            "text": " and set this equal to a string of admin."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 391.52,
+            "end": 394.52,
+            "text": " And then I'll create another variable here called log-din"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 394.52,
+            "end": 396.4,
+            "text": " and I'll set that equal to true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 396.4,
+            "end": 399.23999999999995,
+            "text": " Now let's say that we only wanted to execute some code"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 399.23999999999995,
+            "end": 401.4,
+            "text": " if the user is equal to admin"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 401.4,
+            "end": 403.79999999999995,
+            "text": " and log-din is equal to true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 403.8,
+            "end": 406.48,
+            "text": " Now to do this we can use the AND keyword."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 406.48,
+            "end": 411.28000000000003,
+            "text": " So I could say if user equal equals admin"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 411.28000000000003,
+            "end": 415.52000000000004,
+            "text": " and then we'll use this AND keyword and log-din."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 415.52000000000004,
+            "end": 419.08000000000004,
+            "text": " And now we can run the code if this is true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 419.08000000000004,
+            "end": 423.04,
+            "text": " So I'll just print out a string that says admin page"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 423.04,
+            "end": 425.92,
+            "text": " and now we can put in an else block"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 425.92,
+            "end": 427.56,
+            "text": " and then for the else block I'll just say"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 427.56,
+            "end": 429.56,
+            "text": " if neither of these are true"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 429.56,
+            "end": 432.92,
+            "text": " then print out the string that just says"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 432.92,
+            "end": 434.96000000000004,
+            "text": " bad creds for credentials."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 434.96000000000004,
+            "end": 437.96000000000004,
+            "text": " And let me bring this down just a little bit here."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 437.96000000000004,
+            "end": 439.76,
+            "text": " And just to give us a little bit of extra room"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 439.76,
+            "end": 443.2,
+            "text": " I'm actually going to delete these comparison comments up here"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 443.2,
+            "end": 444.40000000000003,
+            "text": " that we have as a reference."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 444.40000000000003,
+            "end": 447.64000000000004,
+            "text": " But I will have a link to these to the GitHub page"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 447.64000000000004,
+            "end": 450.64,
+            "text": " so that you can download those if you want to have those"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 450.64,
+            "end": 451.64,
+            "text": " as a reference."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 451.64,
+            "end": 455.68,
+            "text": " Okay, so now if we run the code that we currently have"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 455.68,
+            "end": 458.88,
+            "text": " and we can see that it printed out our admin page"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 458.88,
+            "end": 461.8,
+            "text": " because both of those evaluated to true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 461.8,
+            "end": 466.52000000000004,
+            "text": " Our user is equal to admin and our log-din is equal to true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 466.52000000000004,
+            "end": 471.52000000000004,
+            "text": " But if I changed our log-din variable to false and rerun this"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 471.52000000000004,
+            "end": 475.12,
+            "text": " and we can see that executes our bad credentials statement"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 475.12,
+            "end": 478.04,
+            "text": " because both of these didn't evaluate to true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 478.04,
+            "end": 481.8,
+            "text": " So this user equals admin evaluated to true"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 481.8,
+            "end": 483.52,
+            "text": " but log-din was equal to false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 483.52,
+            "end": 486.96000000000004,
+            "text": " So and make sure that both of these have to be true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 486.96000000000004,
+            "end": 490.2,
+            "text": " Now if we only care if one of these evaluate the true"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 490.2,
+            "end": 492.2,
+            "text": " then we can use the or keyword."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 492.2,
+            "end": 497.2,
+            "text": " So I could change this and to an or and now if I run this"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 497.28,
+            "end": 500.2,
+            "text": " then you can see that it printed out our admin page statement"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 500.2,
+            "end": 502.32,
+            "text": " because that evaluated to true"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 502.32,
+            "end": 505.76,
+            "text": " because only one or the other needed to be true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 505.76,
+            "end": 508.32,
+            "text": " And our user was equal to admin"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 508.32,
+            "end": 511.76,
+            "text": " so it didn't matter if the log-din was false or not"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 511.76,
+            "end": 513.96,
+            "text": " because it only had to be one or the other."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 513.96,
+            "end": 518.56,
+            "text": " Now this not operation is just used to switch a boolean"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 518.56,
+            "end": 522.2399999999999,
+            "text": " so it'll change a true to a false and a false to a true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 522.2399999999999,
+            "end": 527.2399999999999,
+            "text": " So for example, if we were to say if not logged in"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 527.8399999999999,
+            "end": 531.92,
+            "text": " then we will print a string here that just says"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 531.92,
+            "end": 536.76,
+            "text": " please log in and else print welcome."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 536.76,
+            "end": 540.0,
+            "text": " So we can see that currently our logged in value is equal"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 540.0,
+            "end": 541.1199999999999,
+            "text": " to false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 541.1199999999999,
+            "end": 544.0799999999999,
+            "text": " Now when we say not logged in"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 544.0799999999999,
+            "end": 547.52,
+            "text": " then it will evaluate to true because this not just switches"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 547.52,
+            "end": 549.24,
+            "text": " that false to a true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 549.24,
+            "end": 551.6,
+            "text": " Now I know that that can sound a little confusing"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 551.6,
+            "end": 555.0799999999999,
+            "text": " but basically you can just think of it as saying not false"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 555.0799999999999,
+            "end": 558.4,
+            "text": " if not false which would evaluate to true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 558.4,
+            "end": 562.0799999999999,
+            "text": " So if we run this then it prints out please log in"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 562.0799999999999,
+            "end": 565.3199999999999,
+            "text": " because not logged in evaluated to true"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 565.3199999999999,
+            "end": 567.48,
+            "text": " so it ran what was in our if statement."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 567.48,
+            "end": 569.8,
+            "text": " So when I had the conditionals pulled up here"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 569.8,
+            "end": 572.64,
+            "text": " as a reference before so now I'm in my snippet here."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 572.64,
+            "end": 576.6,
+            "text": " We remember that we had this object identity with this is"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 576.6,
+            "end": 577.4399999999999,
+            "text": " keyword."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 577.44,
+            "end": 579.24,
+            "text": " And I said that we'd look at the difference between"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 579.24,
+            "end": 582.6400000000001,
+            "text": " that and the double equals which test for equality."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 582.6400000000001,
+            "end": 585.12,
+            "text": " Now like I said before that object identity"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 586.12,
+            "end": 590.08,
+            "text": " test if two objects have the same ID which basically"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 590.08,
+            "end": 592.5200000000001,
+            "text": " means if they're the same object in memory."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 592.5200000000001,
+            "end": 594.7600000000001,
+            "text": " So two objects can actually be equal"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 594.7600000000001,
+            "end": 597.12,
+            "text": " and not be the same object in memory."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 597.12,
+            "end": 600.6800000000001,
+            "text": " So for example, let me create two different lists here"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 600.6800000000001,
+            "end": 603.36,
+            "text": " so I'll just call one list equal to A"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 603.36,
+            "end": 606.2,
+            "text": " and I'll put in the values of one, two, three"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 606.2,
+            "end": 610.12,
+            "text": " and another list equal to B and put in the values one, two, three"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 610.12,
+            "end": 614.32,
+            "text": " and now I will print out A, double equals B."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 614.32,
+            "end": 617.72,
+            "text": " So this should evaluate to true because these two lists"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 617.72,
+            "end": 618.5600000000001,
+            "text": " are equal."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 618.5600000000001,
+            "end": 621.5200000000001,
+            "text": " So if we run this then we can see that we got true"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 621.5200000000001,
+            "end": 625.32,
+            "text": " which is what we could expect because A and B are equal."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 625.32,
+            "end": 630.32,
+            "text": " But instead if we say A is B and then we run this"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 630.5200000000001,
+            "end": 632.36,
+            "text": " then that returns false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 632.36,
+            "end": 635.12,
+            "text": " Now the reason is because these are two different objects"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 635.12,
+            "end": 637.8,
+            "text": " in memory and we can print out these locations"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 637.8,
+            "end": 640.04,
+            "text": " with this built in ID function."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 640.04,
+            "end": 643.96,
+            "text": " So right above printing that A is B,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 643.96,
+            "end": 647.68,
+            "text": " I'm also going to print out the ID of A"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 647.68,
+            "end": 651.88,
+            "text": " and I will also print out the ID of B."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 651.88,
+            "end": 653.24,
+            "text": " So I'll save that and run it"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 653.24,
+            "end": 655.88,
+            "text": " and we can see that these IDs are different."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 655.88,
+            "end": 658.84,
+            "text": " So really this is comparison is really checking"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 658.84,
+            "end": 661.28,
+            "text": " whether these IDs are the same."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 661.28,
+            "end": 664.32,
+            "text": " So up here instead of creating a new list"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 664.32,
+            "end": 668.44,
+            "text": " if I just said B equals A and save that and run it."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 668.44,
+            "end": 673.32,
+            "text": " Now we can see that the ID of A and ID of B are the same"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 673.32,
+            "end": 676.8000000000001,
+            "text": " and then when we print A is B, that evaluates to true"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 676.8000000000001,
+            "end": 679.5600000000001,
+            "text": " because now these are the same object in memory."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 679.5600000000001,
+            "end": 683.7600000000001,
+            "text": " And if I check equality then they're also equal."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 683.7600000000001,
+            "end": 685.9200000000001,
+            "text": " So that's basically the difference there."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 685.9200000000001,
+            "end": 690.08,
+            "text": " Behind the scenes, the is comparison, if you say A is B,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 690.08,
+            "end": 696.72,
+            "text": " it's really the same as saying ID of A equals equals the ID"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 696.72,
+            "end": 698.12,
+            "text": " of B."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 698.12,
+            "end": 700.24,
+            "text": " So if I run that that's equal to true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 700.24,
+            "end": 702.9200000000001,
+            "text": " That's basically what the is operator does."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 702.9200000000001,
+            "end": 706.0400000000001,
+            "text": " Okay, so basically, all the conditionals that we look"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 706.0400000000001,
+            "end": 709.6,
+            "text": " that completely depend on what Python evaluates"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 709.6,
+            "end": 711.1600000000001,
+            "text": " to true or false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 711.1600000000001,
+            "end": 715.0400000000001,
+            "text": " So let's see what all Python evaluates to true or false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 715.0400000000001,
+            "end": 718.2,
+            "text": " And there are a few things that may be unexpected to us."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 718.2,
+            "end": 722.2,
+            "text": " So I have a couple of things pulled up here in my snippets"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 722.2,
+            "end": 726.36,
+            "text": " and let me grab these really fast."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 726.36,
+            "end": 730.2,
+            "text": " So to determine what Python evaluates to true and false,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 730.2,
+            "end": 733.36,
+            "text": " it's easier to show everything that evaluates to false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 733.36,
+            "end": 737.2800000000001,
+            "text": " And then everything else will by default evaluate to true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 737.2800000000001,
+            "end": 741.6,
+            "text": " And we have a quick L if L statement here to test all of these."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 741.6,
+            "end": 743.88,
+            "text": " So we're going to make a few different conditions here."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 743.88,
+            "end": 745.88,
+            "text": " And if that condition evaluates to true,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 745.88,
+            "end": 749.6,
+            "text": " we'll print out the value-rated true, L's evaluated to false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 749.6,
+            "end": 752.08,
+            "text": " And my comments here are all the things in Python"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 752.08,
+            "end": 754.28,
+            "text": " that evaluate to false values."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 754.28,
+            "end": 756.84,
+            "text": " So the first one is the most obvious."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 756.84,
+            "end": 759.84,
+            "text": " If we set a conditional equal to false,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 759.84,
+            "end": 762.0,
+            "text": " then it's going to evaluate to false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 762.0,
+            "end": 764.84,
+            "text": " And this would include all the comparison operations"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 764.84,
+            "end": 765.92,
+            "text": " that we just saw."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 765.92,
+            "end": 767.84,
+            "text": " So they would return true or false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 767.84,
+            "end": 770.68,
+            "text": " So if I run this, then we can see that obviously"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 770.68,
+            "end": 772.88,
+            "text": " our conditional evaluated to false here,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 772.88,
+            "end": 775.28,
+            "text": " since we set our condition equal to false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 775.28,
+            "end": 778.92,
+            "text": " Now the next value in our list here is none."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 778.92,
+            "end": 782.36,
+            "text": " So none actually evaluates to false as well."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 782.36,
+            "end": 786.4,
+            "text": " So if we put that value in as our conditional and run this,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 786.4,
+            "end": 789.3199999999999,
+            "text": " then we can see that with our condition equal to none,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 789.3199999999999,
+            "end": 792.8,
+            "text": " that that condition also evaluates to false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 792.8,
+            "end": 795.3199999999999,
+            "text": " Now this next one here isn't always so obvious."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 795.3199999999999,
+            "end": 800.16,
+            "text": " So if you have a numeric data type and pass it into a conditional,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 800.16,
+            "end": 802.68,
+            "text": " then zero will evaluate to false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 802.68,
+            "end": 807.0799999999999,
+            "text": " So if we set this condition equal to zero and run this,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 807.0799999999999,
+            "end": 809.7199999999999,
+            "text": " then we can see that that evaluated to false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 809.7199999999999,
+            "end": 811.7199999999999,
+            "text": " But if we set this to any other number,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 811.7199999999999,
+            "end": 815.7199999999999,
+            "text": " so if our condition is 10 instead of zero and run that,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 815.7199999999999,
+            "end": 818.5999999999999,
+            "text": " then we can see that that evaluated to true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 818.5999999999999,
+            "end": 820.2399999999999,
+            "text": " So that's something to keep in mind there,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 820.2399999999999,
+            "end": 821.76,
+            "text": " where in working with numbers,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 821.76,
+            "end": 825.1999999999999,
+            "text": " because you don't want to accidentally pass in a zero"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 825.1999999999999,
+            "end": 827.8,
+            "text": " that you think would be true, but it evaluates to false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 827.8,
+            "end": 829.8399999999999,
+            "text": " Okay, so moving on down the list,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 829.96,
+            "end": 834.1600000000001,
+            "text": " if we have any empty sequence and pass it into a conditional,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 834.1600000000001,
+            "end": 836.2800000000001,
+            "text": " then that will evaluate to false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 836.2800000000001,
+            "end": 840.76,
+            "text": " So this can be an empty string and empty list and empty tuple."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 840.76,
+            "end": 845.0400000000001,
+            "text": " So for example, if I just set this condition to an empty list"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 845.0400000000001,
+            "end": 848.4,
+            "text": " and run this, and we can see that that evaluates to false,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 848.4,
+            "end": 850.72,
+            "text": " and if you have an empty string,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 850.72,
+            "end": 852.5600000000001,
+            "text": " that evaluates to false also."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 852.5600000000001,
+            "end": 855.88,
+            "text": " And now lastly here and our list, empty mapping."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 855.88,
+            "end": 859.6800000000001,
+            "text": " So an empty mapping, which is basically an empty dictionary,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 859.68,
+            "end": 861.52,
+            "text": " this evaluates to false as well."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 861.52,
+            "end": 865.28,
+            "text": " So if I pass in an empty dictionary here and run this,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 865.28,
+            "end": 868.5999999999999,
+            "text": " then we can see that that empty dictionary also evaluated to false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 868.5999999999999,
+            "end": 871.0,
+            "text": " Now knowing these types of things can be useful,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 871.0,
+            "end": 872.8399999999999,
+            "text": " because let's say that you have a function"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 872.8399999999999,
+            "end": 875.8,
+            "text": " or something that is supposed to return some values."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 875.8,
+            "end": 879.5999999999999,
+            "text": " Now sometimes it's needed to check if those values are actually there."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 879.5999999999999,
+            "end": 882.56,
+            "text": " So you could just pass in these sequences"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 882.56,
+            "end": 886.12,
+            "text": " into a conditional to check whether a string is empty"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 886.12,
+            "end": 887.56,
+            "text": " or a dictionary is empty,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 887.56,
+            "end": 890.0799999999999,
+            "text": " and you don't actually have to call any specific method."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 890.0799999999999,
+            "end": 893.64,
+            "text": " You can just pass in the empty sequence or the empty dictionary,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 893.64,
+            "end": 896.52,
+            "text": " and it'll evaluate the true or false if that is empty."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 896.52,
+            "end": 898.8,
+            "text": " Now there are also some user defined classes"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 898.8,
+            "end": 900.2399999999999,
+            "text": " that can evaluate to false,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 900.2399999999999,
+            "end": 902.28,
+            "text": " but these are the majority of the conditions"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 902.28,
+            "end": 903.64,
+            "text": " that will be checking."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 903.64,
+            "end": 906.64,
+            "text": " So now that we know everything that evaluates to false,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 906.64,
+            "end": 910.4799999999999,
+            "text": " then everything else is obviously going to evaluate to true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 910.4799999999999,
+            "end": 914.8,
+            "text": " So for example, just to do another example here,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 914.8,
+            "end": 919.0799999999999,
+            "text": " if I said this condition equal to a string that just says test,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 919.0799999999999,
+            "end": 921.8,
+            "text": " now an empty string would evaluate to false,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 921.8,
+            "end": 923.8399999999999,
+            "text": " so if we pass that in,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 923.8399999999999,
+            "end": 926.4,
+            "text": " then we can see that that a string with some characters"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 926.4,
+            "end": 927.7199999999999,
+            "text": " evaluated to true."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 927.7199999999999,
+            "end": 930.68,
+            "text": " So that's really important when working with these conditionals."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 930.68,
+            "end": 934.12,
+            "text": " It's just having an idea of what is going to evaluate the true"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 934.12,
+            "end": 936.4799999999999,
+            "text": " and what's going to evaluate to false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 936.4799999999999,
+            "end": 938.8,
+            "text": " Okay, so I think that is going to do it for this video."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 938.8,
+            "end": 940.92,
+            "text": " I hope that now everyone has a clear understanding"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 940.92,
+            "end": 942.4,
+            "text": " of how these conditionals work"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 942.4,
+            "end": 944.68,
+            "text": " and all the different ways that Python determines"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 944.68,
+            "end": 946.4799999999999,
+            "text": " what values are true and false."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 946.4799999999999,
+            "end": 950.4399999999999,
+            "text": " Now in the next video, we'll be learning about loops and iterations."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 950.4399999999999,
+            "end": 953.4399999999999,
+            "text": " But if anyone has any questions about what we covered in this video,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 953.4399999999999,
+            "end": 955.4,
+            "text": " then feel free to ask in the comment section below"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 955.4,
+            "end": 957.04,
+            "text": " and I'll do my best to answer those."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 957.04,
+            "end": 959.56,
+            "text": " Now if you enjoy these tutorials and would like to support them,"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 959.56,
+            "end": 961.16,
+            "text": " then there are several ways you can do that."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 961.16,
+            "end": 964.04,
+            "text": " These ways is simply like the video and give it a thumbs up."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 964.04,
+            "end": 965.88,
+            "text": " And also it's a huge help to share these videos"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 965.88,
+            "end": 967.8,
+            "text": " with anyone who you think would find them useful."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 967.8,
+            "end": 970.0799999999999,
+            "text": " And if you have the means, you can contribute through Patreon"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 970.0799999999999,
+            "end": 972.88,
+            "text": " and there's a link to that page in the description section below."
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 972.88,
+            "end": 974.56,
+            "text": " Be sure to subscribe for future videos"
+        },
+        {
+            "number": 6,
+            "title": " Conditionals and Booleans - If, Else, and Elif Statements",
+            "start": 974.56,
+            "end": 976.3599999999999,
+            "text": " and thank you all for watching."
+        }
+    ],
+    "text": " Hey there, how's it going everybody? In this video, we'll be learning about conditionals and how we can control what statements get executed, depending on whether certain values evaluate to true or false. And we've mentioned in previous videos that these true and false values are called booleans. So let's look at one of the simplest conditionals that we can write. So we're going to write an if statement, and we'll say if. And now the condition that we want to check whether it evaluates to true or false. So we're just going to make this obvious for now and just say true, then we'll put in a colon and hit enter. And now in the next line, we want to be sure that we're end in an over so that we're writing code within our if block. So now we'll just print out a string here. And I'll just say conditional was true. So now if I save that and run it, then we can see that it printed out that our condition was true. Now this print statement will only be executed if the condition after our if statement evaluates to true. So what if I was to instead change this over to false? Now if I run this, then we can see that it didn't print out the statement within our if block. Now conditionals are usually not hard coded to true and false values like this. We really want to put in some code that evaluates to true or false. So for example, I'm going to create a variable here. And I'll just call this variable language. And I'll set this equal to Python. So now let's say that we only want to execute this print statement if the language is equal to Python. So to do this, we can say if language equals equals Python. Now notice that we have a double equals here. So this test for equality. Now this is different from the single equal sign, which is for assigning values. So with this double equals here, we're testing for equality. And this will evaluate to true or false. And that will determine if the code in our if statement is executed. So if we run this, then we can see that executed our print statement that the condition was true. Now there are a lot of different comparisons that we can test for. And I've got these written out in a snippet file here. So I'm just going to copy these and paste them in so that we have them as a reference. Now we went over some of these in our numbers tutorial. But let's go ahead and just look through here really quick. So double equals test for equality. Exclamation point equals test if something is not equal. Greater than sign is for greater than, less than sign is for less than greater than equal to, is for greater than or equal to, less than equal to, is for less or equal. And then we have this object identity. Now some people wonder what the difference is between this and the double equals signs. But when we use this is keyword check, we're actually checking if values have the same ID or basically whether they're the same object in memory. And we're going to look at an example of this and just a bit. But right now let's move on to L statements. So what if we wanted to execute one portion of our code if our language was equal to Python, but another portion of our code if it wasn't? So to do this, we're going to use an L statement. So first, I'm going to change my print statement here and just print this to say that the language is Python. And now we want to execute some code if the language is not equal to Python. So to do this, we're just going to put in an L statement. And make sure that your L's is back here on our baseline and not within our if statement. So now we'll say L's and now within our L's block, we will print out a string that just says no match. So now if we run this, we can see that it printed out that the language is Python. So our check if the language is equal to Python is evaluating to true. So it's printing the code within that block. And since it meets that conditional, it never executes the code within our L's block. Now if I was instead to change this language and set that equal to Java and rerun this, then we can see that it didn't meet the conditional for our if statement. So that evaluated to false. So then it dropped down to our L statement and executed that code. Okay, so what if we wanted to check for multiple languages and execute different code for each one that we encountered? So this is where an L-lift statement comes in. So let's say that we wanted to check if the language was equal to Python and if it wasn't, then we wanted to check if it was equal to Java and if it was neither of those and we would just print out no match. So we'll add our additional check after our if statement by putting in an L-lift and again, make sure that your indentation is back to this base level because we're no longer in the if block. So now I'm just going to copy this code here and say if the language is equal to Java and put in our colon and then we'll grab this and just say print language is Java. So basically what this is saying is if the language is equal to Python then execute this code if it's not then run a second conditional and see if it's equal to Java and if it is then run this code and if none of those conditionals are met then print no match. So now if we run this then we can see that it executed the print statement that the language is Java and none of these other statements were executed. Now if you're coming from another language you might be wondering if Python has a switch case statement. Now if you don't know what a switch case statement is then it's not a big deal. Basically it's just a way to check multiple values and Python doesn't have a switch case and the reason is because the if, L-lift and L statements are plenty clean enough to do this already. So if we wanted to check another language then we could just keep adding L-lift statements. So if I wanted to add a JavaScript check to the list then I could just come down here if I copy all of this then I could just do another test here for JavaScript and then say if the language is JavaScript then execute this code here. And this basically gives us the same functionality as a switch case from another language. Okay so now I'm going to remove some code here so that we can take a look at another example. Now in addition to these comparisons that we have here, we also have some Boolean operations that we can use. And these are and or and not. So for example let me create two variables here and I'll call one of these user and set this equal to a string of admin. And then I'll create another variable here called log-din and I'll set that equal to true. Now let's say that we only wanted to execute some code if the user is equal to admin and log-din is equal to true. Now to do this we can use the AND keyword. So I could say if user equal equals admin and then we'll use this AND keyword and log-din. And now we can run the code if this is true. So I'll just print out a string that says admin page and now we can put in an else block and then for the else block I'll just say if neither of these are true then print out the string that just says bad creds for credentials. And let me bring this down just a little bit here. And just to give us a little bit of extra room I'm actually going to delete these comparison comments up here that we have as a reference. But I will have a link to these to the GitHub page so that you can download those if you want to have those as a reference. Okay, so now if we run the code that we currently have and we can see that it printed out our admin page because both of those evaluated to true. Our user is equal to admin and our log-din is equal to true. But if I changed our log-din variable to false and rerun this and we can see that executes our bad credentials statement because both of these didn't evaluate to true. So this user equals admin evaluated to true but log-din was equal to false. So and make sure that both of these have to be true. Now if we only care if one of these evaluate the true then we can use the or keyword. So I could change this and to an or and now if I run this then you can see that it printed out our admin page statement because that evaluated to true because only one or the other needed to be true. And our user was equal to admin so it didn't matter if the log-din was false or not because it only had to be one or the other. Now this not operation is just used to switch a boolean so it'll change a true to a false and a false to a true. So for example, if we were to say if not logged in then we will print a string here that just says please log in and else print welcome. So we can see that currently our logged in value is equal to false. Now when we say not logged in then it will evaluate to true because this not just switches that false to a true. Now I know that that can sound a little confusing but basically you can just think of it as saying not false if not false which would evaluate to true. So if we run this then it prints out please log in because not logged in evaluated to true so it ran what was in our if statement. So when I had the conditionals pulled up here as a reference before so now I'm in my snippet here. We remember that we had this object identity with this is keyword. And I said that we'd look at the difference between that and the double equals which test for equality. Now like I said before that object identity test if two objects have the same ID which basically means if they're the same object in memory. So two objects can actually be equal and not be the same object in memory. So for example, let me create two different lists here so I'll just call one list equal to A and I'll put in the values of one, two, three and another list equal to B and put in the values one, two, three and now I will print out A, double equals B. So this should evaluate to true because these two lists are equal. So if we run this then we can see that we got true which is what we could expect because A and B are equal. But instead if we say A is B and then we run this then that returns false. Now the reason is because these are two different objects in memory and we can print out these locations with this built in ID function. So right above printing that A is B, I'm also going to print out the ID of A and I will also print out the ID of B. So I'll save that and run it and we can see that these IDs are different. So really this is comparison is really checking whether these IDs are the same. So up here instead of creating a new list if I just said B equals A and save that and run it. Now we can see that the ID of A and ID of B are the same and then when we print A is B, that evaluates to true because now these are the same object in memory. And if I check equality then they're also equal. So that's basically the difference there. Behind the scenes, the is comparison, if you say A is B, it's really the same as saying ID of A equals equals the ID of B. So if I run that that's equal to true. That's basically what the is operator does. Okay, so basically, all the conditionals that we look that completely depend on what Python evaluates to true or false. So let's see what all Python evaluates to true or false. And there are a few things that may be unexpected to us. So I have a couple of things pulled up here in my snippets and let me grab these really fast. So to determine what Python evaluates to true and false, it's easier to show everything that evaluates to false. And then everything else will by default evaluate to true. And we have a quick L if L statement here to test all of these. So we're going to make a few different conditions here. And if that condition evaluates to true, we'll print out the value-rated true, L's evaluated to false. And my comments here are all the things in Python that evaluate to false values. So the first one is the most obvious. If we set a conditional equal to false, then it's going to evaluate to false. And this would include all the comparison operations that we just saw. So they would return true or false. So if I run this, then we can see that obviously our conditional evaluated to false here, since we set our condition equal to false. Now the next value in our list here is none. So none actually evaluates to false as well. So if we put that value in as our conditional and run this, then we can see that with our condition equal to none, that that condition also evaluates to false. Now this next one here isn't always so obvious. So if you have a numeric data type and pass it into a conditional, then zero will evaluate to false. So if we set this condition equal to zero and run this, then we can see that that evaluated to false. But if we set this to any other number, so if our condition is 10 instead of zero and run that, then we can see that that evaluated to true. So that's something to keep in mind there, where in working with numbers, because you don't want to accidentally pass in a zero that you think would be true, but it evaluates to false. Okay, so moving on down the list, if we have any empty sequence and pass it into a conditional, then that will evaluate to false. So this can be an empty string and empty list and empty tuple. So for example, if I just set this condition to an empty list and run this, and we can see that that evaluates to false, and if you have an empty string, that evaluates to false also. And now lastly here and our list, empty mapping. So an empty mapping, which is basically an empty dictionary, this evaluates to false as well. So if I pass in an empty dictionary here and run this, then we can see that that empty dictionary also evaluated to false. Now knowing these types of things can be useful, because let's say that you have a function or something that is supposed to return some values. Now sometimes it's needed to check if those values are actually there. So you could just pass in these sequences into a conditional to check whether a string is empty or a dictionary is empty, and you don't actually have to call any specific method. You can just pass in the empty sequence or the empty dictionary, and it'll evaluate the true or false if that is empty. Now there are also some user defined classes that can evaluate to false, but these are the majority of the conditions that will be checking. So now that we know everything that evaluates to false, then everything else is obviously going to evaluate to true. So for example, just to do another example here, if I said this condition equal to a string that just says test, now an empty string would evaluate to false, so if we pass that in, then we can see that that a string with some characters evaluated to true. So that's really important when working with these conditionals. It's just having an idea of what is going to evaluate the true and what's going to evaluate to false. Okay, so I think that is going to do it for this video. I hope that now everyone has a clear understanding of how these conditionals work and all the different ways that Python determines what values are true and false. Now in the next video, we'll be learning about loops and iterations. But if anyone has any questions about what we covered in this video, then feel free to ask in the comment section below and I'll do my best to answer those. Now if you enjoy these tutorials and would like to support them, then there are several ways you can do that. These ways is simply like the video and give it a thumbs up. And also it's a huge help to share these videos with anyone who you think would find them useful. And if you have the means, you can contribute through Patreon and there's a link to that page in the description section below. Be sure to subscribe for future videos and thank you all for watching."
+}

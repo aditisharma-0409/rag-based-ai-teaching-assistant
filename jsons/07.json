@@ -1,0 +1,1160 @@
+{
+    "chunks": [
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 0.0,
+            "end": 1.68,
+            "text": " Hey there, how's it going everybody?"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 1.68,
+            "end": 4.5200000000000005,
+            "text": " And this video will be learning about loops and iterations."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 4.5200000000000005,
+            "end": 7.76,
+            "text": " Specifically, we'll be going over four loops and while loops."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 7.76,
+            "end": 12.32,
+            "text": " Now we've seen loops a couple of times in our previous videos when looping through strings"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 12.32,
+            "end": 16.76,
+            "text": " or lists, but there's some more functionality that we haven't gone over yet that will"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 16.76,
+            "end": 18.28,
+            "text": " see in this video."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 18.28,
+            "end": 20.32,
+            "text": " But first let's just do a quick recap."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 20.32,
+            "end": 24.0,
+            "text": " So we've got a list of numbers here with numbers 1 through 5."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 24.0,
+            "end": 26.04,
+            "text": " So let's loop through this list."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 26.04,
+            "end": 28.2,
+            "text": " So to do this, we're going to use a four loop."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 28.2,
+            "end": 31.599999999999998,
+            "text": " So we'll say four num in nums."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 31.599999999999998,
+            "end": 34.96,
+            "text": " And within here, I'm just going to print out that num."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 34.96,
+            "end": 39.16,
+            "text": " So what we're saying here is that we want to create a loop where we're looping through"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 39.16,
+            "end": 41.2,
+            "text": " each value of our list."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 41.2,
+            "end": 46.6,
+            "text": " And each time through the loop, this num variable will be equal to the next item in the"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 46.6,
+            "end": 47.36,
+            "text": " list."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 47.36,
+            "end": 49.92,
+            "text": " So the first time through, it'll be equal to 1."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 49.92,
+            "end": 53.08,
+            "text": " The next time through, it'll be equal to 2 and so on."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 53.08,
+            "end": 58.0,
+            "text": " So if we run this, we can see that it loop through and printed each number of our"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 58.0,
+            "end": 59.0,
+            "text": " lists."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 59.0,
+            "end": 64.0,
+            "text": " So now let's look at two important keywords when working with loops."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 64.0,
+            "end": 67.72,
+            "text": " And these are the break and continue keywords."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 67.72,
+            "end": 73.72,
+            "text": " So the break keyword will completely break out of a loop and the continue keyword moves"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 73.72,
+            "end": 76.36,
+            "text": " onto the next iteration of the loop."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 76.36,
+            "end": 78.84,
+            "text": " So first let's look at the break statement."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 78.84,
+            "end": 83.64,
+            "text": " So let's say that we are looking for a certain number in our list."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 83.64,
+            "end": 87.8,
+            "text": " And once we find it, we don't need to continue looping through the rest of our values."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 87.8,
+            "end": 91.12,
+            "text": " Now this is when the break statement comes in handy."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 91.12,
+            "end": 94.12,
+            "text": " So let's say that we're looking for the value of 3."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 94.12,
+            "end": 96.8,
+            "text": " So I could come in here to our list."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 96.8,
+            "end": 105.56,
+            "text": " And I could say if num equals equals 3, then within this conditional, we'll print out that"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 105.56,
+            "end": 107.56,
+            "text": " we found it."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 107.56,
+            "end": 110.52,
+            "text": " And then we will break out of that loop."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 110.52,
+            "end": 112.8,
+            "text": " So now let's go ahead and run this."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 112.8,
+            "end": 117.64,
+            "text": " So we can see that it looped through the numbers 1 and 2."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 117.64,
+            "end": 123.72,
+            "text": " But it didn't hit this conditional when the num equals 1 and the num equals 2."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 123.72,
+            "end": 127.39999999999999,
+            "text": " And since those first two values didn't meet this conditional, then it didn't print out"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 127.39999999999999,
+            "end": 130.2,
+            "text": " found and it didn't break out of the loop."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 130.2,
+            "end": 133.56,
+            "text": " But when it got to number 3, it did meet this conditional."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 133.56,
+            "end": 135.28,
+            "text": " So it printed out found."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 135.28,
+            "end": 138.6,
+            "text": " And then our break statement broke out of the for loop."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 138.6,
+            "end": 142.44,
+            "text": " And when it broke out of the for loop, you can see that we didn't iterate through any"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 142.44,
+            "end": 143.44,
+            "text": " more value."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 143.44,
+            "end": 148.04,
+            "text": " So we did not get through to values for or values five."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 148.04,
+            "end": 154.2,
+            "text": " Now notice that we broke out of our loop before we printed the number."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 154.2,
+            "end": 156.12,
+            "text": " So the 3 never got printed out."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 156.12,
+            "end": 160.76,
+            "text": " But if our print statement were above this conditional, then the 3 would have been printed"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 160.76,
+            "end": 161.76,
+            "text": " out."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 161.76,
+            "end": 164.2,
+            "text": " So the break statement breaks out of the loop."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 164.23999999999998,
+            "end": 169.64,
+            "text": " But what if we wanted to just ignore a value, but not break out of the loop completely?"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 169.64,
+            "end": 172.56,
+            "text": " So to do this, we can use the continue statement."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 172.56,
+            "end": 176.28,
+            "text": " Now, continue will skip to the next iteration of a loop."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 176.28,
+            "end": 182.2,
+            "text": " So if we replace this break statement with continue and run this."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 182.2,
+            "end": 186.79999999999998,
+            "text": " So we can see here that just like before, the first two times through with 1 and 2,"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 186.79999999999998,
+            "end": 188.48,
+            "text": " it didn't meet this conditional."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 188.48,
+            "end": 191.2,
+            "text": " So it didn't do anything within this if block."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 191.2,
+            "end": 193.2,
+            "text": " And it just printed out our number."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 193.2,
+            "end": 196.56,
+            "text": " But when we got to the number 3, it did meet this conditional."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 196.56,
+            "end": 198.92,
+            "text": " And it came in here and printed out found."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 198.92,
+            "end": 203.72,
+            "text": " And then our continued statement just skipped to the next iteration without coming"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 203.72,
+            "end": 206.07999999999998,
+            "text": " out here and printing out the number 3."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 206.07999999999998,
+            "end": 211.6,
+            "text": " So as soon as we hit continue, then it just went to the next iteration, which was 4 and"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 211.6,
+            "end": 212.44,
+            "text": " 5."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 212.44,
+            "end": 216.44,
+            "text": " So when 4 and 5 ran through, they didn't meet these conditionals and it just printed out the"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 216.44,
+            "end": 217.12,
+            "text": " number."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 217.12,
+            "end": 221.51999999999998,
+            "text": " So it's important to understand the break and continue statements and the differences between"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 221.52,
+            "end": 225.52,
+            "text": " those because there's a lot of different use cases for when they come in handy to solve"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 225.52,
+            "end": 226.52,
+            "text": " certain problems."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 226.52,
+            "end": 227.52,
+            "text": " Okay."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 227.52,
+            "end": 232.0,
+            "text": " So now let's look at something that we might run into, which is a loop within a loop."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 232.0,
+            "end": 233.32000000000002,
+            "text": " And this is possible."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 233.32000000000002,
+            "end": 238.4,
+            "text": " So within our loop here, I'm going to replace this conditional within the inner loop."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 238.4,
+            "end": 244.48000000000002,
+            "text": " So now I'll say 4 letter in and I'll just make a string here of ABC."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 244.48000000000002,
+            "end": 251.20000000000002,
+            "text": " Now within this inner loop, then I'll just go ahead and print out num comma and the letter."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 251.2,
+            "end": 256.59999999999997,
+            "text": " So now what's going to happen here is that for each number, it'll loop through every character"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 256.59999999999997,
+            "end": 262.44,
+            "text": " in this string and print out the number and the character and then move on to the next"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 262.44,
+            "end": 264.52,
+            "text": " number and do it all over again."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 264.52,
+            "end": 266.68,
+            "text": " So let's run this and see what we get."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 266.68,
+            "end": 269.8,
+            "text": " So now let me make this just a little bit larger here."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 269.8,
+            "end": 275.2,
+            "text": " So now we can see that what happened is that for one, it loop through every letter in the"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 275.2,
+            "end": 280.44,
+            "text": " string and then after it finished that inner loop, then it moved on to the next number"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 280.44,
+            "end": 282.76,
+            "text": " before doing the exact same thing."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 282.76,
+            "end": 288.6,
+            "text": " So we have 1a, 1b, 1c, then it moved on to 2, 2a, 2b, 2c and so on."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 288.6,
+            "end": 293.56,
+            "text": " So what this really did is it gave us every combination of those numbers and characters."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 293.56,
+            "end": 299.04,
+            "text": " Now you want to be careful with nested lists because these combinations can grow pretty quickly."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 299.04,
+            "end": 303.4,
+            "text": " So if you have nested loops with a lot of different values, then it may take a while to"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 303.4,
+            "end": 306.0,
+            "text": " loop through all of those different combinations."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 306.0,
+            "end": 307.0,
+            "text": " Okay."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 307.0,
+            "end": 311.36,
+            "text": " One thing that will probably run into a lot is that there's going to be times when"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 311.36,
+            "end": 315.68,
+            "text": " we just want to go through a loop, a certain number of times."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 315.68,
+            "end": 319.68,
+            "text": " And there's a built-in function called range that is really useful for this."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 319.68,
+            "end": 323.92,
+            "text": " So let's say that we wanted to just run through a loop 10 times."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 323.92,
+            "end": 332.6,
+            "text": " So to do this, we can just say 4i in range 10 and within here we will just print out i."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 332.6,
+            "end": 338.8,
+            "text": " So now if we run this and we can see that it just prints out 0 through 9, which is 10"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 338.8,
+            "end": 339.8,
+            "text": " items."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 339.8,
+            "end": 345.84000000000003,
+            "text": " So we start at 0 and go up to but not including this number that we passed into range."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 345.84000000000003,
+            "end": 351.28000000000003,
+            "text": " Now if we don't want to start at 0, then we can also pass a starting value into range."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 351.28000000000003,
+            "end": 357.32000000000005,
+            "text": " So if we wanted to start at 1 and print out the values 1 through 10, and what we could"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 357.32000000000005,
+            "end": 360.92,
+            "text": " do is say that we want to start at 1."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 360.92,
+            "end": 366.40000000000003,
+            "text": " And now we are going to have to go up to 11 because it doesn't include the last value."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 366.40000000000003,
+            "end": 372.28000000000003,
+            "text": " So now if we run this, then we can see that now it started at 1 and goes up to but not"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 372.28000000000003,
+            "end": 373.44,
+            "text": " including 11."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 373.44,
+            "end": 374.92,
+            "text": " So 1 through 10."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 374.92,
+            "end": 375.92,
+            "text": " Okay."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 375.92,
+            "end": 378.40000000000003,
+            "text": " So now let's take a look at while loops."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 378.40000000000003,
+            "end": 382.88,
+            "text": " So our four loops iterated through a certain number of values."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 382.88,
+            "end": 388.6,
+            "text": " But while loops will just keep going until a certain condition is met or until we hit"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 388.6,
+            "end": 389.6,
+            "text": " a break."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 389.6,
+            "end": 395.20000000000005,
+            "text": " So for example, let's say that we had a variable here of x equal to 0."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 395.20000000000005,
+            "end": 402.08000000000004,
+            "text": " And now we can say that while that x is less than 10, then what we want to do is just print"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 402.08000000000004,
+            "end": 403.64000000000004,
+            "text": " out x."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 403.64000000000004,
+            "end": 407.20000000000005,
+            "text": " And then we will iterate x by 1."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 407.20000000000005,
+            "end": 411.96000000000004,
+            "text": " Now we have to remember that this loop is going to go on forever until this condition"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 411.96000000000004,
+            "end": 414.32000000000005,
+            "text": " here evaluates to false."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 414.32,
+            "end": 419.24,
+            "text": " So if we want this loop to end at some point, then we have to remember to increment"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 419.24,
+            "end": 425.52,
+            "text": " this x so that at some point it will be greater than or equal to 10 so that it breaks"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 425.52,
+            "end": 426.52,
+            "text": " out."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 426.52,
+            "end": 430.84,
+            "text": " So now if we run this, then we can see that it prints out 0 through 9."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 430.84,
+            "end": 436.15999999999997,
+            "text": " So it came in and saw that x was 0, which is less than 10."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 436.15999999999997,
+            "end": 440.32,
+            "text": " So it goes through the loop, prints the value and increments x by 1."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 440.32,
+            "end": 444.03999999999996,
+            "text": " Now x is equal to 1 and it does this check again."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 444.04,
+            "end": 445.56,
+            "text": " So 1 is still less than 10."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 445.56,
+            "end": 447.24,
+            "text": " So it stays in the loop."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 447.24,
+            "end": 451.88,
+            "text": " And it does this until we increment x from 9 to 10."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 451.88,
+            "end": 454.68,
+            "text": " And then it will come in here and make that check."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 454.68,
+            "end": 460.24,
+            "text": " And it checks if 10 is less than 10, which it doesn't, which evaluates to false."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 460.24,
+            "end": 462.0,
+            "text": " So it breaks out of that loop."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 462.0,
+            "end": 468.04,
+            "text": " Now at any point, you can just use a break to break out of the while loop, just like we"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 468.04,
+            "end": 469.64000000000004,
+            "text": " did with the for loop."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 469.64,
+            "end": 476.96,
+            "text": " So if I came in here and I said, if x is equal to 5, then we just want to break out."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 476.96,
+            "end": 482.52,
+            "text": " So if we run that, then we can see that it went 0 through 4 and once x was equal to 5,"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 482.52,
+            "end": 484.03999999999996,
+            "text": " then we hit that break statement."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 484.03999999999996,
+            "end": 489.52,
+            "text": " Now sometimes you'll just want to create an infinite loop that never ends until we get"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 489.52,
+            "end": 491.96,
+            "text": " some input or find some value."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 491.96,
+            "end": 496.59999999999997,
+            "text": " Now to create an infinite loop, you can just replace the comparison that we're doing here"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 496.59999999999997,
+            "end": 499.12,
+            "text": " with a value of true."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 499.12,
+            "end": 503.08,
+            "text": " So now that we have an infinite loop, there's no conditional here that can break out."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 503.08,
+            "end": 507.52,
+            "text": " So now we have to have this break statement in here if we ever want to stop this loop."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 507.52,
+            "end": 511.8,
+            "text": " So if we run this, then we can see that we get the same output there."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 511.8,
+            "end": 516.04,
+            "text": " Now in this example, we're using a conditional, but this is also how you would keep a loop"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 516.04,
+            "end": 520.48,
+            "text": " going indefinitely until you find a receive value that you're looking for."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 520.48,
+            "end": 525.52,
+            "text": " Now if you ever accidentally get stuck in an infinite loop, then within most environments"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 525.52,
+            "end": 531.12,
+            "text": " or operating systems, you can interrupt that by pressing Control C to stop the process."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 531.12,
+            "end": 537.0,
+            "text": " So if we comment out our conditional here with the break statement, then this is going"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 537.0,
+            "end": 540.92,
+            "text": " to get stuck in an infinite loop and just go on forever."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 540.92,
+            "end": 545.88,
+            "text": " So now if we run this code, then we can see that we get stuck in this infinite loop where"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 545.88,
+            "end": 549.76,
+            "text": " it just keeps incrementing x by 1 and printing out x."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 549.76,
+            "end": 555.28,
+            "text": " Now to get out of this on most operating systems, you can press Control C and it'll interrupt"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 555.28,
+            "end": 556.28,
+            "text": " that."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 556.28,
+            "end": 560.88,
+            "text": " So I press Control C and you can see that it was canceled and if you are in your terminal"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 560.88,
+            "end": 565.64,
+            "text": " or command prompt, then Control C should send a keyboard interrupt."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 565.64,
+            "end": 568.12,
+            "text": " Okay, so I think that is going to do it for this video."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 568.12,
+            "end": 571.88,
+            "text": " I hope that now you have a clear understanding of the different loops and how the break"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 571.88,
+            "end": 573.64,
+            "text": " and continue statements work."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 573.64,
+            "end": 576.56,
+            "text": " In the next video, we'll be learning how to write functions."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 576.56,
+            "end": 580.3199999999999,
+            "text": " But if anyone has any questions about what we covered in this video, then feel free to ask"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 580.3199999999999,
+            "end": 583.28,
+            "text": " in the comment section below and I'll do my best to answer those."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 583.28,
+            "end": 586.4,
+            "text": " If you enjoy these tutorials and would like to support them, then there are several ways"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 586.4,
+            "end": 587.4,
+            "text": " you can do that."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 587.4,
+            "end": 590.16,
+            "text": " The easiest way is to simply like the video and give it a thumbs up."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 590.16,
+            "end": 592.88,
+            "text": " And also, if you have any help to share these videos with anyone, you think would find"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 592.88,
+            "end": 593.88,
+            "text": " them useful."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 593.88,
+            "end": 596.76,
+            "text": " And if you have the means, you can contribute through Patreon and there's a link to that"
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 596.76,
+            "end": 598.64,
+            "text": " page in the description section below."
+        },
+        {
+            "number": 7,
+            "title": " Loops and Iterations - For\u29f8While Loops",
+            "start": 598.64,
+            "end": 601.28,
+            "text": " Be sure to subscribe for future videos and thank you all for watching."
+        }
+    ],
+    "text": " Hey there, how's it going everybody? And this video will be learning about loops and iterations. Specifically, we'll be going over four loops and while loops. Now we've seen loops a couple of times in our previous videos when looping through strings or lists, but there's some more functionality that we haven't gone over yet that will see in this video. But first let's just do a quick recap. So we've got a list of numbers here with numbers 1 through 5. So let's loop through this list. So to do this, we're going to use a four loop. So we'll say four num in nums. And within here, I'm just going to print out that num. So what we're saying here is that we want to create a loop where we're looping through each value of our list. And each time through the loop, this num variable will be equal to the next item in the list. So the first time through, it'll be equal to 1. The next time through, it'll be equal to 2 and so on. So if we run this, we can see that it loop through and printed each number of our lists. So now let's look at two important keywords when working with loops. And these are the break and continue keywords. So the break keyword will completely break out of a loop and the continue keyword moves onto the next iteration of the loop. So first let's look at the break statement. So let's say that we are looking for a certain number in our list. And once we find it, we don't need to continue looping through the rest of our values. Now this is when the break statement comes in handy. So let's say that we're looking for the value of 3. So I could come in here to our list. And I could say if num equals equals 3, then within this conditional, we'll print out that we found it. And then we will break out of that loop. So now let's go ahead and run this. So we can see that it looped through the numbers 1 and 2. But it didn't hit this conditional when the num equals 1 and the num equals 2. And since those first two values didn't meet this conditional, then it didn't print out found and it didn't break out of the loop. But when it got to number 3, it did meet this conditional. So it printed out found. And then our break statement broke out of the for loop. And when it broke out of the for loop, you can see that we didn't iterate through any more value. So we did not get through to values for or values five. Now notice that we broke out of our loop before we printed the number. So the 3 never got printed out. But if our print statement were above this conditional, then the 3 would have been printed out. So the break statement breaks out of the loop. But what if we wanted to just ignore a value, but not break out of the loop completely? So to do this, we can use the continue statement. Now, continue will skip to the next iteration of a loop. So if we replace this break statement with continue and run this. So we can see here that just like before, the first two times through with 1 and 2, it didn't meet this conditional. So it didn't do anything within this if block. And it just printed out our number. But when we got to the number 3, it did meet this conditional. And it came in here and printed out found. And then our continued statement just skipped to the next iteration without coming out here and printing out the number 3. So as soon as we hit continue, then it just went to the next iteration, which was 4 and 5. So when 4 and 5 ran through, they didn't meet these conditionals and it just printed out the number. So it's important to understand the break and continue statements and the differences between those because there's a lot of different use cases for when they come in handy to solve certain problems. Okay. So now let's look at something that we might run into, which is a loop within a loop. And this is possible. So within our loop here, I'm going to replace this conditional within the inner loop. So now I'll say 4 letter in and I'll just make a string here of ABC. Now within this inner loop, then I'll just go ahead and print out num comma and the letter. So now what's going to happen here is that for each number, it'll loop through every character in this string and print out the number and the character and then move on to the next number and do it all over again. So let's run this and see what we get. So now let me make this just a little bit larger here. So now we can see that what happened is that for one, it loop through every letter in the string and then after it finished that inner loop, then it moved on to the next number before doing the exact same thing. So we have 1a, 1b, 1c, then it moved on to 2, 2a, 2b, 2c and so on. So what this really did is it gave us every combination of those numbers and characters. Now you want to be careful with nested lists because these combinations can grow pretty quickly. So if you have nested loops with a lot of different values, then it may take a while to loop through all of those different combinations. Okay. One thing that will probably run into a lot is that there's going to be times when we just want to go through a loop, a certain number of times. And there's a built-in function called range that is really useful for this. So let's say that we wanted to just run through a loop 10 times. So to do this, we can just say 4i in range 10 and within here we will just print out i. So now if we run this and we can see that it just prints out 0 through 9, which is 10 items. So we start at 0 and go up to but not including this number that we passed into range. Now if we don't want to start at 0, then we can also pass a starting value into range. So if we wanted to start at 1 and print out the values 1 through 10, and what we could do is say that we want to start at 1. And now we are going to have to go up to 11 because it doesn't include the last value. So now if we run this, then we can see that now it started at 1 and goes up to but not including 11. So 1 through 10. Okay. So now let's take a look at while loops. So our four loops iterated through a certain number of values. But while loops will just keep going until a certain condition is met or until we hit a break. So for example, let's say that we had a variable here of x equal to 0. And now we can say that while that x is less than 10, then what we want to do is just print out x. And then we will iterate x by 1. Now we have to remember that this loop is going to go on forever until this condition here evaluates to false. So if we want this loop to end at some point, then we have to remember to increment this x so that at some point it will be greater than or equal to 10 so that it breaks out. So now if we run this, then we can see that it prints out 0 through 9. So it came in and saw that x was 0, which is less than 10. So it goes through the loop, prints the value and increments x by 1. Now x is equal to 1 and it does this check again. So 1 is still less than 10. So it stays in the loop. And it does this until we increment x from 9 to 10. And then it will come in here and make that check. And it checks if 10 is less than 10, which it doesn't, which evaluates to false. So it breaks out of that loop. Now at any point, you can just use a break to break out of the while loop, just like we did with the for loop. So if I came in here and I said, if x is equal to 5, then we just want to break out. So if we run that, then we can see that it went 0 through 4 and once x was equal to 5, then we hit that break statement. Now sometimes you'll just want to create an infinite loop that never ends until we get some input or find some value. Now to create an infinite loop, you can just replace the comparison that we're doing here with a value of true. So now that we have an infinite loop, there's no conditional here that can break out. So now we have to have this break statement in here if we ever want to stop this loop. So if we run this, then we can see that we get the same output there. Now in this example, we're using a conditional, but this is also how you would keep a loop going indefinitely until you find a receive value that you're looking for. Now if you ever accidentally get stuck in an infinite loop, then within most environments or operating systems, you can interrupt that by pressing Control C to stop the process. So if we comment out our conditional here with the break statement, then this is going to get stuck in an infinite loop and just go on forever. So now if we run this code, then we can see that we get stuck in this infinite loop where it just keeps incrementing x by 1 and printing out x. Now to get out of this on most operating systems, you can press Control C and it'll interrupt that. So I press Control C and you can see that it was canceled and if you are in your terminal or command prompt, then Control C should send a keyboard interrupt. Okay, so I think that is going to do it for this video. I hope that now you have a clear understanding of the different loops and how the break and continue statements work. In the next video, we'll be learning how to write functions. But if anyone has any questions about what we covered in this video, then feel free to ask in the comment section below and I'll do my best to answer those. If you enjoy these tutorials and would like to support them, then there are several ways you can do that. The easiest way is to simply like the video and give it a thumbs up. And also, if you have any help to share these videos with anyone, you think would find them useful. And if you have the means, you can contribute through Patreon and there's a link to that page in the description section below. Be sure to subscribe for future videos and thank you all for watching."
+}

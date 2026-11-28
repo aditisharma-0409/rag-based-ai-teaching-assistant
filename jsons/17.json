@@ -1,0 +1,2511 @@
+{
+    "chunks": [
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 0.0,
+            "end": 1.72,
+            "text": " Hey there, how's it going everybody?"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1.72,
+            "end": 5.72,
+            "text": " In this video, we're going to be learning how to get started with using Jupiter notebooks."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 5.72,
+            "end": 9.48,
+            "text": " Now, if you don't know what a Jupiter notebook is, this is basically a way for us to run"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 9.48,
+            "end": 15.280000000000001,
+            "text": " code interactively within a web browser alongside some visualizations and some markdown text"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 15.280000000000001,
+            "end": 17.6,
+            "text": " to explain the process of what's going on."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 17.6,
+            "end": 20.44,
+            "text": " Now, this Jupiter project evolved out of iPython."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 20.44,
+            "end": 24.92,
+            "text": " So if you've ever used iPython or heard someone talking about that, then that has now been"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 24.92,
+            "end": 27.0,
+            "text": " rolled into this Jupiter project."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 27.0,
+            "end": 30.6,
+            "text": " And there are some good reasons behind that that I won't go into too much detail about"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 30.6,
+            "end": 35.04,
+            "text": " here, but they have an entire blog post on their website if anyone is interested."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 35.04,
+            "end": 39.8,
+            "text": " So before we even get started, let me show you why this is useful and how powerful something"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 39.8,
+            "end": 41.32,
+            "text": " like this can be."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 41.32,
+            "end": 45.92,
+            "text": " So a lot of scientific institutions are using these notebooks in order to clearly explain exactly"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 45.92,
+            "end": 47.519999999999996,
+            "text": " how they got the results."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 47.519999999999996,
+            "end": 51.56,
+            "text": " And not only can these notebooks show us how they got the results, but we can reproduce the"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 51.56,
+            "end": 54.2,
+            "text": " results from within the notebooks themselves."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 54.2,
+            "end": 56.0,
+            "text": " So some of you may have heard of LIGO."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 56.0,
+            "end": 59.760000000000005,
+            "text": " That's the observatory that detected gravitational waves in the late 2015."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 59.760000000000005,
+            "end": 62.96,
+            "text": " They actually put out some of their research and notebook form."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 62.96,
+            "end": 66.88,
+            "text": " So I have one of their notebooks pulled up here, which walks you through how you can replicate"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 66.88,
+            "end": 69.64,
+            "text": " some of their processing using their own data."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 69.64,
+            "end": 75.72,
+            "text": " And you can see that this isn't just Python code, but they also have some markdown code,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 75.72,
+            "end": 81.68,
+            "text": " which gets displayed as the instructions and also describes exactly what's going on here."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 82.24000000000001,
+            "end": 86.16000000000001,
+            "text": " But you can see if we scroll down here, we have a lot of markdown code that's describing"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 86.16000000000001,
+            "end": 87.16000000000001,
+            "text": " what's going on."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 87.16000000000001,
+            "end": 90.76,
+            "text": " We see some Python code and we see some charts here."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 90.76,
+            "end": 94.92,
+            "text": " So the way that some of these notebooks are laid out, it almost looks like a blog post"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 94.92,
+            "end": 97.80000000000001,
+            "text": " or textbook or something like that."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 97.80000000000001,
+            "end": 103.96000000000001,
+            "text": " But these charts and everything that we see here, these aren't just static visualizations"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 103.96000000000001,
+            "end": 106.84,
+            "text": " like some PDF file or something like that."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 106.84,
+            "end": 111.04,
+            "text": " These are visualizations that were produced right here in the browser by the code that we're"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 111.08000000000001,
+            "end": 116.0,
+            "text": " looking at and we can even tweak this code and rerun these cells to get different results."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 116.0,
+            "end": 121.0,
+            "text": " So for example here, we see this chart that was produced by this code here."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 121.0,
+            "end": 126.96000000000001,
+            "text": " And I've actually come into this cell here, then I can change this X axis label instead"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 126.96000000000001,
+            "end": 128.28,
+            "text": " of an S there."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 128.28,
+            "end": 129.96,
+            "text": " I can change that to seconds."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 129.96,
+            "end": 135.12,
+            "text": " And if I rerun that cell, then you can see that this plot gets recreated right here"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 135.12,
+            "end": 137.68,
+            "text": " within our browser interactively."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 137.76000000000002,
+            "end": 142.32,
+            "text": " So you can see how that's a really cool concept of being able to interact with the data"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 142.32,
+            "end": 143.6,
+            "text": " and the code in this way."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 143.6,
+            "end": 148.08,
+            "text": " And you can see why notebooks like this would be becoming very popular."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 148.08,
+            "end": 149.84,
+            "text": " So that's what we're going to do in this video."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 149.84,
+            "end": 155.76000000000002,
+            "text": " We're going to learn how we can get Jupiter installed and how we can create our own notebooks,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 155.76000000000002,
+            "end": 160.76000000000002,
+            "text": " get set up with different kernels within these notebooks and also how to navigate around,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 160.76000000000002,
+            "end": 163.92000000000002,
+            "text": " execute code and also some cool tips and tricks."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 163.92000000000002,
+            "end": 167.52,
+            "text": " Okay, so let's go ahead and get started with installing Jupiter."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 167.52,
+            "end": 171.76000000000002,
+            "text": " So I have the Jupiter documentation pulled up here on their installation page."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 171.76000000000002,
+            "end": 179.44,
+            "text": " And you can see that they actually recommend installing Jupiter by using the Anaconda Python distribution."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 179.44,
+            "end": 183.84,
+            "text": " And I have a separate video where I walk through the installation of anaconda and some of the benefits"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 183.84,
+            "end": 185.08,
+            "text": " that you get from that."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 185.08,
+            "end": 189.48000000000002,
+            "text": " And one of those benefits is that Jupiter comes bundled in with that installation."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 189.48000000000002,
+            "end": 195.0,
+            "text": " So I'm going to use Jupiter for this walkthrough, using the Anaconda distribution."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 195.0,
+            "end": 201.24,
+            "text": " But if you don't want to use Anaconda, then they also have the PIP installation instructions here as well."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 201.24,
+            "end": 206.6,
+            "text": " So either method is up to you, but I would recommend installing anaconda."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 206.6,
+            "end": 208.52,
+            "text": " And that's what I'm going to use for this video."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 208.52,
+            "end": 214.28,
+            "text": " So once you run through the process of either installing anaconda or doing the PIP installs,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 214.28,
+            "end": 217.56,
+            "text": " then now we can just pull up our terminals here."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 217.56,
+            "end": 224.28,
+            "text": " And I'm going to kill that notebook server that was running the LIGO notebooks."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 224.28,
+            "end": 232.36,
+            "text": " And I'm going to CD into a blank directory here that is completely empty."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 232.36,
+            "end": 234.36,
+            "text": " So now I'm starting from scratch in this directory."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 234.36,
+            "end": 239.56,
+            "text": " If I do an LS-LA on a Mac, this is going to list out all the files and directories."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 239.56,
+            "end": 241.88,
+            "text": " And you can see that it's completely empty."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 241.88,
+            "end": 248.92000000000002,
+            "text": " So now within this demo directory to start a new notebook, we just have to say Jupiter notebook."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 248.92,
+            "end": 254.44,
+            "text": " And if I run that, it's going to start a server and pop up with this dashboard here."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 254.44,
+            "end": 258.52,
+            "text": " And this is on our local host, port 888."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 258.52,
+            "end": 262.36,
+            "text": " Now that server that we started up in our terminal, you have to leave that running."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 262.36,
+            "end": 264.2,
+            "text": " That's called a notebook server."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 264.2,
+            "end": 268.12,
+            "text": " And if we were to close that window and shut down that server,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 268.12,
+            "end": 272.59999999999997,
+            "text": " then we wouldn't be able to access our notebooks within our local host."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 272.59999999999997,
+            "end": 273.96,
+            "text": " So you have to leave that running."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 273.96,
+            "end": 277.71999999999997,
+            "text": " And you can see that currently in our dashboard here that we don't have much here."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 277.72,
+            "end": 283.40000000000003,
+            "text": " If we had any files or folders in that test directory, where we started that notebook server from,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 283.40000000000003,
+            "end": 285.40000000000003,
+            "text": " then those would show up here."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 285.40000000000003,
+            "end": 287.8,
+            "text": " But that directory was completely empty."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 287.8,
+            "end": 290.12,
+            "text": " So we don't have anything here yet."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 290.12,
+            "end": 293.96000000000004,
+            "text": " Okay, so let's go ahead and jump right into creating a new notebook."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 293.96000000000004,
+            "end": 298.04,
+            "text": " And in order to create a new notebook, you're going to have to have a kernel."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 298.04,
+            "end": 302.12,
+            "text": " And the kernels are basically what programming language that you want to use."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 302.12,
+            "end": 306.84000000000003,
+            "text": " So for Python, we could also have a separate kernel for Python 2."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 306.91999999999996,
+            "end": 310.28,
+            "text": " And we'll go over how to set that up here in a little bit."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 310.28,
+            "end": 314.11999999999995,
+            "text": " But for now, I'm just going to go ahead and create a new notebook."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 314.11999999999995,
+            "end": 317.0,
+            "text": " And this is going to say Python root."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 317.0,
+            "end": 320.44,
+            "text": " And Python root on my machine is Python 3."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 320.44,
+            "end": 322.52,
+            "text": " And so I'm going to go ahead and select that."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 322.52,
+            "end": 326.2,
+            "text": " Okay, so now we have a completely blank notebook here."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 326.2,
+            "end": 329.23999999999995,
+            "text": " Now, if this is your first time using a Jupyter notebook,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 329.23999999999995,
+            "end": 333.55999999999995,
+            "text": " then I would recommend coming up here and clicking on this help section here."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 333.56,
+            "end": 336.68,
+            "text": " And let first let's go to this user interface tour."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 336.68,
+            "end": 341.72,
+            "text": " Now, this tour will give a pop up on your screen that you can just use your arrow keys to scroll through."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 341.72,
+            "end": 343.4,
+            "text": " And it'll show you where certain things are."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 343.4,
+            "end": 347.8,
+            "text": " So they're showing us how to change the file name for the notebook."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 347.8,
+            "end": 353.4,
+            "text": " And how some of these menu bars what the icons mean and things like that."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 353.4,
+            "end": 355.16,
+            "text": " And also the mode indicators."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 355.16,
+            "end": 358.44,
+            "text": " It'll just kind of walk you through how everything's laid out."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 358.44,
+            "end": 361.56,
+            "text": " But for now, I'm going to go ahead and exit out of that."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 361.56,
+            "end": 364.92,
+            "text": " And also let's go up here back to this help menu."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 364.92,
+            "end": 367.96,
+            "text": " And now let's click on this keyboard shortcuts."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 367.96,
+            "end": 373.16,
+            "text": " Now, depending if you're on Mac or Windows, these modify keys may be different for you."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 373.16,
+            "end": 377.64,
+            "text": " But if you do scroll down here, it shows you all the keyboard shortcuts that you can use within"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 377.64,
+            "end": 379.16,
+            "text": " either command mode or edit mode."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 379.16,
+            "end": 381.72,
+            "text": " And we'll talk about both of those in just a second."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 381.72,
+            "end": 384.28,
+            "text": " So I'm going to go ahead and close this down."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 384.28,
+            "end": 389.56,
+            "text": " But if you ever do want to see either of those again, the user interface tour or the keyboard shortcuts,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 389.64,
+            "end": 391.32,
+            "text": " they're right here in the help menu."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 391.32,
+            "end": 394.44,
+            "text": " OK, so the first thing that I'm going to do with our notebook is I'm just going to go"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 394.44,
+            "end": 397.08,
+            "text": " up here and change this from untitled."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 397.08,
+            "end": 400.52,
+            "text": " And I'm just going to call this testing jupiter."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 400.52,
+            "end": 402.52,
+            "text": " And I'll go ahead and hit OK there."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 402.52,
+            "end": 407.32,
+            "text": " So now that re-names our I Python notebook file."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 407.32,
+            "end": 411.4,
+            "text": " OK, so now let's actually look at adding some content to our notebook."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 411.4,
+            "end": 413.8,
+            "text": " So notebooks have two different modes."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 413.8,
+            "end": 417.48,
+            "text": " They have something called command mode and the other is edit mode."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 417.56,
+            "end": 421.8,
+            "text": " So command mode allows us to perform actions like adding and deleting cells."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 421.8,
+            "end": 425.72,
+            "text": " And you can put yourself in command mode by hitting the escape key."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 425.72,
+            "end": 428.92,
+            "text": " And the edit mode will allow us to edit ourselves."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 428.92,
+            "end": 432.44,
+            "text": " And you can put yourself in edit mode by hitting the inner key."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 432.44,
+            "end": 436.36,
+            "text": " And we can also just click into a cell to enter edit mode."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 436.36,
+            "end": 440.44,
+            "text": " And you can see when I did that, we got this green highlight around the cell."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 440.44,
+            "end": 443.16,
+            "text": " So that's an indication that we're in edit mode."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 443.16,
+            "end": 446.28000000000003,
+            "text": " And another indication is up here in the top right."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 446.35999999999996,
+            "end": 449.15999999999997,
+            "text": " You see that we have this pencil icon here."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 449.15999999999997,
+            "end": 452.59999999999997,
+            "text": " If I help her over that, you can see that that says edit mode."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 452.59999999999997,
+            "end": 456.35999999999996,
+            "text": " Now, if I hit the escape key to go back to command mode,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 456.35999999999996,
+            "end": 461.32,
+            "text": " then you can see that that pencil disappears and also our cell here turned blue."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 461.32,
+            "end": 462.76,
+            "text": " But I did want to edit that cell."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 462.76,
+            "end": 465.23999999999995,
+            "text": " So let's go ahead and just click in there again."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 465.23999999999995,
+            "end": 467.55999999999995,
+            "text": " And now let's just add some simple code."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 467.55999999999995,
+            "end": 472.28,
+            "text": " So I'm just going to do a simple print hello world."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 472.28,
+            "end": 475.32,
+            "text": " OK, so now that we have some code within our cell,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 475.4,
+            "end": 476.76,
+            "text": " how do we execute this?"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 476.76,
+            "end": 482.12,
+            "text": " So if I just press enter, you can see that I'm just adding more lines to my Python code here."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 483.15999999999997,
+            "end": 488.04,
+            "text": " So if I want to execute this code, then I can come up here to this cell menu."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 488.04,
+            "end": 490.28,
+            "text": " And you can see that we have three different options here."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 490.28,
+            "end": 494.36,
+            "text": " I can either run the cell, run the cell and select below,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 494.36,
+            "end": 496.92,
+            "text": " or run the cell and insert below."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 496.92,
+            "end": 498.84,
+            "text": " So let's go ahead and walk through these."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 498.84,
+            "end": 502.6,
+            "text": " So if I just run the cell, then you can see that"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 502.68,
+            "end": 507.88,
+            "text": " executes the code that was in our cell and displays the output below here."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 507.88,
+            "end": 510.92,
+            "text": " And the cell that we just ran is still selected."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 510.92,
+            "end": 516.76,
+            "text": " Now, if I come up here and do a run cell and select below,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 516.76,
+            "end": 521.0,
+            "text": " if I do that, then you can see that executes the code in our cell."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 521.0,
+            "end": 525.16,
+            "text": " And then it selected the cell below that one."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 525.16,
+            "end": 527.72,
+            "text": " Now, if there isn't a cell below it, which there wasn't,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 527.72,
+            "end": 530.28,
+            "text": " then it will just insert a cell there."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 530.36,
+            "end": 534.6,
+            "text": " So if I select this top cell again and rerun that,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 534.6,
+            "end": 537.0,
+            "text": " then you can see that it didn't add another cell,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 537.0,
+            "end": 541.72,
+            "text": " but it did execute that code and then select that cell below that."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 541.72,
+            "end": 548.92,
+            "text": " And lastly, if I just choose our top cell here again and do this run and insert below,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 548.92,
+            "end": 552.4399999999999,
+            "text": " you can see that even though there was an empty cell below here,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 552.4399999999999,
+            "end": 559.0,
+            "text": " it still inserted this cell below the cell that we just executed."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 559.0,
+            "end": 563.0,
+            "text": " So those are the differences between those three different options there."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 563.0,
+            "end": 566.36,
+            "text": " And the shortcut keys for those, at least on a Mac,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 566.36,
+            "end": 571.8,
+            "text": " is control enter to just execute the cell that you're currently in and stay there."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 571.8,
+            "end": 577.16,
+            "text": " Shift enter will execute the cell and move to the next one."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 577.16,
+            "end": 580.52,
+            "text": " So that's execute the cell and select below."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 580.52,
+            "end": 585.72,
+            "text": " And the option enter is to execute the cell and insert below."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 585.72,
+            "end": 588.6,
+            "text": " So you can see that that inserted another cell below"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 588.6,
+            "end": 591.4,
+            "text": " after I executed that content."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 591.4,
+            "end": 595.64,
+            "text": " Now for the rest of the video, I'm going to be using those keyboard shortcuts just so that I can"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 595.64,
+            "end": 600.6,
+            "text": " move a little bit more quickly here. I'm not going to be coming up and clicking on the cell to run the"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 600.6,
+            "end": 606.36,
+            "text": " cell every time. So if you see code executing, it's because I'm using those keyboard shortcuts."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 606.9200000000001,
+            "end": 612.28,
+            "text": " Now one thing about the Python code here is that this actually behaves kind of like an interactive prompt."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 612.28,
+            "end": 615.1600000000001,
+            "text": " So I don't actually have to print this out here."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 615.24,
+            "end": 621.48,
+            "text": " If I instead just came in here and did hello world, just like we would if we started up Python"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 621.48,
+            "end": 626.4399999999999,
+            "text": " and the terminal or something like that. If I go ahead and rerun that, then you can see that we get"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 626.4399999999999,
+            "end": 631.9599999999999,
+            "text": " the same output. Okay, so you may have noticed these incrementing numbers here beside the cell,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 631.9599999999999,
+            "end": 637.0799999999999,
+            "text": " where it says in 13 and out 13 here. Now this is something that you have to get used to in"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 637.0799999999999,
+            "end": 642.1999999999999,
+            "text": " working with these notebooks. So these cells don't necessarily have to be executed from top to"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 642.2,
+            "end": 647.72,
+            "text": " bottom like we're used to in regular scripts. So these numbers show us the order in which"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 647.72,
+            "end": 655.6400000000001,
+            "text": " these cells were executed. So for example, if I replace this top code here and I just say name is equal"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 655.6400000000001,
+            "end": 663.4000000000001,
+            "text": " to John and I execute that. Now currently that doesn't give us any output, but in this next cell,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 663.4000000000001,
+            "end": 669.08,
+            "text": " I'm just going to say name and go ahead and run that. You can see that the output is John."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 669.08,
+            "end": 675.0,
+            "text": " Now that's what we'd expect so far. But in this next cell, I'm going to reset this name value here."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 675.0,
+            "end": 680.6800000000001,
+            "text": " And I'm just going to say name is equal to Corey and I'm going to go ahead and run that."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 680.6800000000001,
+            "end": 686.5200000000001,
+            "text": " And now if I come back here to this top cell and rerun this code here, now you can see that"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 686.5200000000001,
+            "end": 691.72,
+            "text": " that name variable printed out as having the value of Corey, even though we didn't make that"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 691.72,
+            "end": 698.2,
+            "text": " assignment until after that cell. And it's because these numbers here determine the execution order."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 698.6,
+            "end": 703.0,
+            "text": " Not just how things are assigned from top to bottom. Now with that said, you still want these"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 703.0,
+            "end": 708.0400000000001,
+            "text": " notebooks to be readable and easy to understand. So I'm still suggest putting things in the correct order"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 708.0400000000001,
+            "end": 714.2800000000001,
+            "text": " from top to bottom. But if you ever have a variable that doesn't have the value that you think"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 714.2800000000001,
+            "end": 718.12,
+            "text": " it should have, then you might want to check these numbers here on the side to make sure that your"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 718.12,
+            "end": 723.48,
+            "text": " execution order isn't out of whack or anything like that. Now if you do get things mixed up and you"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 723.5600000000001,
+            "end": 729.8000000000001,
+            "text": " just want to treat this like a normal script and run everything from top to bottom, then we can"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 729.8000000000001,
+            "end": 736.44,
+            "text": " come up here to this cell menu here and we can just click on run all and that will run all of the"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 736.44,
+            "end": 742.36,
+            "text": " cells from top to bottom. Now if I rerun that, then you can see that it prints out all of these"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 742.36,
+            "end": 747.88,
+            "text": " numbers here are 1920, they're all in order from top to bottom. And our name variable is what we"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 747.88,
+            "end": 753.56,
+            "text": " would expect in a regular script. And also you may have seen in that cell drop down here that we"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 753.56,
+            "end": 761.32,
+            "text": " also have the options of being able to execute all of the cells above or below our current cell."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 761.32,
+            "end": 766.52,
+            "text": " So if you have some cells that take a long time to compute and only want to re-execute all of"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 766.52,
+            "end": 772.2,
+            "text": " the cells below that point, then you have the flexibility to do that. Okay, so that's how you"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 772.2,
+            "end": 777.4,
+            "text": " execute some basic code from within the cells. So now let's look at how we can add some markup."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 777.88,
+            "end": 784.4399999999999,
+            "text": " So markup is text that gets translated to HTML and we can use it within our notebooks to explain"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 784.4399999999999,
+            "end": 790.04,
+            "text": " exactly what's going on. And we saw a lot of that and the LIGO example at the beginning of the video."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 790.04,
+            "end": 795.24,
+            "text": " So let's say that I wanted to add some mark down to the top of this document here. So first I'm"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 795.24,
+            "end": 801.48,
+            "text": " going to select this top cell and now I'm going to add a new cell to the top by going insert"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 801.48,
+            "end": 807.08,
+            "text": " and then insert cell above. And now with that top cell selected, I'm going to come up here and click"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 807.08,
+            "end": 814.2800000000001,
+            "text": " cell go down to cell type and I'm going to choose mark down. Now this isn't a markdown tutorial,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 814.2800000000001,
+            "end": 820.44,
+            "text": " so I'm not going to go into detail about exactly what markdown text gets translated in HTML."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 820.44,
+            "end": 825.64,
+            "text": " But I'm just going to drop in some sample markdown from a snippet's file that I have pulled"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 825.64,
+            "end": 831.5600000000001,
+            "text": " up here. So I'm just going to grab all of this sample markdown here. And I'm just going to paste this"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 831.7199999999999,
+            "end": 836.1199999999999,
+            "text": " into our top cell. Now you can see that while we're still on our edit mode here, it kind of gives"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 836.1199999999999,
+            "end": 842.1199999999999,
+            "text": " us a little sample of what we're going to get once we actually execute this cell. But we still have"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 842.1199999999999,
+            "end": 846.5999999999999,
+            "text": " our markdown here that hasn't been translated completely yet. So I'm going to go ahead and just"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 846.5999999999999,
+            "end": 852.52,
+            "text": " run that by hitting control enter. Then when we run that, you can see that our markdown got translated"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 852.52,
+            "end": 860.68,
+            "text": " to HTML. So we have a header here, a header 2, a list and we have some italics and bold and"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 860.76,
+            "end": 865.7199999999999,
+            "text": " things like that. Okay, so that's how you can add markdown to a notebook. Now let's take a look at"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 865.7199999999999,
+            "end": 871.7199999999999,
+            "text": " some other useful features that we can use within these notebooks. So our current kernel here is"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 871.7199999999999,
+            "end": 878.28,
+            "text": " using Python. So any normal code that we add to ourselves here will be interpreted as Python code."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 878.28,
+            "end": 883.0,
+            "text": " But there are some special commands that we can use within ourselves that won't just be seen as"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 883.0,
+            "end": 889.16,
+            "text": " Python code. So for example here, I'm going to add another cell here below this."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 890.12,
+            "end": 895.9599999999999,
+            "text": " So one of these special commands is if you put an exclamation point, then it will interpret"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 895.9599999999999,
+            "end": 902.6,
+            "text": " this command as a bash command. So if I do exclamation point and do like a hip list and run that,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 903.16,
+            "end": 908.6,
+            "text": " then you can see that the output that you get from that would be the same as the output if you were"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 908.6,
+            "end": 913.0799999999999,
+            "text": " to run that command from both in the command line. So that's kind of cool that you can run these"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 913.0799999999999,
+            "end": 918.4399999999999,
+            "text": " bash commands from directly within the notebook. Now these notebooks also come with a bunch of"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 918.44,
+            "end": 924.0400000000001,
+            "text": " built-in commands that they call magic. So if you've looked at notebooks before, then you may have"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 924.0400000000001,
+            "end": 931.08,
+            "text": " seen these. These are the ones that begin with either 1% sign or 2% signs. So the single percent"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 931.08,
+            "end": 936.7600000000001,
+            "text": " sign means that the commands arguments will all come from that same line and those are called line"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 936.7600000000001,
+            "end": 944.7600000000001,
+            "text": " magic and the 2% signs. These mean that the entire cell will be used as that commands arguments."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 944.84,
+            "end": 951.56,
+            "text": " And those are called cell magic. So we can actually use one of these magic commands to list all of the"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 951.56,
+            "end": 957.96,
+            "text": " other available commands. And the command to list all of those is called LS magic. So if I put a"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 957.96,
+            "end": 965.88,
+            "text": " percent sign and do LS magic and then run that cell. So now you can see that lists out all of these magic"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 965.88,
+            "end": 972.92,
+            "text": " commands that we can use and it splits these up into line magic's here and cell magic's here. So let's"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 973.0799999999999,
+            "end": 978.76,
+            "text": " go ahead and take a look at a couple of these. So I'm going to go ahead and insert a cell below here"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 978.76,
+            "end": 985.0,
+            "text": " so that we can still see all of these magic as we're working with these. So now if I wanted to"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 985.0,
+            "end": 991.4799999999999,
+            "text": " print out my current working directory, then I could just use a single percent sign here and do a"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 992.12,
+            "end": 997.9599999999999,
+            "text": " PWD for print working directory. If I run that, then you can see that it shows the directory that"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 998.0400000000001,
+            "end": 1004.0400000000001,
+            "text": " we're currently in. And you can see in this list of available line magic, they also have an LS here."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1004.0400000000001,
+            "end": 1010.44,
+            "text": " So I can list the files and folders within that directory by doing an LS. And if I run that,"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1010.44,
+            "end": 1016.6,
+            "text": " you can see that currently we just have our single i Python notebook file. Now I can also pass"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1016.6,
+            "end": 1023.24,
+            "text": " normal commands to these just like I would within a terminal. So if I do an LS-LA, then it'll do the"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1023.24,
+            "end": 1029.4,
+            "text": " long form of those and you can see that there are more files that at least out the users and"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1029.4,
+            "end": 1034.52,
+            "text": " permissions and things like that. Okay so those two commands that I just showed you are just similar to"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1034.52,
+            "end": 1039.4,
+            "text": " just being able to run bash commands within our notebook, which we've already looked at. But there"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1039.4,
+            "end": 1045.08,
+            "text": " are some of these magic commands that give us some functionality beyond just the bash commands. So"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1045.08,
+            "end": 1050.68,
+            "text": " one of the more common magic commands that you'll see within notebooks is the map plot lib"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1050.68,
+            "end": 1060.6000000000001,
+            "text": " in line command. And that is map plot lib and then in line. So what that does is it allows"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1060.6000000000001,
+            "end": 1067.3200000000002,
+            "text": " map plot lib charts to be displayed within our notebook. So I'm actually not going to execute this"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1067.3200000000002,
+            "end": 1074.3600000000001,
+            "text": " just yet. And I'm going to execute our insert a cell below here. And first I'm going to grab"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1074.36,
+            "end": 1082.28,
+            "text": " some sample code here from my snippets that will create a very simple map plot lib chart. So I'm"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1082.28,
+            "end": 1087.6399999999999,
+            "text": " just going to go ahead and copy that and paste that in here. Now this sample here is just some"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1087.6399999999999,
+            "end": 1093.6399999999999,
+            "text": " snippet code that I got directly from the map plot lib documentation. So if I paste this in here"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1093.6399999999999,
+            "end": 1099.7199999999998,
+            "text": " and try to run this without first running this in line command. So I'm going to execute this and"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1099.72,
+            "end": 1105.16,
+            "text": " try to show this plot. And you can see that this is just sitting here spinning. It's not doing"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1105.16,
+            "end": 1110.44,
+            "text": " anything. And if we look over here this asterus just means that it's still trying to run this cell"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1110.44,
+            "end": 1116.44,
+            "text": " to completion. So I'm just going to kill this by coming up here to kernel. And I'm just going to do"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1116.44,
+            "end": 1123.0,
+            "text": " a restart and clear output and go ahead and hit yes on that. So now I'm going to try to run this"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1123.0,
+            "end": 1129.4,
+            "text": " again. But first I'm going to execute this map plot lib in line magic command first. So if I run"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1129.4,
+            "end": 1134.44,
+            "text": " that and now you can see that it executed with that one there. Now I'm just going to go ahead and"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1134.44,
+            "end": 1139.96,
+            "text": " try to display this chart within our notebook. So now you can see after we ran that set up command"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1139.96,
+            "end": 1145.72,
+            "text": " there that our plot shows up directly in the notebook. Now this is extremely useful. So this is where"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1145.72,
+            "end": 1150.52,
+            "text": " we really start to see why these notebooks are becoming really popular because to be able to show"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1150.52,
+            "end": 1155.32,
+            "text": " plots and things like that as we're stepping through our code it really helps you explore your data"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1155.32,
+            "end": 1161.8,
+            "text": " and code in real time without needing to rerun the entire script. Okay so let me show you just a"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1161.8,
+            "end": 1168.28,
+            "text": " couple more of these magic commands that I think that you'll find really useful when you start using"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1168.28,
+            "end": 1175.08,
+            "text": " these notebooks. So we can see that one of the cell magic commands here is this percent sign"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1175.3999999999999,
+            "end": 1182.6,
+            "text": " 2% signs HTML and that will allow us to render HTML directly without using the mark down"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1182.6,
+            "end": 1188.76,
+            "text": " that we looked that before. And this is a cell magic command which means that the entire cell"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1189.56,
+            "end": 1194.9199999999998,
+            "text": " will be rendered as HTML and not just the single line. So just to show you an example this I'm"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1194.9199999999998,
+            "end": 1200.84,
+            "text": " going to go back to my snippets code here. I'm just going to grab an i-frame and this i-frame is just"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1200.9199999999998,
+            "end": 1208.12,
+            "text": " going to pull up one of my other YouTube videos. So if I go ahead and run this cell then you can see"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1208.12,
+            "end": 1215.0,
+            "text": " that we can actually embed this i-frame directly in our notebook here. And really you can use that"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1215.0,
+            "end": 1221.32,
+            "text": " to render any kind of HTML that you'd want. So you can render images or links or anything like that"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1221.32,
+            "end": 1226.84,
+            "text": " directly within the notebook here. So I'm not going to show an example of all of these commands"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1226.84,
+            "end": 1231.32,
+            "text": " but I do kind of want to highlight a couple of things that you can do. So you can see that they also"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1231.32,
+            "end": 1237.1599999999999,
+            "text": " have a JavaScript command here. So that would be everything that you wrote in that cell would get"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1237.1599999999999,
+            "end": 1243.56,
+            "text": " interpreted as JavaScript code. You can see that they have a bash one here so that you can actually"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1243.56,
+            "end": 1249.1599999999999,
+            "text": " write out a series of bash commands and one so. Now there's also a useful magic command here that"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1249.16,
+            "end": 1257.0800000000002,
+            "text": " we can use to time our Python code. And that is this time it command here. So if I grab that I'm"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1257.0800000000002,
+            "end": 1263.48,
+            "text": " going to go ahead and insert another cell here at the bottom. And I'm going to use this time it command."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1264.44,
+            "end": 1269.96,
+            "text": " Now you may have used time it in your regular Python scripts before but this allows us to easily"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1269.96,
+            "end": 1275.8000000000002,
+            "text": " add that functionality into our notebooks with just this one short command. So let's say that you wanted"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1275.8,
+            "end": 1282.36,
+            "text": " to time a list comprehension where you squared the numbers up to a thousand or something like that."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1282.36,
+            "end": 1288.2,
+            "text": " So I think I have that example. Yeah, so I have that example here in my snippets. So I'm just"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1288.2,
+            "end": 1294.36,
+            "text": " going to go ahead and grab that and paste it in. And now if we run that cell then you can see it's"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1294.36,
+            "end": 1300.28,
+            "text": " actually going to run that time it command on our code there. And then you can see that the output"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1300.36,
+            "end": 1305.8,
+            "text": " prints the output from that time it command and tells us the average time that it took to execute"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1305.8,
+            "end": 1311.8,
+            "text": " that. So that can be really useful if you want to compare the execution time of different functions"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1311.8,
+            "end": 1317.0,
+            "text": " and things like that. You can just add that time it command to the top of your cell and run those"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1317.0,
+            "end": 1322.2,
+            "text": " for multiple functions and get the output right below your cells. And like I said there's plenty more"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1322.2,
+            "end": 1328.12,
+            "text": " that you can do with those magic commands. So if you do just run this L.S. magic command then you can see"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1328.1999999999998,
+            "end": 1332.6799999999998,
+            "text": " all the ones that are available for you here and you can just play around with any of these that you'd"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1332.6799999999998,
+            "end": 1339.2399999999998,
+            "text": " like. Now these Jupiter notebooks also have the ability to render certain things within the notebook"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1339.2399999999998,
+            "end": 1347.0,
+            "text": " without any kind of magic commands. So for example we can also display a Pandas data frame"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1347.0,
+            "end": 1353.6399999999999,
+            "text": " from directly within a notebook. Now I thought I had a snippet for this but apparently I don't so I'll"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1353.72,
+            "end": 1360.68,
+            "text": " just go ahead and write this out really quick. So if we want to import Pandas I'll do import Pandas as"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1360.68,
+            "end": 1368.3600000000001,
+            "text": " pd and import NumPy as MP and now I'm just going to create a data frame here with some random value."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1368.3600000000001,
+            "end": 1375.88,
+            "text": " So I'll do a Pandas data frame and I'm just going to put some random NumPy values in here so I'll do"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1375.96,
+            "end": 1387.5600000000002,
+            "text": " MP.random.randn and I will pass in 10 and 5 there and then underneath here I'm just going to go ahead"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1387.5600000000002,
+            "end": 1394.0400000000002,
+            "text": " and print out that data frame. So if I run that code then you can see that just by printing out this"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1394.0400000000002,
+            "end": 1401.0,
+            "text": " data frame here it actually outputs that directly within our notebook in a nice readable form."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1401.0,
+            "end": 1408.04,
+            "text": " And so if I was to do a df head there and rerun that then you can see it does the same thing with"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1408.04,
+            "end": 1413.08,
+            "text": " just those first few rows. Now if you don't know what these Pandas data frames are that's not a"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1413.08,
+            "end": 1417.64,
+            "text": " big deal. I just want to show you how you can display certain things within the notebooks that"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1417.64,
+            "end": 1423.48,
+            "text": " may be hard to visualize or display using a normal Python script. Okay so another thing that I wanted"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1423.48,
+            "end": 1429.64,
+            "text": " to go over as far as these notebooks goes is that you can export these notebooks in several different"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1429.64,
+            "end": 1435.48,
+            "text": " formats. So if I wanted to export this notebook in HTML so that I could add it to my blog or something"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1435.48,
+            "end": 1442.0400000000002,
+            "text": " like that then I could just come up here to file. I could come to download as and you can see that we"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1442.0400000000002,
+            "end": 1448.0400000000002,
+            "text": " have a lot of different options here. We could download this as a Python file. I want to choose"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1448.0400000000002,
+            "end": 1454.8400000000001,
+            "text": " HTML so I'll download that as an HTML and if I open up that file I just downloaded they can see that"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1454.9199999999998,
+            "end": 1460.9199999999998,
+            "text": " we have an HTML version of this. Now these cells here I can't edit these since now it's HTML"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1460.9199999999998,
+            "end": 1466.28,
+            "text": " but I could post this in a blog or something like that and you can see that it's nice and readable"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1466.28,
+            "end": 1471.9599999999998,
+            "text": " has all of our code and all of the output. Now if you actually wanted to share this notebook file"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1472.6799999999998,
+            "end": 1479.32,
+            "text": " with somebody then what is actually in these notebook files. So let me go ahead and open one of these"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1480.04,
+            "end": 1484.84,
+            "text": " up and that's not the terminal window I want. I'll go ahead and open up this blank one here."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1484.84,
+            "end": 1492.12,
+            "text": " So now if I do an L.S. here we can see that I have our i Python notebook file here. So let's go ahead"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1492.12,
+            "end": 1497.96,
+            "text": " and see what this looks like if we open this up within a text editor. So I just opened up our"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1497.96,
+            "end": 1505.3999999999999,
+            "text": " notebook file here within sublime text and we can see that it's really just a JSON file that has"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1505.48,
+            "end": 1510.52,
+            "text": " all of the information in here that we need. So that's how these files are actually structured in the"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1510.52,
+            "end": 1516.1200000000001,
+            "text": " background. Okay so another thing that I wanted to mention about these notebooks is at the beginning"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1516.1200000000001,
+            "end": 1524.44,
+            "text": " of this video I mentioned that we could create multiple kernels using multiple versions of Python."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1524.44,
+            "end": 1531.88,
+            "text": " So if I do a new notebook here you can see that we have Python root which on my machine is Python"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1531.96,
+            "end": 1539.4,
+            "text": " 3. You can see also have this Python 2 kernel here. So how do you go about installing a Python 2 kernel?"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1539.4,
+            "end": 1543.96,
+            "text": " Now this is another instance where I think it's a little bit more convenient to go with the"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1543.96,
+            "end": 1550.92,
+            "text": " Anaconda installation because with the Condor Virtual environment set up all you have to do is"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1550.92,
+            "end": 1556.2800000000002,
+            "text": " install Jupiter within those virtual environments and then they will come up here as an option"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1556.28,
+            "end": 1564.28,
+            "text": " as a kernel when you create a new notebook. So really this Python 2 7 here is just a"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1564.28,
+            "end": 1572.6,
+            "text": " Condor environment that came with Anaconda. If I do a Condor ENV list then you can see that that Python 2 7"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1572.6,
+            "end": 1579.3999999999999,
+            "text": " is just in here in my Anaconda environments. And I go over how to create those Anaconda environments"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1579.3999999999999,
+            "end": 1585.96,
+            "text": " in my other Anaconda installation video. Now if you didn't go with the Anaconda installation then you"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1586.1200000000001,
+            "end": 1593.96,
+            "text": " can install a Python 2 kernel. If you go to their website then they have the PIP installation"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1593.96,
+            "end": 1600.1200000000001,
+            "text": " instructions that you need to go through in order to install a Python 2 kernel. Okay and before I"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1600.1200000000001,
+            "end": 1605.16,
+            "text": " in the video here there's one last thing that I wanted to mention is that if you'd like some"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1605.16,
+            "end": 1610.68,
+            "text": " practice or to see how other people are using these notebooks then you can find a lot of examples"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1610.76,
+            "end": 1617.88,
+            "text": " online. If you do a Google search for for Jupiter galleries one of the top results is this"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1617.88,
+            "end": 1624.3600000000001,
+            "text": " IPython GitHub page. Now there are also newer Jupiter notebooks on here also but they had"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1624.3600000000001,
+            "end": 1630.76,
+            "text": " made this page before the name change so it still says IPython here. But if you go to this page then"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1630.76,
+            "end": 1636.6000000000001,
+            "text": " there are a lot of examples of notebooks that you can actually download directly and play around with."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1636.6799999999998,
+            "end": 1642.76,
+            "text": " So for example I'll just scroll down here to introductory tutorials and after I clicked on that"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1643.32,
+            "end": 1649.7199999999998,
+            "text": " go here to collection of notebooks and from here we see a lot of sample notebooks that we can play"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1649.7199999999998,
+            "end": 1656.28,
+            "text": " around with so they have one about cell magic and things like that. So if I get come down and click on"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1656.28,
+            "end": 1663.8,
+            "text": " this example for a trapezoid rule then you can see within this notebook here that they have some"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1664.68,
+            "end": 1669.96,
+            "text": " mathematical formulas they have some cells that have some cells with some code and they also have"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1669.96,
+            "end": 1675.8,
+            "text": " some visualizations down here at the bottom. So if I wanted to I could actually come up here to the"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1675.8,
+            "end": 1682.52,
+            "text": " top right of this notebook and download this and so now I have that IPython notebook in my"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1682.52,
+            "end": 1690.36,
+            "text": " downloads folder. So I'm just going to move that to my Jupiter demo I'm just going to say move from my"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1690.4399999999998,
+            "end": 1696.4399999999998,
+            "text": " downloads folder and that was called a trapezoid rule and I'm just going to move it into the"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1696.4399999999998,
+            "end": 1702.84,
+            "text": " directory that I'm currently within here. So now if I do an L.S then we can see that we have that"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1702.84,
+            "end": 1710.36,
+            "text": " notebook in our demo directory there. So now I'm going to go back to our dashboard and reload this."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1710.36,
+            "end": 1717.4799999999998,
+            "text": " You can see now we have that trapezoid rule notebook. So now I can click on that and I will just"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1717.48,
+            "end": 1724.3600000000001,
+            "text": " keep that as the Python 3 kernel and click OK. And now you can see that we have that sample notebook"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1724.3600000000001,
+            "end": 1730.6,
+            "text": " that we can play around with on our own. So now we can see all of the cells that we saw on the"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1730.6,
+            "end": 1736.2,
+            "text": " website and if we want to see how they did something so for example if I wanted to see how they created"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1736.2,
+            "end": 1743.32,
+            "text": " this formula then we can just click on this cell and go into edit mode and we can see exactly how they"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1743.32,
+            "end": 1749.0,
+            "text": " created that and if I rerun that cell it reruns that code and creates that formula again."
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1749.8,
+            "end": 1755.1599999999999,
+            "text": " OK so I think that's going to do it for this video. I hope this gave you all an idea for how you can"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1755.1599999999999,
+            "end": 1760.52,
+            "text": " begin using these Jupiter notebooks. They're really become popular. It's a great way to explore"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1760.52,
+            "end": 1767.0,
+            "text": " your data and your code and an interactive way. It's great for displaying plots and charts and"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1767.0,
+            "end": 1771.48,
+            "text": " panes data frames and all kinds of different things. And it's also something that's already being"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1771.48,
+            "end": 1776.76,
+            "text": " used in real research. So for example we saw the LIGO notebook at the beginning of this video which"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1776.76,
+            "end": 1782.76,
+            "text": " showed some of their gravitational wave research and notebook form. So it's definitely something that's"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1782.76,
+            "end": 1787.08,
+            "text": " nice to know how to use. Now if you do have any questions about what we covered here then feel free"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1787.08,
+            "end": 1791.56,
+            "text": " to ask in the comment section below and I'll do my best to answer those. If you enjoy these tutorials"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1791.56,
+            "end": 1795.48,
+            "text": " or I'd like to support them then there are several ways you can do that. These these ways"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1795.48,
+            "end": 1799.56,
+            "text": " to simply like the video and give it a thumbs up and also it's a huge help to share these videos"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1799.6399999999999,
+            "end": 1803.56,
+            "text": " with anyone who you think would find them useful. And if you have the means you can contribute"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1803.56,
+            "end": 1807.6399999999999,
+            "text": " through Patreon and there's a link to that page in its description section below. Be sure to"
+        },
+        {
+            "number": 17,
+            "title": " Introduction, Setup, and Walkthrough",
+            "start": 1807.6399999999999,
+            "end": 1818.6,
+            "text": " subscribe for future videos and thank you all for watching."
+        }
+    ],
+    "text": " Hey there, how's it going everybody? In this video, we're going to be learning how to get started with using Jupiter notebooks. Now, if you don't know what a Jupiter notebook is, this is basically a way for us to run code interactively within a web browser alongside some visualizations and some markdown text to explain the process of what's going on. Now, this Jupiter project evolved out of iPython. So if you've ever used iPython or heard someone talking about that, then that has now been rolled into this Jupiter project. And there are some good reasons behind that that I won't go into too much detail about here, but they have an entire blog post on their website if anyone is interested. So before we even get started, let me show you why this is useful and how powerful something like this can be. So a lot of scientific institutions are using these notebooks in order to clearly explain exactly how they got the results. And not only can these notebooks show us how they got the results, but we can reproduce the results from within the notebooks themselves. So some of you may have heard of LIGO. That's the observatory that detected gravitational waves in the late 2015. They actually put out some of their research and notebook form. So I have one of their notebooks pulled up here, which walks you through how you can replicate some of their processing using their own data. And you can see that this isn't just Python code, but they also have some markdown code, which gets displayed as the instructions and also describes exactly what's going on here. But you can see if we scroll down here, we have a lot of markdown code that's describing what's going on. We see some Python code and we see some charts here. So the way that some of these notebooks are laid out, it almost looks like a blog post or textbook or something like that. But these charts and everything that we see here, these aren't just static visualizations like some PDF file or something like that. These are visualizations that were produced right here in the browser by the code that we're looking at and we can even tweak this code and rerun these cells to get different results. So for example here, we see this chart that was produced by this code here. And I've actually come into this cell here, then I can change this X axis label instead of an S there. I can change that to seconds. And if I rerun that cell, then you can see that this plot gets recreated right here within our browser interactively. So you can see how that's a really cool concept of being able to interact with the data and the code in this way. And you can see why notebooks like this would be becoming very popular. So that's what we're going to do in this video. We're going to learn how we can get Jupiter installed and how we can create our own notebooks, get set up with different kernels within these notebooks and also how to navigate around, execute code and also some cool tips and tricks. Okay, so let's go ahead and get started with installing Jupiter. So I have the Jupiter documentation pulled up here on their installation page. And you can see that they actually recommend installing Jupiter by using the Anaconda Python distribution. And I have a separate video where I walk through the installation of anaconda and some of the benefits that you get from that. And one of those benefits is that Jupiter comes bundled in with that installation. So I'm going to use Jupiter for this walkthrough, using the Anaconda distribution. But if you don't want to use Anaconda, then they also have the PIP installation instructions here as well. So either method is up to you, but I would recommend installing anaconda. And that's what I'm going to use for this video. So once you run through the process of either installing anaconda or doing the PIP installs, then now we can just pull up our terminals here. And I'm going to kill that notebook server that was running the LIGO notebooks. And I'm going to CD into a blank directory here that is completely empty. So now I'm starting from scratch in this directory. If I do an LS-LA on a Mac, this is going to list out all the files and directories. And you can see that it's completely empty. So now within this demo directory to start a new notebook, we just have to say Jupiter notebook. And if I run that, it's going to start a server and pop up with this dashboard here. And this is on our local host, port 888. Now that server that we started up in our terminal, you have to leave that running. That's called a notebook server. And if we were to close that window and shut down that server, then we wouldn't be able to access our notebooks within our local host. So you have to leave that running. And you can see that currently in our dashboard here that we don't have much here. If we had any files or folders in that test directory, where we started that notebook server from, then those would show up here. But that directory was completely empty. So we don't have anything here yet. Okay, so let's go ahead and jump right into creating a new notebook. And in order to create a new notebook, you're going to have to have a kernel. And the kernels are basically what programming language that you want to use. So for Python, we could also have a separate kernel for Python 2. And we'll go over how to set that up here in a little bit. But for now, I'm just going to go ahead and create a new notebook. And this is going to say Python root. And Python root on my machine is Python 3. And so I'm going to go ahead and select that. Okay, so now we have a completely blank notebook here. Now, if this is your first time using a Jupyter notebook, then I would recommend coming up here and clicking on this help section here. And let first let's go to this user interface tour. Now, this tour will give a pop up on your screen that you can just use your arrow keys to scroll through. And it'll show you where certain things are. So they're showing us how to change the file name for the notebook. And how some of these menu bars what the icons mean and things like that. And also the mode indicators. It'll just kind of walk you through how everything's laid out. But for now, I'm going to go ahead and exit out of that. And also let's go up here back to this help menu. And now let's click on this keyboard shortcuts. Now, depending if you're on Mac or Windows, these modify keys may be different for you. But if you do scroll down here, it shows you all the keyboard shortcuts that you can use within either command mode or edit mode. And we'll talk about both of those in just a second. So I'm going to go ahead and close this down. But if you ever do want to see either of those again, the user interface tour or the keyboard shortcuts, they're right here in the help menu. OK, so the first thing that I'm going to do with our notebook is I'm just going to go up here and change this from untitled. And I'm just going to call this testing jupiter. And I'll go ahead and hit OK there. So now that re-names our I Python notebook file. OK, so now let's actually look at adding some content to our notebook. So notebooks have two different modes. They have something called command mode and the other is edit mode. So command mode allows us to perform actions like adding and deleting cells. And you can put yourself in command mode by hitting the escape key. And the edit mode will allow us to edit ourselves. And you can put yourself in edit mode by hitting the inner key. And we can also just click into a cell to enter edit mode. And you can see when I did that, we got this green highlight around the cell. So that's an indication that we're in edit mode. And another indication is up here in the top right. You see that we have this pencil icon here. If I help her over that, you can see that that says edit mode. Now, if I hit the escape key to go back to command mode, then you can see that that pencil disappears and also our cell here turned blue. But I did want to edit that cell. So let's go ahead and just click in there again. And now let's just add some simple code. So I'm just going to do a simple print hello world. OK, so now that we have some code within our cell, how do we execute this? So if I just press enter, you can see that I'm just adding more lines to my Python code here. So if I want to execute this code, then I can come up here to this cell menu. And you can see that we have three different options here. I can either run the cell, run the cell and select below, or run the cell and insert below. So let's go ahead and walk through these. So if I just run the cell, then you can see that executes the code that was in our cell and displays the output below here. And the cell that we just ran is still selected. Now, if I come up here and do a run cell and select below, if I do that, then you can see that executes the code in our cell. And then it selected the cell below that one. Now, if there isn't a cell below it, which there wasn't, then it will just insert a cell there. So if I select this top cell again and rerun that, then you can see that it didn't add another cell, but it did execute that code and then select that cell below that. And lastly, if I just choose our top cell here again and do this run and insert below, you can see that even though there was an empty cell below here, it still inserted this cell below the cell that we just executed. So those are the differences between those three different options there. And the shortcut keys for those, at least on a Mac, is control enter to just execute the cell that you're currently in and stay there. Shift enter will execute the cell and move to the next one. So that's execute the cell and select below. And the option enter is to execute the cell and insert below. So you can see that that inserted another cell below after I executed that content. Now for the rest of the video, I'm going to be using those keyboard shortcuts just so that I can move a little bit more quickly here. I'm not going to be coming up and clicking on the cell to run the cell every time. So if you see code executing, it's because I'm using those keyboard shortcuts. Now one thing about the Python code here is that this actually behaves kind of like an interactive prompt. So I don't actually have to print this out here. If I instead just came in here and did hello world, just like we would if we started up Python and the terminal or something like that. If I go ahead and rerun that, then you can see that we get the same output. Okay, so you may have noticed these incrementing numbers here beside the cell, where it says in 13 and out 13 here. Now this is something that you have to get used to in working with these notebooks. So these cells don't necessarily have to be executed from top to bottom like we're used to in regular scripts. So these numbers show us the order in which these cells were executed. So for example, if I replace this top code here and I just say name is equal to John and I execute that. Now currently that doesn't give us any output, but in this next cell, I'm just going to say name and go ahead and run that. You can see that the output is John. Now that's what we'd expect so far. But in this next cell, I'm going to reset this name value here. And I'm just going to say name is equal to Corey and I'm going to go ahead and run that. And now if I come back here to this top cell and rerun this code here, now you can see that that name variable printed out as having the value of Corey, even though we didn't make that assignment until after that cell. And it's because these numbers here determine the execution order. Not just how things are assigned from top to bottom. Now with that said, you still want these notebooks to be readable and easy to understand. So I'm still suggest putting things in the correct order from top to bottom. But if you ever have a variable that doesn't have the value that you think it should have, then you might want to check these numbers here on the side to make sure that your execution order isn't out of whack or anything like that. Now if you do get things mixed up and you just want to treat this like a normal script and run everything from top to bottom, then we can come up here to this cell menu here and we can just click on run all and that will run all of the cells from top to bottom. Now if I rerun that, then you can see that it prints out all of these numbers here are 1920, they're all in order from top to bottom. And our name variable is what we would expect in a regular script. And also you may have seen in that cell drop down here that we also have the options of being able to execute all of the cells above or below our current cell. So if you have some cells that take a long time to compute and only want to re-execute all of the cells below that point, then you have the flexibility to do that. Okay, so that's how you execute some basic code from within the cells. So now let's look at how we can add some markup. So markup is text that gets translated to HTML and we can use it within our notebooks to explain exactly what's going on. And we saw a lot of that and the LIGO example at the beginning of the video. So let's say that I wanted to add some mark down to the top of this document here. So first I'm going to select this top cell and now I'm going to add a new cell to the top by going insert and then insert cell above. And now with that top cell selected, I'm going to come up here and click cell go down to cell type and I'm going to choose mark down. Now this isn't a markdown tutorial, so I'm not going to go into detail about exactly what markdown text gets translated in HTML. But I'm just going to drop in some sample markdown from a snippet's file that I have pulled up here. So I'm just going to grab all of this sample markdown here. And I'm just going to paste this into our top cell. Now you can see that while we're still on our edit mode here, it kind of gives us a little sample of what we're going to get once we actually execute this cell. But we still have our markdown here that hasn't been translated completely yet. So I'm going to go ahead and just run that by hitting control enter. Then when we run that, you can see that our markdown got translated to HTML. So we have a header here, a header 2, a list and we have some italics and bold and things like that. Okay, so that's how you can add markdown to a notebook. Now let's take a look at some other useful features that we can use within these notebooks. So our current kernel here is using Python. So any normal code that we add to ourselves here will be interpreted as Python code. But there are some special commands that we can use within ourselves that won't just be seen as Python code. So for example here, I'm going to add another cell here below this. So one of these special commands is if you put an exclamation point, then it will interpret this command as a bash command. So if I do exclamation point and do like a hip list and run that, then you can see that the output that you get from that would be the same as the output if you were to run that command from both in the command line. So that's kind of cool that you can run these bash commands from directly within the notebook. Now these notebooks also come with a bunch of built-in commands that they call magic. So if you've looked at notebooks before, then you may have seen these. These are the ones that begin with either 1% sign or 2% signs. So the single percent sign means that the commands arguments will all come from that same line and those are called line magic and the 2% signs. These mean that the entire cell will be used as that commands arguments. And those are called cell magic. So we can actually use one of these magic commands to list all of the other available commands. And the command to list all of those is called LS magic. So if I put a percent sign and do LS magic and then run that cell. So now you can see that lists out all of these magic commands that we can use and it splits these up into line magic's here and cell magic's here. So let's go ahead and take a look at a couple of these. So I'm going to go ahead and insert a cell below here so that we can still see all of these magic as we're working with these. So now if I wanted to print out my current working directory, then I could just use a single percent sign here and do a PWD for print working directory. If I run that, then you can see that it shows the directory that we're currently in. And you can see in this list of available line magic, they also have an LS here. So I can list the files and folders within that directory by doing an LS. And if I run that, you can see that currently we just have our single i Python notebook file. Now I can also pass normal commands to these just like I would within a terminal. So if I do an LS-LA, then it'll do the long form of those and you can see that there are more files that at least out the users and permissions and things like that. Okay so those two commands that I just showed you are just similar to just being able to run bash commands within our notebook, which we've already looked at. But there are some of these magic commands that give us some functionality beyond just the bash commands. So one of the more common magic commands that you'll see within notebooks is the map plot lib in line command. And that is map plot lib and then in line. So what that does is it allows map plot lib charts to be displayed within our notebook. So I'm actually not going to execute this just yet. And I'm going to execute our insert a cell below here. And first I'm going to grab some sample code here from my snippets that will create a very simple map plot lib chart. So I'm just going to go ahead and copy that and paste that in here. Now this sample here is just some snippet code that I got directly from the map plot lib documentation. So if I paste this in here and try to run this without first running this in line command. So I'm going to execute this and try to show this plot. And you can see that this is just sitting here spinning. It's not doing anything. And if we look over here this asterus just means that it's still trying to run this cell to completion. So I'm just going to kill this by coming up here to kernel. And I'm just going to do a restart and clear output and go ahead and hit yes on that. So now I'm going to try to run this again. But first I'm going to execute this map plot lib in line magic command first. So if I run that and now you can see that it executed with that one there. Now I'm just going to go ahead and try to display this chart within our notebook. So now you can see after we ran that set up command there that our plot shows up directly in the notebook. Now this is extremely useful. So this is where we really start to see why these notebooks are becoming really popular because to be able to show plots and things like that as we're stepping through our code it really helps you explore your data and code in real time without needing to rerun the entire script. Okay so let me show you just a couple more of these magic commands that I think that you'll find really useful when you start using these notebooks. So we can see that one of the cell magic commands here is this percent sign 2% signs HTML and that will allow us to render HTML directly without using the mark down that we looked that before. And this is a cell magic command which means that the entire cell will be rendered as HTML and not just the single line. So just to show you an example this I'm going to go back to my snippets code here. I'm just going to grab an i-frame and this i-frame is just going to pull up one of my other YouTube videos. So if I go ahead and run this cell then you can see that we can actually embed this i-frame directly in our notebook here. And really you can use that to render any kind of HTML that you'd want. So you can render images or links or anything like that directly within the notebook here. So I'm not going to show an example of all of these commands but I do kind of want to highlight a couple of things that you can do. So you can see that they also have a JavaScript command here. So that would be everything that you wrote in that cell would get interpreted as JavaScript code. You can see that they have a bash one here so that you can actually write out a series of bash commands and one so. Now there's also a useful magic command here that we can use to time our Python code. And that is this time it command here. So if I grab that I'm going to go ahead and insert another cell here at the bottom. And I'm going to use this time it command. Now you may have used time it in your regular Python scripts before but this allows us to easily add that functionality into our notebooks with just this one short command. So let's say that you wanted to time a list comprehension where you squared the numbers up to a thousand or something like that. So I think I have that example. Yeah, so I have that example here in my snippets. So I'm just going to go ahead and grab that and paste it in. And now if we run that cell then you can see it's actually going to run that time it command on our code there. And then you can see that the output prints the output from that time it command and tells us the average time that it took to execute that. So that can be really useful if you want to compare the execution time of different functions and things like that. You can just add that time it command to the top of your cell and run those for multiple functions and get the output right below your cells. And like I said there's plenty more that you can do with those magic commands. So if you do just run this L.S. magic command then you can see all the ones that are available for you here and you can just play around with any of these that you'd like. Now these Jupiter notebooks also have the ability to render certain things within the notebook without any kind of magic commands. So for example we can also display a Pandas data frame from directly within a notebook. Now I thought I had a snippet for this but apparently I don't so I'll just go ahead and write this out really quick. So if we want to import Pandas I'll do import Pandas as pd and import NumPy as MP and now I'm just going to create a data frame here with some random value. So I'll do a Pandas data frame and I'm just going to put some random NumPy values in here so I'll do MP.random.randn and I will pass in 10 and 5 there and then underneath here I'm just going to go ahead and print out that data frame. So if I run that code then you can see that just by printing out this data frame here it actually outputs that directly within our notebook in a nice readable form. And so if I was to do a df head there and rerun that then you can see it does the same thing with just those first few rows. Now if you don't know what these Pandas data frames are that's not a big deal. I just want to show you how you can display certain things within the notebooks that may be hard to visualize or display using a normal Python script. Okay so another thing that I wanted to go over as far as these notebooks goes is that you can export these notebooks in several different formats. So if I wanted to export this notebook in HTML so that I could add it to my blog or something like that then I could just come up here to file. I could come to download as and you can see that we have a lot of different options here. We could download this as a Python file. I want to choose HTML so I'll download that as an HTML and if I open up that file I just downloaded they can see that we have an HTML version of this. Now these cells here I can't edit these since now it's HTML but I could post this in a blog or something like that and you can see that it's nice and readable has all of our code and all of the output. Now if you actually wanted to share this notebook file with somebody then what is actually in these notebook files. So let me go ahead and open one of these up and that's not the terminal window I want. I'll go ahead and open up this blank one here. So now if I do an L.S. here we can see that I have our i Python notebook file here. So let's go ahead and see what this looks like if we open this up within a text editor. So I just opened up our notebook file here within sublime text and we can see that it's really just a JSON file that has all of the information in here that we need. So that's how these files are actually structured in the background. Okay so another thing that I wanted to mention about these notebooks is at the beginning of this video I mentioned that we could create multiple kernels using multiple versions of Python. So if I do a new notebook here you can see that we have Python root which on my machine is Python 3. You can see also have this Python 2 kernel here. So how do you go about installing a Python 2 kernel? Now this is another instance where I think it's a little bit more convenient to go with the Anaconda installation because with the Condor Virtual environment set up all you have to do is install Jupiter within those virtual environments and then they will come up here as an option as a kernel when you create a new notebook. So really this Python 2 7 here is just a Condor environment that came with Anaconda. If I do a Condor ENV list then you can see that that Python 2 7 is just in here in my Anaconda environments. And I go over how to create those Anaconda environments in my other Anaconda installation video. Now if you didn't go with the Anaconda installation then you can install a Python 2 kernel. If you go to their website then they have the PIP installation instructions that you need to go through in order to install a Python 2 kernel. Okay and before I in the video here there's one last thing that I wanted to mention is that if you'd like some practice or to see how other people are using these notebooks then you can find a lot of examples online. If you do a Google search for for Jupiter galleries one of the top results is this IPython GitHub page. Now there are also newer Jupiter notebooks on here also but they had made this page before the name change so it still says IPython here. But if you go to this page then there are a lot of examples of notebooks that you can actually download directly and play around with. So for example I'll just scroll down here to introductory tutorials and after I clicked on that go here to collection of notebooks and from here we see a lot of sample notebooks that we can play around with so they have one about cell magic and things like that. So if I get come down and click on this example for a trapezoid rule then you can see within this notebook here that they have some mathematical formulas they have some cells that have some cells with some code and they also have some visualizations down here at the bottom. So if I wanted to I could actually come up here to the top right of this notebook and download this and so now I have that IPython notebook in my downloads folder. So I'm just going to move that to my Jupiter demo I'm just going to say move from my downloads folder and that was called a trapezoid rule and I'm just going to move it into the directory that I'm currently within here. So now if I do an L.S then we can see that we have that notebook in our demo directory there. So now I'm going to go back to our dashboard and reload this. You can see now we have that trapezoid rule notebook. So now I can click on that and I will just keep that as the Python 3 kernel and click OK. And now you can see that we have that sample notebook that we can play around with on our own. So now we can see all of the cells that we saw on the website and if we want to see how they did something so for example if I wanted to see how they created this formula then we can just click on this cell and go into edit mode and we can see exactly how they created that and if I rerun that cell it reruns that code and creates that formula again. OK so I think that's going to do it for this video. I hope this gave you all an idea for how you can begin using these Jupiter notebooks. They're really become popular. It's a great way to explore your data and your code and an interactive way. It's great for displaying plots and charts and panes data frames and all kinds of different things. And it's also something that's already being used in real research. So for example we saw the LIGO notebook at the beginning of this video which showed some of their gravitational wave research and notebook form. So it's definitely something that's nice to know how to use. Now if you do have any questions about what we covered here then feel free to ask in the comment section below and I'll do my best to answer those. If you enjoy these tutorials or I'd like to support them then there are several ways you can do that. These these ways to simply like the video and give it a thumbs up and also it's a huge help to share these videos with anyone who you think would find them useful. And if you have the means you can contribute through Patreon and there's a link to that page in its description section below. Be sure to subscribe for future videos and thank you all for watching."
+}

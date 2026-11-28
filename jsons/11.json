@@ -1,0 +1,1531 @@
+{
+    "chunks": [
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 0.0,
+            "end": 1.72,
+            "text": " Hey there, how's it going everybody?"
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1.72,
+            "end": 4.64,
+            "text": " In this video, I'd like to walk through how to set up a Python development"
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 4.64,
+            "end": 6.08,
+            "text": " environment in Adam."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 6.08,
+            "end": 10.48,
+            "text": " Now, Adam is a text editor that is becoming a popular alternative to editors"
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 10.48,
+            "end": 11.88,
+            "text": " like Sublime Text."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 11.88,
+            "end": 15.280000000000001,
+            "text": " Now, I've done a video on how to set up a Python development environment"
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 15.280000000000001,
+            "end": 19.16,
+            "text": " in Sublime Text, but a lot of people are starting to give Adam a try."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 19.16,
+            "end": 23.12,
+            "text": " So I wanted to put together a video on this as well, so that people can get their"
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 23.12,
+            "end": 25.36,
+            "text": " Python environments set up easily."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 25.36,
+            "end": 28.12,
+            "text": " Now, there are some good reasons that Adam is becoming popular."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 28.12,
+            "end": 30.48,
+            "text": " So first of all, it is completely free."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 30.48,
+            "end": 34.8,
+            "text": " Now, Sublime Text is free to evaluate for an unlimited amount of time, but you'll get"
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 34.8,
+            "end": 38.28,
+            "text": " popups asking you to purchase the full version every now and then."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 38.28,
+            "end": 42.2,
+            "text": " So Adam being completely free is definitely appealing to most people."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 42.2,
+            "end": 44.28,
+            "text": " And also, Adam has a lot of support."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 44.28,
+            "end": 48.44,
+            "text": " It was developed by the people at GitHub, and it comes installed with a package manager"
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 48.44,
+            "end": 51.56,
+            "text": " and makes it easy to install packages right out of the box."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 51.56,
+            "end": 55.68000000000001,
+            "text": " Now, Sublime Text has improved that in process in some of its later updates, but"
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 55.68,
+            "end": 59.28,
+            "text": " they're still on initial step there that needs to take place before you can begin installing"
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 59.28,
+            "end": 62.16,
+            "text": " packages, and Adam doesn't have that problem."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 62.16,
+            "end": 65.4,
+            "text": " And we'll see some other differences as we walk through this setup process."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 65.4,
+            "end": 69.32,
+            "text": " Now, if you never use Sublime Text before, then you can just ignore the comparisons that"
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 69.32,
+            "end": 70.84,
+            "text": " I make throughout this video."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 70.84,
+            "end": 75.44,
+            "text": " The only reason I bring those differences up is because these editors are very similar, and"
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 75.44,
+            "end": 77.48,
+            "text": " they share a lot of the same user base."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 77.48,
+            "end": 80.32,
+            "text": " And those people might find it useful to have those differences pointed out."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 80.32,
+            "end": 82.72,
+            "text": " Okay, so let's go ahead and get started."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 82.72,
+            "end": 85.2,
+            "text": " So I have the Adam download page pulled up here."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 85.28,
+            "end": 89.24000000000001,
+            "text": " Now, I'm on my Mac, so it defaults to the Mac download."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 89.24000000000001,
+            "end": 92.52000000000001,
+            "text": " But you should have a download link for your operating system here."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 92.52000000000001,
+            "end": 94.76,
+            "text": " So I'm going to go ahead and download that."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 94.76,
+            "end": 98.72,
+            "text": " And I'm going to go ahead and skip to where this is finished downloading."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 98.72,
+            "end": 102.12,
+            "text": " And once that's finished downloading, then we can unzip that."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 102.12,
+            "end": 106.36,
+            "text": " And on a Mac, we just have to drag this app to our applications folder."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 106.36,
+            "end": 110.24000000000001,
+            "text": " If you're on another operating system, then you might have to go through a quick installation."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 110.24000000000001,
+            "end": 113.68,
+            "text": " Okay, so now let's open up our fresh installation of Adam."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 116.2,
+            "end": 119.2,
+            "text": " And now I'm just going to go ahead and maximize this."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 119.2,
+            "end": 124.2,
+            "text": " Okay, so when we first open Adam, it's going to pop up with some welcome information here."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 124.2,
+            "end": 130.2,
+            "text": " So on the right, we have this welcome to guide with some documentation to the keyboard shortcuts and things like that."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 130.2,
+            "end": 134.2,
+            "text": " I'm going to go ahead and just close that down and close this link."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 134.2,
+            "end": 139.2,
+            "text": " Now on this welcome screen here, I'm going to uncheck this show welcome guide when opening Adam."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 139.2,
+            "end": 141.2,
+            "text": " And now I'm going to close that."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 141.2,
+            "end": 144.2,
+            "text": " Now this telemetry consent, I'm just going to click no here for now."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 144.2,
+            "end": 147.2,
+            "text": " But you can do whatever you want here. It's just to help them improve Adam."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 147.2,
+            "end": 152.2,
+            "text": " You can anonymously, anonymously send information and stats and things like that."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 152.2,
+            "end": 154.2,
+            "text": " So just so we have something to work with."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 154.2,
+            "end": 159.2,
+            "text": " I have a test Python module here that I'm just going to go ahead and dump in to Adam."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 159.2,
+            "end": 161.2,
+            "text": " Go ahead and open that up."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 161.2,
+            "end": 164.2,
+            "text": " Now this is a sample class that I use from my object oriented series."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 164.2,
+            "end": 168.2,
+            "text": " If you don't understand what the code is doing, then you don't have to worry about it."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 168.2,
+            "end": 172.2,
+            "text": " I just wanted something that we could work with and also something with classes and functions."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 172.2,
+            "end": 175.2,
+            "text": " So that we can see the differences between the different color schemes."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 175.2,
+            "end": 180.2,
+            "text": " And I'm going to make this font a little bigger here so that we can see everything."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 180.2,
+            "end": 187.2,
+            "text": " Now if you watch my sublime text walk through, then at this point we were actually able to go ahead and run our Python code."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 187.2,
+            "end": 189.2,
+            "text": " Now in Adam we can't quite do this yet."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 189.2,
+            "end": 193.2,
+            "text": " We have to first install the package so that we can run these scripts."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 193.2,
+            "end": 197.2,
+            "text": " So let's install that first package so that we can add this functionality."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 197.2,
+            "end": 201.2,
+            "text": " So to install a package, let's open up our preferences."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 201.2,
+            "end": 205.2,
+            "text": " And on a Mac that is under Adam and preferences."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 205.2,
+            "end": 209.2,
+            "text": " Now on Windows, I think that might be under file preferences."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 209.2,
+            "end": 212.2,
+            "text": " Now the Adam preferences and settings have this nice layout."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 212.2,
+            "end": 216.2,
+            "text": " We don't have to use japes on configuration files or anything like that."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 216.2,
+            "end": 219.2,
+            "text": " So it's a nice little interface that's pretty intuitive."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 219.2,
+            "end": 224.2,
+            "text": " So to install our package, we can just click on and install down here at the bottom."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 224.2,
+            "end": 228.2,
+            "text": " Now the package that we want to search for is called script."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 229.2,
+            "end": 234.2,
+            "text": " And if we search for that, then we can see that the top result is what we are looking for."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 234.2,
+            "end": 241.2,
+            "text": " Now there's also a nice feature here that shows the total number of downloads, which gives you a good idea of how popular a package is."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 241.2,
+            "end": 245.2,
+            "text": " So just click on and install to install that package."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 245.2,
+            "end": 251.2,
+            "text": " And once that package is finished installing, then you can click on the settings to view the settings for that package."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 251.2,
+            "end": 256.2,
+            "text": " Now within these settings, this is where we can configure our packages how we like."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 256.2,
+            "end": 263.2,
+            "text": " But this is also where we can view the read me files and get suggestions for how to properly use the package."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 263.2,
+            "end": 270.2,
+            "text": " Now if you scroll down to the bottom here, then we should see a section on keyboard shortcuts."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 270.2,
+            "end": 275.2,
+            "text": " So now with this package installed, we should be able to run our Python scripts within Adam."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 275.2,
+            "end": 278.2,
+            "text": " The keyboard shortcuts here are for each operating system."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 278.2,
+            "end": 285.2,
+            "text": " So I can see to run this on the Mac, it's command i and on Linux and Windows, it's shift control b."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 286.2,
+            "end": 293.2,
+            "text": " So I'm going to move over here to this test module and run this with the Mac command keyboard shortcut."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 293.2,
+            "end": 302.2,
+            "text": " Now the output that we got here for this script is a little small, you might not be able to read this, but basically when we printed out our executable path."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 302.2,
+            "end": 312.2,
+            "text": " I got the default path to the Python on my machine and that version is Python 3.5 and then it also ran the other information here within this script as well."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 312.2,
+            "end": 317.2,
+            "text": " Now that default path on your machine may be may be different than the default path on my machine."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 317.2,
+            "end": 326.2,
+            "text": " Now if you want to run different versions of Python or run Python from a virtual environment here in Adam, then there's something different that we need to set up."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 326.2,
+            "end": 329.2,
+            "text": " And I'll show you how to do that later in this video."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 329.2,
+            "end": 333.2,
+            "text": " But for now let's go ahead and install the rest of the packages and get this customized a bit."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 333.2,
+            "end": 337.2,
+            "text": " So first of all, let's go ahead and install a different color scheme."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 337.2,
+            "end": 343.2,
+            "text": " Now the color scheme I like to use is the same one that I like to use in sublime text and it is called pre done."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 343.2,
+            "end": 348.2,
+            "text": " So to install this I'm going to go back here to the preferences and I'm going to click on install."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 348.2,
+            "end": 355.2,
+            "text": " And instead of packages over here, I'm instead going to click on themes to search for themes."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 355.2,
+            "end": 360.2,
+            "text": " And now that we're searching for themes, I'm going to search for pre done."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 361.2,
+            "end": 371.2,
+            "text": " Now this part is a little different than sublime text and sublime we installed the entire theme, but in Adam, these are broken up between UIs and the syntax."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 371.2,
+            "end": 378.2,
+            "text": " I actually like the default UI that comes with Adam, so I'm just going to install the syntax coloring."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 378.2,
+            "end": 382.2,
+            "text": " So over here I'm going to click install on the pre done syntax."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 382.2,
+            "end": 394.2,
+            "text": " And that's installed, but it's not activated yet. So to activate this, then we can click up here on themes and under the syntax theme, then now we have this pre done option."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 394.2,
+            "end": 396.2,
+            "text": " So I'm going to go ahead and select that."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 396.2,
+            "end": 402.2,
+            "text": " And now if we go back to our test module, then we can see that the look of this has been updated."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 402.2,
+            "end": 408.2,
+            "text": " And this is just a personal preference. I'd recommend you try different themes and color schemes to see what you like."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 408.2,
+            "end": 412.2,
+            "text": " But if you watched many of my videos, then you'll probably notice that this is the one that I personally use."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 412.2,
+            "end": 418.2,
+            "text": " So now that we have our color scheme in place, now let me show you a few of the default settings that I personally like to change."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 418.2,
+            "end": 423.2,
+            "text": " So within our settings here, now let's go up here to editor."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 423.2,
+            "end": 431.2,
+            "text": " And within editor, we can choose our font family. So the font that I use is source code pro."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 431.2,
+            "end": 434.2,
+            "text": " And that is a font that is available for free on Google fonts."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 434.2,
+            "end": 441.2,
+            "text": " And I'll leave a link to that in the description section below. Now the font size, I usually like to have set to 20."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 441.2,
+            "end": 446.2,
+            "text": " And I know that that's large, but that's just because I do these videos and what everyone to be able to see."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 446.2,
+            "end": 449.2,
+            "text": " You'll likely choose something much smaller there."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 449.2,
+            "end": 456.2,
+            "text": " Now if we scroll down here a bit, now there's one setting that I like here called scroll past the end."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 456.2,
+            "end": 463.2,
+            "text": " Now if I go to my test module without that selected, then you can see when I scroll down to the bottom, then I can't scroll any."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 463.2,
+            "end": 467.2,
+            "text": " And I can't scroll any more once we hit the end of the file. And that kind of annoys me."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 467.2,
+            "end": 472.2,
+            "text": " So I like to set that scroll past in option."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 472.2,
+            "end": 478.2,
+            "text": " And now when I go back to my module, then you can see that we can scroll past the end of this file."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 478.2,
+            "end": 486.2,
+            "text": " And also whenever I am programming and Python, I like to have my tab link set to four spaces."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 486.2,
+            "end": 490.2,
+            "text": " And by default, in Adam, that is set to two. So I'm going to go ahead and change that."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 490.2,
+            "end": 497.2,
+            "text": " Okay, and that does it for the editor settings. Now one other thing I like to disable and Adam is the default auto completing."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 497.2,
+            "end": 513.2,
+            "text": " So for example, if I go to my test module down here at the bottom, and I was to type in, you know, employee two equals e, then you see that it's popping up this, you know, these auto completes as I'm typing."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 513.2,
+            "end": 519.2,
+            "text": " And a lot of the times I don't find these pop ups that useful. So I'd personally rather just disable them."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 519.2,
+            "end": 522.2,
+            "text": " And now to do this, we can go back to our settings."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 522.2,
+            "end": 525.2,
+            "text": " And then we need to select our packages."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 525.2,
+            "end": 529.2,
+            "text": " Now you can see here are some core packages that came installed with Adam."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 529.2,
+            "end": 535.2,
+            "text": " And if I scroll down here, now you can see a short description of what each of these do."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 535.2,
+            "end": 546.2,
+            "text": " Now the one that I want to disable is this auto complete plus and also auto complete snippet. So I'll disable both of those."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 546.2,
+            "end": 553.2,
+            "text": " Now if I go back to my test module, then you can see it's no longer trying to auto complete those."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 553.2,
+            "end": 562.2,
+            "text": " Now if you are someone who likes that auto completing capability, then the suggestions for Python code are much more Python friendly."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 562.2,
+            "end": 570.2,
+            "text": " If you install the auto complete Python package. So let's go over to our settings and let's click on install."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 570.2,
+            "end": 580.2,
+            "text": " And now we want to select packages over here instead of themes. Now I'm going to search for auto complete Python."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 580.2,
+            "end": 587.2,
+            "text": " Now I don't personally use this, but I'll just go ahead and install this really quick just to show you how this looks."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 587.2,
+            "end": 593.2,
+            "text": " Now when this finishes installing, it's going to ask if you want to use kite or a local engine."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 593.2,
+            "end": 599.2,
+            "text": " Now kite is something that goes out onto the internet and finds documentation and things like that."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 599.2,
+            "end": 605.2,
+            "text": " Now I think it sounds really interesting, but some of the things that I work on at my full time job aren't allowed to be sent over the cloud."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 605.2,
+            "end": 609.2,
+            "text": " So I usually choose to use the local engine instead."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 609.2,
+            "end": 615.2,
+            "text": " But if you think that cloud or that kite sounds interesting, then you're more than welcome to give that a try."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 615.2,
+            "end": 625.2,
+            "text": " Okay, so once we've selected that local engine. Now if we're back here on our test module. Now if I type in, you can see that it's trying to auto complete as I type."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 625.2,
+            "end": 631.2,
+            "text": " And these are more Python specific. So if I come back and just type in, you know, this E."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 631.2,
+            "end": 640.2,
+            "text": " Then I'm assuming that these bees mean built in. I'm not entirely sure, but you can see that we have some more Python specific auto completions there."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 640.2,
+            "end": 646.2,
+            "text": " So that is a popular Python package, but like I said, I don't personally like the auto complete popups."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 646.2,
+            "end": 653.2,
+            "text": " So I'm going to go over here and just disable the auto complete package that I just installed."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 653.2,
+            "end": 657.2,
+            "text": " Okay, so let's install a few more packages that I like to use within Adam."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 657.2,
+            "end": 662.2,
+            "text": " So some of these aren't specifically Python related, but I like the functionality that they add."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 662.2,
+            "end": 668.2,
+            "text": " So if I click on install here, we're already at this installation page, make sure that we're on packages."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 668.2,
+            "end": 673.2,
+            "text": " Now one package that I like a lot is file icons."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 673.2,
+            "end": 680.2,
+            "text": " Now before I install this, if you look here at our Python file and this tree view over here, it's just a simple file icon."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 680.2,
+            "end": 687.2,
+            "text": " And this package will make those look a little better and it also is a little bit more descriptive of what the file actually is."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 687.2,
+            "end": 693.2,
+            "text": " So you can see that the top result here has over 2 million downloads, so it's a pretty popular download."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 693.2,
+            "end": 695.2,
+            "text": " So let's go ahead and install that."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 695.2,
+            "end": 706.2,
+            "text": " And once that's installed, now if we look over here to our Python file, now we can see that the icon is now a nice colored Python icon right beside the file name."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 706.2,
+            "end": 716.2,
+            "text": " And if you work on a large project with a lot of different file types, then I think this package not only makes that tree look better, but also helps you find files more quickly."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 717.2,
+            "end": 722.2,
+            "text": " Okay, so another package that I like to install is one called mini maps."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 722.2,
+            "end": 724.2,
+            "text": " So let's go ahead and search for that."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 724.2,
+            "end": 728.2,
+            "text": " And this top one is the one that we want here. So let's go ahead and install that."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 728.2,
+            "end": 742.2,
+            "text": " Okay, so once that's finished downloading, if we switch over here to our module, then we'll see now that in to the far right over here, we have this general overview of what the file looks like."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 742.2,
+            "end": 755.2,
+            "text": " And also where we are in this file. Now this isn't so useful, which such a small sample module, but if we had thousands of lines of code, then this gives you a better idea of where you are in those scripts."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 755.2,
+            "end": 760.2,
+            "text": " Okay, now let's add a package that's more focused on Python programming."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 760.2,
+            "end": 765.2,
+            "text": " So this package is called Python auto pep 8."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 766.2,
+            "end": 773.2,
+            "text": " So let's go ahead and search for that. It is Python auto pep 8."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 773.2,
+            "end": 777.2,
+            "text": " Now I like this package because it keeps everything nice and consistent."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 777.2,
+            "end": 781.2,
+            "text": " So let's go ahead and install this and we'll take a look at what it does."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 781.2,
+            "end": 788.2,
+            "text": " Now there are a few other pep 8 packages that have more downloads than this one, but I found this one to be the easiest to set up and use."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 789.2,
+            "end": 794.2,
+            "text": " So now let's go ahead and go into the settings of this package that we just installed."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 794.2,
+            "end": 800.2,
+            "text": " So within the settings here, if we scroll down to the bottom, then we'll see a very short read me file."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 800.2,
+            "end": 812.2,
+            "text": " And it says to make sure that we have auto pep 8 installed by using the pip install auto pep 8 command. So I'm going to go ahead and copy this."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 812.2,
+            "end": 820.2,
+            "text": " And if you don't have that auto pep 8 installed, then we may need to install this from the command line using pip."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 820.2,
+            "end": 824.2,
+            "text": " So actually I just installed that or copy that, but I'm just going to type it out."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 824.2,
+            "end": 830.2,
+            "text": " So pip install auto pep 8. Now if you've never used pip before, it's very simple to use."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 830.2,
+            "end": 834.2,
+            "text": " I do have a separate video on how to use pip if you need to walk through."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 834.2,
+            "end": 838.2,
+            "text": " But for now, I'm just going to go ahead and do that pip install."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 839.2,
+            "end": 846.2,
+            "text": " Okay, so now that is installed. Now let's go back to the module and see if that takes effect."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 846.2,
+            "end": 852.2,
+            "text": " So let's make some changes here and add some extra spaces that aren't really pep 8 compliant."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 852.2,
+            "end": 855.2,
+            "text": " And when I saved this, it should auto format."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 855.2,
+            "end": 858.2,
+            "text": " Okay, so I saved it and it didn't auto format."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 858.2,
+            "end": 867.2,
+            "text": " I think sometimes whenever we installed different packages, we might need to restart Adam, for those changes to take effect."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 867.2,
+            "end": 871.2,
+            "text": " So I'm going to go ahead and quit out of Adam and then open that back up."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 871.2,
+            "end": 876.2,
+            "text": " Okay, so now let's see if I make a change and save it."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 876.2,
+            "end": 879.2,
+            "text": " Okay, so that still didn't work. Let's open up the settings here."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 879.2,
+            "end": 884.2,
+            "text": " Okay, so there is a check here for format on save. So I forgot to check that."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 884.2,
+            "end": 886.2,
+            "text": " So that was probably the problem."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 886.2,
+            "end": 888.2,
+            "text": " So now let's go back to the module again."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 888.2,
+            "end": 893.2,
+            "text": " Now with that format on save, check now if we save this."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 893.2,
+            "end": 900.2,
+            "text": " So now after I save that, it you know auto format. And so let me do that again and save it."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 900.2,
+            "end": 905.2,
+            "text": " And you can see that everything jumps back up to have the proper pet bait spacing."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 905.2,
+            "end": 913.2,
+            "text": " Now having that auto formatting on save is especially nice when working with a team because you don't want a lot of the get differences to be"
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 913.2,
+            "end": 919.2,
+            "text": " differences in lines basing and things like that. So using this helps a lot in those scenarios."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 919.2,
+            "end": 926.2,
+            "text": " Okay, so the last package that we're going to install here is a linter that will point out any of our mistakes."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 926.2,
+            "end": 932.2,
+            "text": " So I'm going to go back over here to the settings and install packages."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 932.2,
+            "end": 940.2,
+            "text": " And the linter that I like is a package called linter flake eight. So it's search for that."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 940.2,
+            "end": 946.2,
+            "text": " Okay, so this is the package that we're looking for here at the top. So I'm going to go ahead and install that."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 946.2,
+            "end": 954.2,
+            "text": " And it also has to install a dependency called linter. So it installed that when we install the flake eight linter."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 954.2,
+            "end": 962.2,
+            "text": " Okay, so just like our auto pep eight package, let's open these settings and let's scroll down here to the read me file."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 962.2,
+            "end": 973.2,
+            "text": " And we can see that it has installation instructions as well. And just like with the auto pep eight, we need to pip install this flake eight if we don't have it installed already."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 973.2,
+            "end": 983.2,
+            "text": " So I'm going to pull up my terminal and just like I did with the auto pep eight, I'm going to do a pip install and that is flake eight."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 983.2,
+            "end": 995.2,
+            "text": " Okay, so now without restarting Adam here, let's open up our python module and let's type in some errors that our linter should catch."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 996.2,
+            "end": 1012.2,
+            "text": " So down here at the bottom, let's make a for loop here and let's accidentally, it's also a four num in and I'll just make a list of one two three four and I'm going to accidentally leave off the colon here at the end of this for loop."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1012.2,
+            "end": 1034.2,
+            "text": " And within this for loop, I'll do a print and instead of printing num, I'm just going to print in. So now if we save this now we have two errors here one says syntax error at line 26 this is unexpected indentation. So now we can actually click on these lines here where it's showing the error."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1034.2,
+            "end": 1044.2,
+            "text": " And after looking at this line that's telling us where the syntax is bad, we look at this for a little bit, then we'll probably realize that the colon is missing here. So let's put that colon in and save that."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1044.2,
+            "end": 1060.2,
+            "text": " And now after I save that, we can see that we have a mark here that says unidentified name in at line 27. So once it points out out to us, then we know that that should be num instead of in on it also looks like."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1060.2,
+            "end": 1066.2,
+            "text": " And it gave us that syntax error too because I forgot to remove that line from earlier when I was showing the auto complete."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1066.2,
+            "end": 1072.2,
+            "text": " Okay, and after we remove all those errors, then all of those winter warnings go away."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1072.2,
+            "end": 1080.2,
+            "text": " And it's nice having something like that watching in the background because we all make dumb mistakes like that and it's nice to have something that points those out."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1080.2,
+            "end": 1092.2,
+            "text": " Okay, so that was the last package that I wanted to show you, but one thing that I mentioned before was that I'd like to go over how to run different versions of Python or how to point to a virtual environment."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1092.2,
+            "end": 1099.2,
+            "text": " So if you watched my sublime text installation video, and this is basically the equivalent of their build systems."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1099.2,
+            "end": 1115.2,
+            "text": " And that very first package that we installed to run our Python code that was called script. If we want to run our Python code using that, then like I said before, we can hit command i to run that, but we can also hit command shift p to bring up our command palette."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1115.2,
+            "end": 1127.2,
+            "text": " And then we can type in script, which is the name of that package. Now you can see here that this gives us the option to run that's what we've already seen before and then the keyboard shortcut over here is command i."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1127.2,
+            "end": 1135.2,
+            "text": " But there's also some additional options here and we can see here that one of these is run options. So I'm going to go ahead and click on that."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1135.2,
+            "end": 1144.2,
+            "text": " And then it pops up these different options that we can use when running the script. Now the one that I want to change here is this command."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1144.2,
+            "end": 1158.2,
+            "text": " So this command here we can plug in the path to whichever python that we want to use. So for example, I know that my path to python to seven is in user bin python to seven."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1158.2,
+            "end": 1177.2,
+            "text": " So let's say that I wanted to run our script with this python to seven version. So we can either just run that or we can save this as a profile. Now we're going to want to save this as a profile because it's something that we're going to want to use over and over without having to type in that path every time."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1177.2,
+            "end": 1187.2,
+            "text": " So I'm going to save that as a profile and I'm just going to call that python to seven and now that python to seven pops up and I can run the script with that."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1187.2,
+            "end": 1201.2,
+            "text": " And now if we look at our output down here now sorry again that this text is small but I'm not sure if there's a way that I can enlarge this or not but I'll go ahead and just read to you what it popped out here."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1201.2,
+            "end": 1215.2,
+            "text": " But when we print our system executable it's printing out the path to that python to seven and when I print out the system version now it's printing out 2.7 down here. So it is using that python to seven version."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1215.2,
+            "end": 1238.2,
+            "text": " Now the script doesn't default to any of those profiles. So if I just run the script regularly so I just ran it again and now down here it's popping out python 3.5. So if we want to run it with that python to seven profile again then we can just pull up that command palette and type in script."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1238.2,
+            "end": 1251.2,
+            "text": " And there's one option here that is run with profile. Now usually it gives the keyboard shortcut over here. I'm not sure why it's not showing up now but the keyboard shortcut on a Mac is command shift k."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1251.2,
+            "end": 1263.2,
+            "text": " So now that I clicked on run with profile then you can see that it pops up with the profiles that I have available and we've only made the one python to seven one. So now I can run it with that and down here at the bottom."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1263.2,
+            "end": 1280.2,
+            "text": " This is the output for this for the sys.version is python 2.7. So it did run that correctly. And you can set those run options up for multiple versions of python or you can point to any virtual environment if you need to run a python and a virtual environment."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1281.2,
+            "end": 1297.2,
+            "text": " So I think that's going to do it for this video. That is everything specific to how I set up a python development environment within Adam. I hope people found this useful. The most popular questions that I get on this channel are people asking how to set up python development environments and what I recommend."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1297.2,
+            "end": 1309.2,
+            "text": " So like I mentioned earlier, I also use sublime text and have done a video on how to set up a python environment within sublime text also. And I'll put a link to that video in the description section below."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1309.2,
+            "end": 1320.2,
+            "text": " Now if anyone is wondering if I would recommend sublime text or Adam then I would just say that it depends. So I think that Adam is more user friendly if you're just getting started out."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1320.2,
+            "end": 1331.2,
+            "text": " And if you don't want to purchase a blind text then I would say that Adam is a great option. But I've been using sublime text for so long that I'm more used to it and I find myself going back to it often."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1331.2,
+            "end": 1344.2,
+            "text": " But really the choice is just up to you and whichever you prefer. So hopefully having videos on how to set up environments and both of these editors. Now you can play around with them and just decide which one you personally like more."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1344.2,
+            "end": 1350.2,
+            "text": " So if anyone has any questions about what we covered in this video then feel free to ask in the comment section below and I'll do my best to answer those."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1350.2,
+            "end": 1358.2,
+            "text": " If you enjoy these tutorials and would like to support them then there are several ways you can do that. The easiest way is just to simply like the video and give it a thumbs up."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1358.2,
+            "end": 1362.2,
+            "text": " And also it's a huge help to share these videos with anyone who you think would find them useful."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1362.2,
+            "end": 1370.2,
+            "text": " And if you have the means you can contribute through patreon and there's a link to that page in the description section below. Be sure to subscribe for future videos and thank you all for watching."
+        },
+        {
+            "number": 11,
+            "title": "Setting up a Python Development Environment in Atom",
+            "start": 1374.2,
+            "end": 1380.2,
+            "text": " Thank you."
+        }
+    ],
+    "text": " Hey there, how's it going everybody? In this video, I'd like to walk through how to set up a Python development environment in Adam. Now, Adam is a text editor that is becoming a popular alternative to editors like Sublime Text. Now, I've done a video on how to set up a Python development environment in Sublime Text, but a lot of people are starting to give Adam a try. So I wanted to put together a video on this as well, so that people can get their Python environments set up easily. Now, there are some good reasons that Adam is becoming popular. So first of all, it is completely free. Now, Sublime Text is free to evaluate for an unlimited amount of time, but you'll get popups asking you to purchase the full version every now and then. So Adam being completely free is definitely appealing to most people. And also, Adam has a lot of support. It was developed by the people at GitHub, and it comes installed with a package manager and makes it easy to install packages right out of the box. Now, Sublime Text has improved that in process in some of its later updates, but they're still on initial step there that needs to take place before you can begin installing packages, and Adam doesn't have that problem. And we'll see some other differences as we walk through this setup process. Now, if you never use Sublime Text before, then you can just ignore the comparisons that I make throughout this video. The only reason I bring those differences up is because these editors are very similar, and they share a lot of the same user base. And those people might find it useful to have those differences pointed out. Okay, so let's go ahead and get started. So I have the Adam download page pulled up here. Now, I'm on my Mac, so it defaults to the Mac download. But you should have a download link for your operating system here. So I'm going to go ahead and download that. And I'm going to go ahead and skip to where this is finished downloading. And once that's finished downloading, then we can unzip that. And on a Mac, we just have to drag this app to our applications folder. If you're on another operating system, then you might have to go through a quick installation. Okay, so now let's open up our fresh installation of Adam. And now I'm just going to go ahead and maximize this. Okay, so when we first open Adam, it's going to pop up with some welcome information here. So on the right, we have this welcome to guide with some documentation to the keyboard shortcuts and things like that. I'm going to go ahead and just close that down and close this link. Now on this welcome screen here, I'm going to uncheck this show welcome guide when opening Adam. And now I'm going to close that. Now this telemetry consent, I'm just going to click no here for now. But you can do whatever you want here. It's just to help them improve Adam. You can anonymously, anonymously send information and stats and things like that. So just so we have something to work with. I have a test Python module here that I'm just going to go ahead and dump in to Adam. Go ahead and open that up. Now this is a sample class that I use from my object oriented series. If you don't understand what the code is doing, then you don't have to worry about it. I just wanted something that we could work with and also something with classes and functions. So that we can see the differences between the different color schemes. And I'm going to make this font a little bigger here so that we can see everything. Now if you watch my sublime text walk through, then at this point we were actually able to go ahead and run our Python code. Now in Adam we can't quite do this yet. We have to first install the package so that we can run these scripts. So let's install that first package so that we can add this functionality. So to install a package, let's open up our preferences. And on a Mac that is under Adam and preferences. Now on Windows, I think that might be under file preferences. Now the Adam preferences and settings have this nice layout. We don't have to use japes on configuration files or anything like that. So it's a nice little interface that's pretty intuitive. So to install our package, we can just click on and install down here at the bottom. Now the package that we want to search for is called script. And if we search for that, then we can see that the top result is what we are looking for. Now there's also a nice feature here that shows the total number of downloads, which gives you a good idea of how popular a package is. So just click on and install to install that package. And once that package is finished installing, then you can click on the settings to view the settings for that package. Now within these settings, this is where we can configure our packages how we like. But this is also where we can view the read me files and get suggestions for how to properly use the package. Now if you scroll down to the bottom here, then we should see a section on keyboard shortcuts. So now with this package installed, we should be able to run our Python scripts within Adam. The keyboard shortcuts here are for each operating system. So I can see to run this on the Mac, it's command i and on Linux and Windows, it's shift control b. So I'm going to move over here to this test module and run this with the Mac command keyboard shortcut. Now the output that we got here for this script is a little small, you might not be able to read this, but basically when we printed out our executable path. I got the default path to the Python on my machine and that version is Python 3.5 and then it also ran the other information here within this script as well. Now that default path on your machine may be may be different than the default path on my machine. Now if you want to run different versions of Python or run Python from a virtual environment here in Adam, then there's something different that we need to set up. And I'll show you how to do that later in this video. But for now let's go ahead and install the rest of the packages and get this customized a bit. So first of all, let's go ahead and install a different color scheme. Now the color scheme I like to use is the same one that I like to use in sublime text and it is called pre done. So to install this I'm going to go back here to the preferences and I'm going to click on install. And instead of packages over here, I'm instead going to click on themes to search for themes. And now that we're searching for themes, I'm going to search for pre done. Now this part is a little different than sublime text and sublime we installed the entire theme, but in Adam, these are broken up between UIs and the syntax. I actually like the default UI that comes with Adam, so I'm just going to install the syntax coloring. So over here I'm going to click install on the pre done syntax. And that's installed, but it's not activated yet. So to activate this, then we can click up here on themes and under the syntax theme, then now we have this pre done option. So I'm going to go ahead and select that. And now if we go back to our test module, then we can see that the look of this has been updated. And this is just a personal preference. I'd recommend you try different themes and color schemes to see what you like. But if you watched many of my videos, then you'll probably notice that this is the one that I personally use. So now that we have our color scheme in place, now let me show you a few of the default settings that I personally like to change. So within our settings here, now let's go up here to editor. And within editor, we can choose our font family. So the font that I use is source code pro. And that is a font that is available for free on Google fonts. And I'll leave a link to that in the description section below. Now the font size, I usually like to have set to 20. And I know that that's large, but that's just because I do these videos and what everyone to be able to see. You'll likely choose something much smaller there. Now if we scroll down here a bit, now there's one setting that I like here called scroll past the end. Now if I go to my test module without that selected, then you can see when I scroll down to the bottom, then I can't scroll any. And I can't scroll any more once we hit the end of the file. And that kind of annoys me. So I like to set that scroll past in option. And now when I go back to my module, then you can see that we can scroll past the end of this file. And also whenever I am programming and Python, I like to have my tab link set to four spaces. And by default, in Adam, that is set to two. So I'm going to go ahead and change that. Okay, and that does it for the editor settings. Now one other thing I like to disable and Adam is the default auto completing. So for example, if I go to my test module down here at the bottom, and I was to type in, you know, employee two equals e, then you see that it's popping up this, you know, these auto completes as I'm typing. And a lot of the times I don't find these pop ups that useful. So I'd personally rather just disable them. And now to do this, we can go back to our settings. And then we need to select our packages. Now you can see here are some core packages that came installed with Adam. And if I scroll down here, now you can see a short description of what each of these do. Now the one that I want to disable is this auto complete plus and also auto complete snippet. So I'll disable both of those. Now if I go back to my test module, then you can see it's no longer trying to auto complete those. Now if you are someone who likes that auto completing capability, then the suggestions for Python code are much more Python friendly. If you install the auto complete Python package. So let's go over to our settings and let's click on install. And now we want to select packages over here instead of themes. Now I'm going to search for auto complete Python. Now I don't personally use this, but I'll just go ahead and install this really quick just to show you how this looks. Now when this finishes installing, it's going to ask if you want to use kite or a local engine. Now kite is something that goes out onto the internet and finds documentation and things like that. Now I think it sounds really interesting, but some of the things that I work on at my full time job aren't allowed to be sent over the cloud. So I usually choose to use the local engine instead. But if you think that cloud or that kite sounds interesting, then you're more than welcome to give that a try. Okay, so once we've selected that local engine. Now if we're back here on our test module. Now if I type in, you can see that it's trying to auto complete as I type. And these are more Python specific. So if I come back and just type in, you know, this E. Then I'm assuming that these bees mean built in. I'm not entirely sure, but you can see that we have some more Python specific auto completions there. So that is a popular Python package, but like I said, I don't personally like the auto complete popups. So I'm going to go over here and just disable the auto complete package that I just installed. Okay, so let's install a few more packages that I like to use within Adam. So some of these aren't specifically Python related, but I like the functionality that they add. So if I click on install here, we're already at this installation page, make sure that we're on packages. Now one package that I like a lot is file icons. Now before I install this, if you look here at our Python file and this tree view over here, it's just a simple file icon. And this package will make those look a little better and it also is a little bit more descriptive of what the file actually is. So you can see that the top result here has over 2 million downloads, so it's a pretty popular download. So let's go ahead and install that. And once that's installed, now if we look over here to our Python file, now we can see that the icon is now a nice colored Python icon right beside the file name. And if you work on a large project with a lot of different file types, then I think this package not only makes that tree look better, but also helps you find files more quickly. Okay, so another package that I like to install is one called mini maps. So let's go ahead and search for that. And this top one is the one that we want here. So let's go ahead and install that. Okay, so once that's finished downloading, if we switch over here to our module, then we'll see now that in to the far right over here, we have this general overview of what the file looks like. And also where we are in this file. Now this isn't so useful, which such a small sample module, but if we had thousands of lines of code, then this gives you a better idea of where you are in those scripts. Okay, now let's add a package that's more focused on Python programming. So this package is called Python auto pep 8. So let's go ahead and search for that. It is Python auto pep 8. Now I like this package because it keeps everything nice and consistent. So let's go ahead and install this and we'll take a look at what it does. Now there are a few other pep 8 packages that have more downloads than this one, but I found this one to be the easiest to set up and use. So now let's go ahead and go into the settings of this package that we just installed. So within the settings here, if we scroll down to the bottom, then we'll see a very short read me file. And it says to make sure that we have auto pep 8 installed by using the pip install auto pep 8 command. So I'm going to go ahead and copy this. And if you don't have that auto pep 8 installed, then we may need to install this from the command line using pip. So actually I just installed that or copy that, but I'm just going to type it out. So pip install auto pep 8. Now if you've never used pip before, it's very simple to use. I do have a separate video on how to use pip if you need to walk through. But for now, I'm just going to go ahead and do that pip install. Okay, so now that is installed. Now let's go back to the module and see if that takes effect. So let's make some changes here and add some extra spaces that aren't really pep 8 compliant. And when I saved this, it should auto format. Okay, so I saved it and it didn't auto format. I think sometimes whenever we installed different packages, we might need to restart Adam, for those changes to take effect. So I'm going to go ahead and quit out of Adam and then open that back up. Okay, so now let's see if I make a change and save it. Okay, so that still didn't work. Let's open up the settings here. Okay, so there is a check here for format on save. So I forgot to check that. So that was probably the problem. So now let's go back to the module again. Now with that format on save, check now if we save this. So now after I save that, it you know auto format. And so let me do that again and save it. And you can see that everything jumps back up to have the proper pet bait spacing. Now having that auto formatting on save is especially nice when working with a team because you don't want a lot of the get differences to be differences in lines basing and things like that. So using this helps a lot in those scenarios. Okay, so the last package that we're going to install here is a linter that will point out any of our mistakes. So I'm going to go back over here to the settings and install packages. And the linter that I like is a package called linter flake eight. So it's search for that. Okay, so this is the package that we're looking for here at the top. So I'm going to go ahead and install that. And it also has to install a dependency called linter. So it installed that when we install the flake eight linter. Okay, so just like our auto pep eight package, let's open these settings and let's scroll down here to the read me file. And we can see that it has installation instructions as well. And just like with the auto pep eight, we need to pip install this flake eight if we don't have it installed already. So I'm going to pull up my terminal and just like I did with the auto pep eight, I'm going to do a pip install and that is flake eight. Okay, so now without restarting Adam here, let's open up our python module and let's type in some errors that our linter should catch. So down here at the bottom, let's make a for loop here and let's accidentally, it's also a four num in and I'll just make a list of one two three four and I'm going to accidentally leave off the colon here at the end of this for loop. And within this for loop, I'll do a print and instead of printing num, I'm just going to print in. So now if we save this now we have two errors here one says syntax error at line 26 this is unexpected indentation. So now we can actually click on these lines here where it's showing the error. And after looking at this line that's telling us where the syntax is bad, we look at this for a little bit, then we'll probably realize that the colon is missing here. So let's put that colon in and save that. And now after I save that, we can see that we have a mark here that says unidentified name in at line 27. So once it points out out to us, then we know that that should be num instead of in on it also looks like. And it gave us that syntax error too because I forgot to remove that line from earlier when I was showing the auto complete. Okay, and after we remove all those errors, then all of those winter warnings go away. And it's nice having something like that watching in the background because we all make dumb mistakes like that and it's nice to have something that points those out. Okay, so that was the last package that I wanted to show you, but one thing that I mentioned before was that I'd like to go over how to run different versions of Python or how to point to a virtual environment. So if you watched my sublime text installation video, and this is basically the equivalent of their build systems. And that very first package that we installed to run our Python code that was called script. If we want to run our Python code using that, then like I said before, we can hit command i to run that, but we can also hit command shift p to bring up our command palette. And then we can type in script, which is the name of that package. Now you can see here that this gives us the option to run that's what we've already seen before and then the keyboard shortcut over here is command i. But there's also some additional options here and we can see here that one of these is run options. So I'm going to go ahead and click on that. And then it pops up these different options that we can use when running the script. Now the one that I want to change here is this command. So this command here we can plug in the path to whichever python that we want to use. So for example, I know that my path to python to seven is in user bin python to seven. So let's say that I wanted to run our script with this python to seven version. So we can either just run that or we can save this as a profile. Now we're going to want to save this as a profile because it's something that we're going to want to use over and over without having to type in that path every time. So I'm going to save that as a profile and I'm just going to call that python to seven and now that python to seven pops up and I can run the script with that. And now if we look at our output down here now sorry again that this text is small but I'm not sure if there's a way that I can enlarge this or not but I'll go ahead and just read to you what it popped out here. But when we print our system executable it's printing out the path to that python to seven and when I print out the system version now it's printing out 2.7 down here. So it is using that python to seven version. Now the script doesn't default to any of those profiles. So if I just run the script regularly so I just ran it again and now down here it's popping out python 3.5. So if we want to run it with that python to seven profile again then we can just pull up that command palette and type in script. And there's one option here that is run with profile. Now usually it gives the keyboard shortcut over here. I'm not sure why it's not showing up now but the keyboard shortcut on a Mac is command shift k. So now that I clicked on run with profile then you can see that it pops up with the profiles that I have available and we've only made the one python to seven one. So now I can run it with that and down here at the bottom. This is the output for this for the sys.version is python 2.7. So it did run that correctly. And you can set those run options up for multiple versions of python or you can point to any virtual environment if you need to run a python and a virtual environment. So I think that's going to do it for this video. That is everything specific to how I set up a python development environment within Adam. I hope people found this useful. The most popular questions that I get on this channel are people asking how to set up python development environments and what I recommend. So like I mentioned earlier, I also use sublime text and have done a video on how to set up a python environment within sublime text also. And I'll put a link to that video in the description section below. Now if anyone is wondering if I would recommend sublime text or Adam then I would just say that it depends. So I think that Adam is more user friendly if you're just getting started out. And if you don't want to purchase a blind text then I would say that Adam is a great option. But I've been using sublime text for so long that I'm more used to it and I find myself going back to it often. But really the choice is just up to you and whichever you prefer. So hopefully having videos on how to set up environments and both of these editors. Now you can play around with them and just decide which one you personally like more. So if anyone has any questions about what we covered in this video then feel free to ask in the comment section below and I'll do my best to answer those. If you enjoy these tutorials and would like to support them then there are several ways you can do that. The easiest way is just to simply like the video and give it a thumbs up. And also it's a huge help to share these videos with anyone who you think would find them useful. And if you have the means you can contribute through patreon and there's a link to that page in the description section below. Be sure to subscribe for future videos and thank you all for watching. Thank you."
+}

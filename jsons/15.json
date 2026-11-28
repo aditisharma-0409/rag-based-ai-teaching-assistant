@@ -1,0 +1,1055 @@
+{
+    "chunks": [
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 0.0,
+            "end": 1.72,
+            "text": " Hey there, how's it going everybody?"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 1.72,
+            "end": 3.8000000000000003,
+            "text": " In this video, we'll be learning how to get started with"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 3.8000000000000003,
+            "end": 5.84,
+            "text": " Anaconda by continuum analytics."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 5.84,
+            "end": 10.96,
+            "text": " Now, if you don't know what Anaconda is, it is a data science platform that comes with a lot of stuff right out of the box."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 10.96,
+            "end": 16.240000000000002,
+            "text": " So it comes with a Python distribution, a package manager called Konda, a weight of managed environments,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 16.240000000000002,
+            "end": 19.16,
+            "text": " and a lot of other libraries and packages pre-installed."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 19.16,
+            "end": 24.52,
+            "text": " Now, these packages are usually related to data science, so it comes with things like numpy, side-py,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 24.52,
+            "end": 26.44,
+            "text": " Jupiter notebooks, and things like that."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 26.6,
+            "end": 31.8,
+            "text": " Now, the number one question people usually have when they first hear about something like Anaconda is, why would you need it?"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 31.8,
+            "end": 37.68,
+            "text": " So what benefit do you get from Anaconda as opposed to just installing these packages through PIP or something like that?"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 37.68,
+            "end": 40.04,
+            "text": " Well, you shouldn't feel obligated to use Anaconda."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 40.04,
+            "end": 42.52,
+            "text": " It's really just an option that some people prefer."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 42.52,
+            "end": 46.92,
+            "text": " So if you're getting along just fine with regular Python and haven't run into any problems,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 46.92,
+            "end": 49.400000000000006,
+            "text": " then there's really no huge reason to switch."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 49.400000000000006,
+            "end": 54.44,
+            "text": " But a lot of people, especially those in the data science community who might not be full-time developers,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 54.44,
+            "end": 59.4,
+            "text": " they find that Anaconda simplifies a lot of common problems that beginners run into."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 59.4,
+            "end": 64.75999999999999,
+            "text": " And it's also good to use in classrooms so that you know your students are all on the same page."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 64.75999999999999,
+            "end": 70.28,
+            "text": " So things like installing Python on multiple platforms, separating out different environments,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 70.28,
+            "end": 75.64,
+            "text": " dealing with not having correct privileges and getting up and running with specific packages and libraries,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 75.64,
+            "end": 78.28,
+            "text": " all of those are things that Anaconda can help with."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 78.28,
+            "end": 82.28,
+            "text": " So let's go ahead and download Anaconda here and we'll walk through some of the features."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 82.28,
+            "end": 87.96000000000001,
+            "text": " So I'm here on the Anaconda download page and if you just Google Python and Anaconda,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 87.96000000000001,
+            "end": 91.8,
+            "text": " then this should be one of the first results and you can also Google the company name,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 91.8,
+            "end": 93.64,
+            "text": " which is Continuum Analytics."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 93.64,
+            "end": 98.84,
+            "text": " So at the top of the download page here, we can see that there is a link for the list of packages"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 98.84,
+            "end": 101.56,
+            "text": " that comes pre-installed with Anaconda."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 101.56,
+            "end": 106.12,
+            "text": " So I'm going to go ahead and open this up and I'm going to pull it Python 3.5."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 106.12,
+            "end": 111.32,
+            "text": " Now if we scroll down here, then you can see that it comes with a lot of stuff right out of the box."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 111.63999999999999,
+            "end": 114.27999999999999,
+            "text": " So all those packages can take up a lot of space."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 114.27999999999999,
+            "end": 118.19999999999999,
+            "text": " Now if hard drive space is an issue for you and you don't want to download all those packages,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 118.19999999999999,
+            "end": 121.72,
+            "text": " then they do offer a download here called Mini-Konda."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 121.72,
+            "end": 126.75999999999999,
+            "text": " And Mini-Konda is a small bootstrap version that comes with their Python distribution,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 126.75999999999999,
+            "end": 130.76,
+            "text": " essential packages, and conda and we'll talk about conda just a second."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 130.76,
+            "end": 134.04,
+            "text": " But we're going to go ahead and download the entire thing."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 134.04,
+            "end": 138.44,
+            "text": " So that's going to include all of the packages that it comes pre-installed with."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 138.44,
+            "end": 140.52,
+            "text": " So the download is pretty straightforward."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 140.52,
+            "end": 145.4,
+            "text": " So I'm going to download this for my Mac, but if you're on a Windows or a Linux machine,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 145.4,
+            "end": 148.04,
+            "text": " then you can just choose one of those for your operating system."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 148.04,
+            "end": 151.96,
+            "text": " So I'm just going to choose OSX here and then I'm going to download this graphical installer."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 153.56,
+            "end": 158.2,
+            "text": " So I'm going to go ahead and cancel out of this here and then I'll just wait for this download to finish."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 159.4,
+            "end": 164.52,
+            "text": " Okay, so once that is downloaded, let's go ahead and open that up and run through the installer."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 164.52,
+            "end": 168.12,
+            "text": " Now we're pretty much just going to be clicking through and accepting default here."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 169.0,
+            "end": 174.04,
+            "text": " So I'm going to go ahead and agree to these and I'm going to install only for me."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 174.04,
+            "end": 176.68,
+            "text": " And I'm going to leave the default location."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 176.68,
+            "end": 179.4,
+            "text": " And so now I'm just going to fast forward until this is finished installing."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 180.35999999999999,
+            "end": 185.16,
+            "text": " Okay, so now that that download is finished, I'm just going to go ahead and close down my browser here"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 185.16,
+            "end": 186.36,
+            "text": " and pull up my terminal."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 186.36,
+            "end": 191.24,
+            "text": " Okay, so when we install it in a conda, it should have automatically added that to our path."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 191.24,
+            "end": 195.8,
+            "text": " So to test this, we can just go ahead and type in Python."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 195.88000000000002,
+            "end": 200.36,
+            "text": " Now if everything installed correctly, and we should have a Python version three here,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 200.36,
+            "end": 203.56,
+            "text": " and you can see that it's using this anaconda distribution."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 203.56,
+            "end": 207.88000000000002,
+            "text": " And if you install the full version of anaconda, then we should be able to import certain packages"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 207.88000000000002,
+            "end": 209.64000000000001,
+            "text": " that were included with that download."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 209.64000000000001,
+            "end": 213.72000000000003,
+            "text": " So I should just be able to type in import numpy and run that."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 213.72000000000003,
+            "end": 215.8,
+            "text": " And you can see that that didn't give us an error."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 215.8,
+            "end": 217.56,
+            "text": " So that package does exist."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 217.56,
+            "end": 223.24,
+            "text": " And just to test that further, let's go ahead and also import a matte plot live and see if that works."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 223.24,
+            "end": 226.76000000000002,
+            "text": " So you can see that that worked also, so we already have a couple of packages here."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 226.76000000000002,
+            "end": 230.20000000000002,
+            "text": " Okay, so now let's just go ahead and exit out of Python here."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 230.20000000000002,
+            "end": 232.76000000000002,
+            "text": " And now I'm just going to go ahead and clear my screen."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 232.76000000000002,
+            "end": 235.08,
+            "text": " So that's all there is to installing anaconda."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 235.08,
+            "end": 238.76000000000002,
+            "text": " And depending on what kind of system you're on, a lot of people find that kind of installation"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 238.76000000000002,
+            "end": 243.48000000000002,
+            "text": " of Python much easier than doing it manually, especially whenever you get a lot of popular packages"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 243.48000000000002,
+            "end": 244.44,
+            "text": " out of the box."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 244.44,
+            "end": 249.4,
+            "text": " Now if you do need to add more packages, we still have pip, which most of you are probably familiar with."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 249.4,
+            "end": 253.0,
+            "text": " And if you'd like to learn more about pip, then I do have a separate video on that."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 253.08,
+            "end": 259.56,
+            "text": " But if I go ahead and type in, pip list, then you can see that it lists out all of the packages"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 259.56,
+            "end": 262.2,
+            "text": " that came pre-installed with anaconda."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 263.16,
+            "end": 266.84,
+            "text": " Now anaconda also comes with its own package manager called conda."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 266.84,
+            "end": 272.28,
+            "text": " And conda is useful because we can use it to install non-python packages and dependencies."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 272.28,
+            "end": 276.2,
+            "text": " So it can install some things that wouldn't necessarily make sense with pip."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 276.2,
+            "end": 282.2,
+            "text": " So we can view all the commands that we can use with conda by running conda--help."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 283.96,
+            "end": 288.84,
+            "text": " Now you can see that a lot of these conda commands are similar to our pip commands."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 288.84,
+            "end": 294.04,
+            "text": " So in here we have list and search and install and things like that."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 294.04,
+            "end": 298.76,
+            "text": " So let's go ahead and clear the screen here and let's run conda list."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 298.76,
+            "end": 305.64,
+            "text": " Now if we compared this to our pip list, then we'd notice that all of these with the PY tags here,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 305.64,
+            "end": 309.24,
+            "text": " our Python packages that were also listed in our pip list."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 309.32,
+            "end": 314.28000000000003,
+            "text": " So if you ever need to install additional packages, then you can try running conda install."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 314.28000000000003,
+            "end": 318.68,
+            "text": " And if for some reason you have any issues with using conda or just prefer pip,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 318.68,
+            "end": 321.88,
+            "text": " then you can still use pip install to install packages."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 321.88,
+            "end": 326.04,
+            "text": " Now one thing that's really interesting and useful about conda is that you can use it to manage"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 326.04,
+            "end": 330.36,
+            "text": " your environments too. So some of you may have seen my video on virtual env,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 330.36,
+            "end": 333.64,
+            "text": " where you can make isolated virtual environments for different projects,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 333.64,
+            "end": 338.36,
+            "text": " and conda can do that as well. And it even has a few advantages over virtual env."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 338.36,
+            "end": 341.8,
+            "text": " So let's take a look at how we can create some virtual environments."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 341.8,
+            "end": 345.72,
+            "text": " Now I'm not going to go into too much depth about why we should be using virtual environments."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 345.72,
+            "end": 350.68,
+            "text": " I covered that in some previous videos, but basically what they're used for is when we want to work"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 350.68,
+            "end": 355.08000000000004,
+            "text": " on multiple projects. These projects may use different versions of different packages,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 355.08000000000004,
+            "end": 359.8,
+            "text": " and possibly even different versions of Python. So instead of trying to get all of our projects"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 359.8,
+            "end": 364.44,
+            "text": " to conform to our global installations and versions, we can instead just create the separate"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 365.32,
+            "end": 368.44,
+            "text": " environments that have the specific packages and versions that we need."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 368.44,
+            "end": 373.71999999999997,
+            "text": " So let's say that we wanted to start working on a flash app. Now to create a new environment for"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 373.71999999999997,
+            "end": 379.4,
+            "text": " this application using conda, then we can just say conda create and then I'm going to do a"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 379.4,
+            "end": 385.32,
+            "text": " dash dash name here. I'm just going to call this my app. And now I'm going to go ahead and pass in"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 385.32,
+            "end": 390.6,
+            "text": " some starting packages that we want. So I'm going to say flash and escrow alchemy. Now you have to"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 390.6,
+            "end": 395.0,
+            "text": " have at least one starting package when you create a new environment with conda. But if you don't"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 395.0,
+            "end": 400.04,
+            "text": " want one, then you can just pass in something like pith or python, but it is required to have at least"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 400.04,
+            "end": 404.44,
+            "text": " one. But in this case, we're going to be building a flash application anyway. So let's just go ahead"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 404.44,
+            "end": 409.48,
+            "text": " and pass flash and escrow alchemy in as those packages. And then it's going to show you what it's"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 409.48,
+            "end": 415.32000000000005,
+            "text": " going to install and let's just go ahead and hit yes. Okay. So now we want to activate that new"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 415.32000000000005,
+            "end": 420.44,
+            "text": " environment that we just created. Now this is going to be different on a Mac than on Windows,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 420.6,
+            "end": 427.72,
+            "text": " on Windows, I believe you can just say something like activate my app. But on Mac, this is actually"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 427.72,
+            "end": 433.96000000000004,
+            "text": " going to be source activate my app. So if I run that, you can tell that we're in our new environment"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 433.96000000000004,
+            "end": 439.0,
+            "text": " here because it added the name of our environment above our prompt right here. And if I clear my"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 439.0,
+            "end": 443.72,
+            "text": " screen, you can see that that still stays there. And once we have that environment activated,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 443.72,
+            "end": 450.04,
+            "text": " if we do a pip list, then you can see that we only have our base, flask and escrow alchemy packages."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 450.12,
+            "end": 455.08000000000004,
+            "text": " And on Mac or Linux, if we're going to see the path to which Python we're using, then we can run"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 455.08000000000004,
+            "end": 461.08000000000004,
+            "text": " which Python. And you can see that the Python that we're using is now within this my app environment."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 461.08000000000004,
+            "end": 466.04,
+            "text": " Okay. And once you're done with your environment and want to deactivate it on Windows, you can just"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 466.04,
+            "end": 472.04,
+            "text": " say deactivate, but on Mac or Linux, that's actually going to be source deactivate."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 472.92,
+            "end": 477.88,
+            "text": " So we can also use condo to create environments using different versions of Python also. So let's say"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 477.96,
+            "end": 484.36,
+            "text": " that I wanted to create an environment for the same flask app, but using Python 27 instead of Python 35."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 484.36,
+            "end": 489.4,
+            "text": " Now I'm just going to bring back up that command that we used to create that environment."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 489.4,
+            "end": 494.76,
+            "text": " But instead, I'm just going to change this name to my app 27. And I'm also going to pass in this"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 494.76,
+            "end": 502.36,
+            "text": " keyword here Python equals 2.7. Now this Python doesn't have dashes before. So it's not an option."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 502.36,
+            "end": 507.32,
+            "text": " It's just Python 27 there. So now I'm going to go ahead and run that. And it's going to tell us"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 507.4,
+            "end": 510.59999999999997,
+            "text": " what packages it's going to install. So I'm going to go ahead and hit yes on that."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 511.24,
+            "end": 516.2,
+            "text": " And once that environment is done installing, now I'm just going to go ahead and activate it."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 516.2,
+            "end": 523.64,
+            "text": " So I'm going to say source activate by app 27. And now that we have that activated,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 523.64,
+            "end": 528.84,
+            "text": " let's go ahead and run Python within here. And you'll see that the version of Python that we have here"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 528.84,
+            "end": 534.2,
+            "text": " is Python 2.7. So specifying that version when we created our environment work correctly."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 534.2800000000001,
+            "end": 538.84,
+            "text": " Okay. So now let's just go ahead and exit out of Python. And let's go ahead and also"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 539.6400000000001,
+            "end": 545.24,
+            "text": " deactivate our virtual environment there. Now one useful thing that we can do with Kanda is that we can"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 545.24,
+            "end": 551.5600000000001,
+            "text": " view our environment that we've created. So if I say Kanda, ENV list and list those out,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 551.5600000000001,
+            "end": 556.9200000000001,
+            "text": " then you can see that both of the environments that we created are there. And currently this default"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 556.9200000000001,
+            "end": 561.32,
+            "text": " one, this root one is the one that's activated. And if you ever want to remove an environment,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 561.32,
+            "end": 566.2,
+            "text": " then we can just say Kanda, remove and then we'll pass in the name of our environment. So I'll"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 566.2,
+            "end": 572.6,
+            "text": " grab this my app here and paste that in. And now we need to specify all of the packages. And if we"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 572.6,
+            "end": 576.84,
+            "text": " just want to delete the entire thing, then we can just say all. And it's going to ask us if we want"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 576.84,
+            "end": 583.08,
+            "text": " to continue and we can just hit yes. And now if I relist those environments, then you can see that"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 583.08,
+            "end": 590.12,
+            "text": " then my app is gone. So I'm going to go ahead and do that same thing for my 2.7 also say yes."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 590.6,
+            "end": 597.48,
+            "text": " And then you can see we just have our root and a Kanda environment. Okay, so I think that's"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 597.48,
+            "end": 601.5600000000001,
+            "text": " going to do it for this video. I hope this gave you an idea of why some people would prefer using"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 601.5600000000001,
+            "end": 605.96,
+            "text": " an Kanda for their Python development. Now it's not for everyone, but if you are someone who is"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 605.96,
+            "end": 610.12,
+            "text": " working in data science, then it really does come with some nice packages out of the box."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 610.12,
+            "end": 613.96,
+            "text": " And you're probably going to see it recommended on certain sites. So I wanted you all to know what it"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 613.96,
+            "end": 619.72,
+            "text": " was and why certain sites might suggest it. So for example, Jupiter notebooks are becoming very popular"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 620.36,
+            "end": 625.64,
+            "text": " and if you go to their website, they recommend installing an Kanda because after the installation of"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 625.64,
+            "end": 630.2,
+            "text": " an Kanda, you can just say Jupiter notebook and fire one of those up."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 632.76,
+            "end": 637.0,
+            "text": " And you can see that that just pops up right here. So speaking of Jupiter notebooks,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 637.0,
+            "end": 641.88,
+            "text": " I plan on doing a tutorial on these very soon. So installing an Kanda might be a good starting point"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 641.88,
+            "end": 645.4,
+            "text": " if you want to follow along with those videos. But it's also real easy to install through"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 645.88,
+            "end": 649.56,
+            "text": " so if you don't want to install an Kanda, then you'll still be able to follow along just fine."
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 649.56,
+            "end": 653.3199999999999,
+            "text": " So if anyone has any questions about what we covered in this video, then feel free to ask in the"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 653.3199999999999,
+            "end": 656.92,
+            "text": " comment section below and I'll do my best to answer those. If you enjoy these tutorials,"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 656.92,
+            "end": 660.04,
+            "text": " I'm going to like to support them. Then there are several ways you can do that. These just"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 660.04,
+            "end": 663.9599999999999,
+            "text": " ways to simply like the video and give it a thumbs up. And also to huge help to share these videos"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 663.9599999999999,
+            "end": 667.56,
+            "text": " with anyone who you think would find them useful. And if you have the memes, you can contribute"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 667.56,
+            "end": 672.12,
+            "text": " through Patreon and there's a link to that page in the description section below. Be sure to subscribe"
+        },
+        {
+            "number": 15,
+            "title": " Anaconda - Installation and Using Conda",
+            "start": 672.12,
+            "end": 682.12,
+            "text": " to future videos and thank you all for watching."
+        }
+    ],
+    "text": " Hey there, how's it going everybody? In this video, we'll be learning how to get started with Anaconda by continuum analytics. Now, if you don't know what Anaconda is, it is a data science platform that comes with a lot of stuff right out of the box. So it comes with a Python distribution, a package manager called Konda, a weight of managed environments, and a lot of other libraries and packages pre-installed. Now, these packages are usually related to data science, so it comes with things like numpy, side-py, Jupiter notebooks, and things like that. Now, the number one question people usually have when they first hear about something like Anaconda is, why would you need it? So what benefit do you get from Anaconda as opposed to just installing these packages through PIP or something like that? Well, you shouldn't feel obligated to use Anaconda. It's really just an option that some people prefer. So if you're getting along just fine with regular Python and haven't run into any problems, then there's really no huge reason to switch. But a lot of people, especially those in the data science community who might not be full-time developers, they find that Anaconda simplifies a lot of common problems that beginners run into. And it's also good to use in classrooms so that you know your students are all on the same page. So things like installing Python on multiple platforms, separating out different environments, dealing with not having correct privileges and getting up and running with specific packages and libraries, all of those are things that Anaconda can help with. So let's go ahead and download Anaconda here and we'll walk through some of the features. So I'm here on the Anaconda download page and if you just Google Python and Anaconda, then this should be one of the first results and you can also Google the company name, which is Continuum Analytics. So at the top of the download page here, we can see that there is a link for the list of packages that comes pre-installed with Anaconda. So I'm going to go ahead and open this up and I'm going to pull it Python 3.5. Now if we scroll down here, then you can see that it comes with a lot of stuff right out of the box. So all those packages can take up a lot of space. Now if hard drive space is an issue for you and you don't want to download all those packages, then they do offer a download here called Mini-Konda. And Mini-Konda is a small bootstrap version that comes with their Python distribution, essential packages, and conda and we'll talk about conda just a second. But we're going to go ahead and download the entire thing. So that's going to include all of the packages that it comes pre-installed with. So the download is pretty straightforward. So I'm going to download this for my Mac, but if you're on a Windows or a Linux machine, then you can just choose one of those for your operating system. So I'm just going to choose OSX here and then I'm going to download this graphical installer. So I'm going to go ahead and cancel out of this here and then I'll just wait for this download to finish. Okay, so once that is downloaded, let's go ahead and open that up and run through the installer. Now we're pretty much just going to be clicking through and accepting default here. So I'm going to go ahead and agree to these and I'm going to install only for me. And I'm going to leave the default location. And so now I'm just going to fast forward until this is finished installing. Okay, so now that that download is finished, I'm just going to go ahead and close down my browser here and pull up my terminal. Okay, so when we install it in a conda, it should have automatically added that to our path. So to test this, we can just go ahead and type in Python. Now if everything installed correctly, and we should have a Python version three here, and you can see that it's using this anaconda distribution. And if you install the full version of anaconda, then we should be able to import certain packages that were included with that download. So I should just be able to type in import numpy and run that. And you can see that that didn't give us an error. So that package does exist. And just to test that further, let's go ahead and also import a matte plot live and see if that works. So you can see that that worked also, so we already have a couple of packages here. Okay, so now let's just go ahead and exit out of Python here. And now I'm just going to go ahead and clear my screen. So that's all there is to installing anaconda. And depending on what kind of system you're on, a lot of people find that kind of installation of Python much easier than doing it manually, especially whenever you get a lot of popular packages out of the box. Now if you do need to add more packages, we still have pip, which most of you are probably familiar with. And if you'd like to learn more about pip, then I do have a separate video on that. But if I go ahead and type in, pip list, then you can see that it lists out all of the packages that came pre-installed with anaconda. Now anaconda also comes with its own package manager called conda. And conda is useful because we can use it to install non-python packages and dependencies. So it can install some things that wouldn't necessarily make sense with pip. So we can view all the commands that we can use with conda by running conda--help. Now you can see that a lot of these conda commands are similar to our pip commands. So in here we have list and search and install and things like that. So let's go ahead and clear the screen here and let's run conda list. Now if we compared this to our pip list, then we'd notice that all of these with the PY tags here, our Python packages that were also listed in our pip list. So if you ever need to install additional packages, then you can try running conda install. And if for some reason you have any issues with using conda or just prefer pip, then you can still use pip install to install packages. Now one thing that's really interesting and useful about conda is that you can use it to manage your environments too. So some of you may have seen my video on virtual env, where you can make isolated virtual environments for different projects, and conda can do that as well. And it even has a few advantages over virtual env. So let's take a look at how we can create some virtual environments. Now I'm not going to go into too much depth about why we should be using virtual environments. I covered that in some previous videos, but basically what they're used for is when we want to work on multiple projects. These projects may use different versions of different packages, and possibly even different versions of Python. So instead of trying to get all of our projects to conform to our global installations and versions, we can instead just create the separate environments that have the specific packages and versions that we need. So let's say that we wanted to start working on a flash app. Now to create a new environment for this application using conda, then we can just say conda create and then I'm going to do a dash dash name here. I'm just going to call this my app. And now I'm going to go ahead and pass in some starting packages that we want. So I'm going to say flash and escrow alchemy. Now you have to have at least one starting package when you create a new environment with conda. But if you don't want one, then you can just pass in something like pith or python, but it is required to have at least one. But in this case, we're going to be building a flash application anyway. So let's just go ahead and pass flash and escrow alchemy in as those packages. And then it's going to show you what it's going to install and let's just go ahead and hit yes. Okay. So now we want to activate that new environment that we just created. Now this is going to be different on a Mac than on Windows, on Windows, I believe you can just say something like activate my app. But on Mac, this is actually going to be source activate my app. So if I run that, you can tell that we're in our new environment here because it added the name of our environment above our prompt right here. And if I clear my screen, you can see that that still stays there. And once we have that environment activated, if we do a pip list, then you can see that we only have our base, flask and escrow alchemy packages. And on Mac or Linux, if we're going to see the path to which Python we're using, then we can run which Python. And you can see that the Python that we're using is now within this my app environment. Okay. And once you're done with your environment and want to deactivate it on Windows, you can just say deactivate, but on Mac or Linux, that's actually going to be source deactivate. So we can also use condo to create environments using different versions of Python also. So let's say that I wanted to create an environment for the same flask app, but using Python 27 instead of Python 35. Now I'm just going to bring back up that command that we used to create that environment. But instead, I'm just going to change this name to my app 27. And I'm also going to pass in this keyword here Python equals 2.7. Now this Python doesn't have dashes before. So it's not an option. It's just Python 27 there. So now I'm going to go ahead and run that. And it's going to tell us what packages it's going to install. So I'm going to go ahead and hit yes on that. And once that environment is done installing, now I'm just going to go ahead and activate it. So I'm going to say source activate by app 27. And now that we have that activated, let's go ahead and run Python within here. And you'll see that the version of Python that we have here is Python 2.7. So specifying that version when we created our environment work correctly. Okay. So now let's just go ahead and exit out of Python. And let's go ahead and also deactivate our virtual environment there. Now one useful thing that we can do with Kanda is that we can view our environment that we've created. So if I say Kanda, ENV list and list those out, then you can see that both of the environments that we created are there. And currently this default one, this root one is the one that's activated. And if you ever want to remove an environment, then we can just say Kanda, remove and then we'll pass in the name of our environment. So I'll grab this my app here and paste that in. And now we need to specify all of the packages. And if we just want to delete the entire thing, then we can just say all. And it's going to ask us if we want to continue and we can just hit yes. And now if I relist those environments, then you can see that then my app is gone. So I'm going to go ahead and do that same thing for my 2.7 also say yes. And then you can see we just have our root and a Kanda environment. Okay, so I think that's going to do it for this video. I hope this gave you an idea of why some people would prefer using an Kanda for their Python development. Now it's not for everyone, but if you are someone who is working in data science, then it really does come with some nice packages out of the box. And you're probably going to see it recommended on certain sites. So I wanted you all to know what it was and why certain sites might suggest it. So for example, Jupiter notebooks are becoming very popular and if you go to their website, they recommend installing an Kanda because after the installation of an Kanda, you can just say Jupiter notebook and fire one of those up. And you can see that that just pops up right here. So speaking of Jupiter notebooks, I plan on doing a tutorial on these very soon. So installing an Kanda might be a good starting point if you want to follow along with those videos. But it's also real easy to install through so if you don't want to install an Kanda, then you'll still be able to follow along just fine. So if anyone has any questions about what we covered in this video, then feel free to ask in the comment section below and I'll do my best to answer those. If you enjoy these tutorials, I'm going to like to support them. Then there are several ways you can do that. These just ways to simply like the video and give it a thumbs up. And also to huge help to share these videos with anyone who you think would find them useful. And if you have the memes, you can contribute through Patreon and there's a link to that page in the description section below. Be sure to subscribe to future videos and thank you all for watching."
+}

@@ -1,0 +1,1111 @@
+{
+    "chunks": [
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 0.0,
+            "end": 5.24,
+            "text": " Hey everybody, how's it going? In this video, we will learn how to set up a Python development"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 5.24,
+            "end": 12.14,
+            "text": " environment using the Eclipse IDE and the Piedev plugin. So if you've watched my videos"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 12.14,
+            "end": 17.04,
+            "text": " before, then you've probably noticed that I do a lot of my Python programming within a text"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 17.04,
+            "end": 22.98,
+            "text": " editor called Sublime Text. Now the reason that I use that for my tutorials is because"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 22.98,
+            "end": 26.82,
+            "text": " it's nice and clean and there's not a lot of other bells and whistles that are getting"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 26.82,
+            "end": 33.56,
+            "text": " in the way and it really allows us just to focus on the code. But an IDE which is an integrated"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 33.56,
+            "end": 38.76,
+            "text": " development environment, it does have some advantages over a text editor. So for example,"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 38.76,
+            "end": 46.36,
+            "text": " if you want to debug your code, then Eclipse will allow us to set breakpoints and step"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 46.36,
+            "end": 51.120000000000005,
+            "text": " through line by line in our code and print out variables and step in the functions and"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 51.12,
+            "end": 57.08,
+            "text": " a lot of different things that we just can't do in a text editor. So in this video, we"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 57.08,
+            "end": 64.03999999999999,
+            "text": " will get Eclipse installed and also get a Python environment set up to where we can"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 64.03999999999999,
+            "end": 70.8,
+            "text": " begin writing Python code. So right now I'm over here on the Eclipse website and so the first"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 70.8,
+            "end": 75.8,
+            "text": " thing that we're going to do is install this Eclipse installer. So let's go ahead, I'm"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 75.84,
+            "end": 79.96,
+            "text": " going to back so I'm going to download this Eclipse installer. It's going to take us to"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 79.96,
+            "end": 85.56,
+            "text": " another download page here and I'm just going to click this download link here and it will"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 85.56,
+            "end": 92.4,
+            "text": " take you to a donation page. Eclipse is open source software so if you have the money to make"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 92.4,
+            "end": 97.24,
+            "text": " a donation then I'm sure they would appreciate it. But if not then we can just wait for our"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 97.24,
+            "end": 102.92,
+            "text": " download to finish. Okay so that download has finished so I'm going to go ahead and open"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 102.92,
+            "end": 109.68,
+            "text": " up this Eclipse installer. Okay now first thing when you open up the Eclipse installer,"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 109.68,
+            "end": 115.08,
+            "text": " right off the bat you might see this over here that says that it needs an update so let's go"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 115.08,
+            "end": 122.36,
+            "text": " ahead and run that update and it'll restart the installer for us. Okay so now we've restarted"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 122.36,
+            "end": 127.6,
+            "text": " that installer. Now this is the point where some people get confused because there's not a"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 127.6,
+            "end": 133.68,
+            "text": " specific version of Eclipse just for Python right out of the box. So you can see here that"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 133.68,
+            "end": 140.64,
+            "text": " we have an Eclipse IDE for Java developers for C and C++, PHP and all these different things."
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 140.64,
+            "end": 145.76,
+            "text": " Now a lot of people will just download the Java developers version and then add in all the"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 145.76,
+            "end": 152.56,
+            "text": " Python stuff after that on their own and it does come with some it already does come with a"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 152.56,
+            "end": 160.0,
+            "text": " Git client and the marketplace and things like that. But really I don't like that extra overhead."
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 160.0,
+            "end": 164.88,
+            "text": " So kind of what I like to start with when I'm doing Python development is just to start with the Eclipse"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 164.88,
+            "end": 169.92000000000002,
+            "text": " platform and you can see here that it says that this package contains the absolute minimal IDE,"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 169.92000000000002,
+            "end": 175.12,
+            "text": " suitable only as a base for installing other tools and that's what we want to do. We're going to"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 175.12,
+            "end": 181.52,
+            "text": " install a Python environment on top of this. So I'm going to go ahead and choose that platform and you"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 181.60000000000002,
+            "end": 184.8,
+            "text": " can choose the Java version if you'd like and everything will still work just fine."
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 186.08,
+            "end": 190.48000000000002,
+            "text": " But now that we're in here I'm just going to accept these defaults. It's going to install the"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 190.48000000000002,
+            "end": 195.28,
+            "text": " Java JVM and then the installation folder you can choose where it installs Eclipse. So I'm just going to"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 195.28,
+            "end": 201.28,
+            "text": " choose install here and let this finish. Now once this finishes here I'm just going to go ahead and launch"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 201.28,
+            "end": 206.64000000000001,
+            "text": " this and when it first pops up it may ask us a couple of things. So for example it's going to ask"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 206.64,
+            "end": 214.0,
+            "text": " us to ask us to select a workspace and this is where it will put all of our projects and files."
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 214.0,
+            "end": 220.88,
+            "text": " So I'm just going to accept this default location here. And so now we have a new version of Eclipse here."
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 220.88,
+            "end": 227.04,
+            "text": " So I'm just going to maximize this and then I'm going to click on go to workbench here."
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 227.04,
+            "end": 233.83999999999997,
+            "text": " Okay, so now that we're within here now we want to install PIDF. PIDF is a plugin which will"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 233.92000000000002,
+            "end": 239.76,
+            "text": " allow us to do Python development. So for example right now right out of the box if we go up here"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 239.76,
+            "end": 246.4,
+            "text": " and go file new project you can see here that all we have is this general project here there's nothing"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 246.4,
+            "end": 254.64000000000001,
+            "text": " that is Python specific. So to fix this let's go to help and we want to install new software."
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 255.04,
+            "end": 261.92,
+            "text": " Now the new software that I'm going to install is one called Marketplace. Now this is something that"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 262.08000000000004,
+            "end": 268.48,
+            "text": " allows us to install things in the future a little bit more easily. Now Marketplace comes"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 268.48,
+            "end": 274.64000000000004,
+            "text": " installed already if you were to choose the Java version but from where we started from just the"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 274.64000000000004,
+            "end": 280.96000000000004,
+            "text": " bare minimum Eclipse platform we need to install the Marketplace. So I'm just going to choose"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 280.96000000000004,
+            "end": 287.12,
+            "text": " all available sites here for what to work with. And then I'm just going to search for Market"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 287.12,
+            "end": 292.48,
+            "text": " and it should find that for us. So it's here under general purpose tools Marketplace client so I'm"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 292.48,
+            "end": 297.76,
+            "text": " going to go ahead and choose that and then walk through this installation process and go ahead and"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 297.76,
+            "end": 303.28000000000003,
+            "text": " accept these terms and choose all the defaults. So now it is installed and it says that we need to restart"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 303.28000000000003,
+            "end": 306.96,
+            "text": " a Clip so it's probably going to happen a few times while we're doing this. So let's go ahead and do that."
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 307.84000000000003,
+            "end": 314.56,
+            "text": " So now that we have restarted a Clip we should have the Marketplace installed so now if we click"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 314.56,
+            "end": 321.04,
+            "text": " on Help instead of going to install new software let's go ahead and click on this Eclipse Marketplace."
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 321.6,
+            "end": 329.2,
+            "text": " Now the Marketplace is just a more visually appealing area to download new software rather than the"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 330.32,
+            "end": 335.04,
+            "text": " where we were before where we had to manually look through all those different sites for the"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 335.04,
+            "end": 340.24,
+            "text": " Marketplace and things like that. So what we want to install here in the Marketplace is Piedev."
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 340.32,
+            "end": 344.88,
+            "text": " Now we can either search for it but it's also very popular so if we just click on this"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 344.88,
+            "end": 350.08,
+            "text": " popular time then it should just be the third or fourth one down from the bottom and you can see"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 350.08,
+            "end": 355.68,
+            "text": " you can also install whatever else you want here. You can see that there are some color themes,"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 355.68,
+            "end": 363.52,
+            "text": " some ways to integrate Eclipse with subversion. So if we scroll down here you can see that Piedev"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 363.52,
+            "end": 369.68,
+            "text": " I think it was like the fifth one down. So we can just click Install here and it's going to tell us"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 370.24,
+            "end": 374.8,
+            "text": " all the things that we need to install with this. So let's go ahead and click confirm and let this"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 374.8,
+            "end": 383.12,
+            "text": " run through. Now I'm going to go ahead and accept these terms and click Finish and now this may take a while"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 383.76,
+            "end": 389.04,
+            "text": " to install here. I'm going to go ahead and trust these certificates and click okay."
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 390.24,
+            "end": 394.64,
+            "text": " Now once that is finished installing then we'll have to restart Eclipse again so let's go ahead and do that."
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 395.28,
+            "end": 402.47999999999996,
+            "text": " Okay so now we have Piedev installed so we should be able to go to File, New Project like we did before"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 402.47999999999996,
+            "end": 410.96,
+            "text": " but now instead of just general here we have this Piedev option and if we go down into here"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 410.96,
+            "end": 417.2,
+            "text": " we can see that we can make a Django project we can make a Google App Engine project or just a"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 417.2,
+            "end": 422.4,
+            "text": " Piedev project and this is just for your regular Piedthon projects. So I'm going to choose Piedev"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 422.4,
+            "end": 430.0,
+            "text": " project and click Next and then I'm just going to call this project name demo underscore project"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 430.0,
+            "end": 435.76,
+            "text": " and then we can choose all of the default here. You can see that it's going to put it into our"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 435.76,
+            "end": 440.71999999999997,
+            "text": " workspace here. We can choose our Python version that we want to use. I'm just going to leave it at"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 440.71999999999997,
+            "end": 449.2,
+            "text": " 2.7. Now it may choose an interpreter for you but it may say that you don't have an interpreter selected."
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 449.28,
+            "end": 454.0,
+            "text": " So what I'm just going to do here is click on Please Configure an interpreter and just let it"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 454.0,
+            "end": 460.0,
+            "text": " auto config it's just going to choose my default Python interpreter. So that may have already selected"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 460.0,
+            "end": 465.2,
+            "text": " the default interpreter for you but if it didn't then you can just click on that link that I clicked on"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 465.2,
+            "end": 472.71999999999997,
+            "text": " and click on the quick auto configuration and it should set the default interpreter for you."
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 472.71999999999997,
+            "end": 478.0,
+            "text": " So for everything else I'm just going to leave the defaults and click Finish and now this is going to"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 478.0,
+            "end": 483.6,
+            "text": " pop up and say that this kind of project is associated with the Piedev perspective. You want to"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 483.6,
+            "end": 489.68,
+            "text": " open this perspective now. I'm just going to click on Remember My Decision and hit Yes and I usually"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 489.68,
+            "end": 495.76,
+            "text": " recommend that you open up the Piedev perspective because it lays out all your windows here"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 495.76,
+            "end": 502.16,
+            "text": " and the way that they believe is best for Python development. And if you don't entirely like the layout"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 502.16,
+            "end": 507.76,
+            "text": " then you can always customize it yourself later on. So now we have this demo project here"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 507.84,
+            "end": 514.3199999999999,
+            "text": " and I'm just going to right click on this demo project and go to New and now you can see that we have"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 515.2,
+            "end": 521.36,
+            "text": " file that instead of file I'm going to choose Piedev module. So now this is another case where an"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 521.36,
+            "end": 527.2,
+            "text": " IDE kind of comes in handy over a text editor because this can set up a lot of stuff for us."
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 527.2,
+            "end": 532.8,
+            "text": " So for example if I want to put my module directly inside of a package so I can just do a test"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 532.8,
+            "end": 537.12,
+            "text": " underscore package as the name of the package I don't want to put it in and you can see here it's"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 537.12,
+            "end": 542.32,
+            "text": " going to say note package not found which means it doesn't exist yet and that they will create it"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 542.32,
+            "end": 549.2,
+            "text": " for us. So now the name of my module I'm just going to call this test module and I don't think you"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 549.2,
+            "end": 554.8,
+            "text": " need to put the dot pie. Yeah so it says that the name may not contain any dots so it'll put the"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 554.8,
+            "end": 560.24,
+            "text": " dot pie extension on for you. So just call it test module or whatever you want to call it and click"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 560.24,
+            "end": 564.8,
+            "text": " finish and then it's going to pop up with some preferences here and I'm just going to leave these"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 564.9599999999999,
+            "end": 572.3199999999999,
+            "text": " defaults and click OK and now it's going to ask us if we want to use a template. So if we use the"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 572.3199999999999,
+            "end": 578.24,
+            "text": " empty template then it's just going to put the time stand by the top of the file but if you're going"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 578.24,
+            "end": 582.56,
+            "text": " to write a class or something like that then you can choose the class template and it'll fill"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 582.56,
+            "end": 589.04,
+            "text": " in a lot of boilerplate code for you like it'll put the the dunder and it function in for you and"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 589.76,
+            "end": 593.92,
+            "text": " and things like that but I'm just going to choose the empty template and you can make your own templates"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 594.0,
+            "end": 599.12,
+            "text": " also if you have a specific way that you like to make new files but for now I'm just going to hit"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 599.12,
+            "end": 605.8399999999999,
+            "text": " empty and you may see this pop up to read documentation for pie dev I'm just going to click on"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 605.8399999999999,
+            "end": 614.0,
+            "text": " show later. OK so now I have my newly created test module and you can see that it did add in the date"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 614.0,
+            "end": 620.4,
+            "text": " and the author here and you can also see over here on the right within our project that when we put"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 620.48,
+            "end": 626.64,
+            "text": " this within a package it went ahead and made the init file for us over here and everything like that so"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 626.64,
+            "end": 631.4399999999999,
+            "text": " it's nice that it went ahead and made all the files that we need in order to make this a package."
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 632.24,
+            "end": 638.64,
+            "text": " So now we should be ready to write some code here so if I just do a print hello world now I am"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 638.64,
+            "end": 645.52,
+            "text": " in Python two seven still so the print function is going to look like this and now I can just go ahead"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 645.52,
+            "end": 651.52,
+            "text": " and run this code and when I run it it's going to ask me if I want to run it as a Python or as a"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 651.52,
+            "end": 657.52,
+            "text": " unit test so I'm just going to choose Python click OK and now you can see that it ran our code here"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 657.52,
+            "end": 664.24,
+            "text": " and that's showing the output within the console. So really if you want to just a basic Python setup"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 664.24,
+            "end": 669.28,
+            "text": " and it clips then you should be done you can go ahead and do whatever it is that you need to do"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 670.0,
+            "end": 676.64,
+            "text": " but I'm also going to show you some of my more favorite preferences here so for example the first"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 676.64,
+            "end": 683.1999999999999,
+            "text": " thing I'm going to do is change the font and make it a little bit bigger and I also like dark themes"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 683.1999999999999,
+            "end": 689.52,
+            "text": " just because whenever I'm looking at a computer sometimes these really bright themes kind of hurt my eyes"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 689.52,
+            "end": 697.04,
+            "text": " after some time so for here for the theme instead of Mac I'm just going to choose dark and for the"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 697.04,
+            "end": 702.56,
+            "text": " color and font theme I'm also going to choose well I'll just leave that at default and click"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 702.56,
+            "end": 707.52,
+            "text": " apply and see how this looks. OK so that looks good there with the dark theme and now I'm also"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 707.52,
+            "end": 714.7199999999999,
+            "text": " going to expand the appearance here and go on colors and fonts and for the basic font which will"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 714.7199999999999,
+            "end": 720.48,
+            "text": " control this font in here I'm going to scroll down and the text font is what you want to change to change"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 720.8000000000001,
+            "end": 727.6,
+            "text": " the font within your source code editor here so I'm going to edit this and I'm going to use"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 728.4,
+            "end": 734.64,
+            "text": " source code pro and I'm going to set this just so you guys can see better I'm going to choose size 18"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 734.64,
+            "end": 741.76,
+            "text": " for now and apply that and click OK and actually I'm going to open up these preferences one more time"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 741.76,
+            "end": 748.4,
+            "text": " and show you guys and it looks like this font got set to something else here maybe I don't have"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 748.4,
+            "end": 756.9599999999999,
+            "text": " source code pro installed on this machine or my clicks are just kind of moving around here funny"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 757.6,
+            "end": 763.92,
+            "text": " OK so yeah that's what I wanted there now there are also some pidev specific preferences that we can"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 763.92,
+            "end": 772.64,
+            "text": " run so if we look over here in the right we have this pidev option so if I expand this then within editor"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 772.64,
+            "end": 778.0,
+            "text": " I'm going to open this up now within here you can specifically choose how you want certain things"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 778.0,
+            "end": 784.0,
+            "text": " to look as far as your decorators and numbers and things like that but really the one thing that I"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 784.0,
+            "end": 791.28,
+            "text": " like to select when I write first install clips is to go in here to code style and then code 4"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 791.28,
+            "end": 798.64,
+            "text": " matter and I like to automatically set my code to be auto pep 8 compliance I'm going to click this"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 799.6,
+            "end": 805.92,
+            "text": " use auto pep 8 for code formatting now if there are any I don't know you don't if you don't know"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 805.92,
+            "end": 811.5999999999999,
+            "text": " what auto pep 8 is it's not a big deal but it's just a way to kind of check your code for certain"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 811.5999999999999,
+            "end": 817.92,
+            "text": " and to make your code more consistent and also if there's anything that you want to ignore with"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 817.92,
+            "end": 824.0799999999999,
+            "text": " auto pep 8 you can look all these up online then you can put in your ignore here so if there's certain"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 824.0799999999999,
+            "end": 830.16,
+            "text": " errors that you want to skip over then you can do this dash dash ignore within here and set it up that way"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 830.4,
+            "end": 836.48,
+            "text": " I'm also going to click here on save actions and it says that the apply save actions"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 837.52,
+            "end": 845.04,
+            "text": " I'm going to do an auto format editor contents before saving now what this means is that I don't have to"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 845.04,
+            "end": 852.7199999999999,
+            "text": " what it's just going to auto format all of the code right before I save the code so now I'm going to"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 852.7199999999999,
+            "end": 859.76,
+            "text": " go down here to apply and click okay and then click okay here so now for example if I go to"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 859.76,
+            "end": 870.16,
+            "text": " write a function and do a test function here and then just pass this and then do a test to function"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 870.16,
+            "end": 878.0,
+            "text": " and then go to save it let me put in the pass code here as well and now you can see whenever I save that"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 879.6,
+            "end": 885.28,
+            "text": " automatically put in the spacing between these two different functions so I like that auto pep 8"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 885.36,
+            "end": 889.76,
+            "text": " selection if you don't like it then you can turn it off but it's nice whenever you're working on"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 889.76,
+            "end": 895.68,
+            "text": " large projects for everybody to have all their spacing and everything like that consistent so that about"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 895.68,
+            "end": 902.0799999999999,
+            "text": " does it for the basic Python setup within a clip that I wanted to show you guys now if you do want to"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 902.0799999999999,
+            "end": 909.04,
+            "text": " install more software then I would give the marketplace a look you know a clip has a lot of different"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 909.04,
+            "end": 915.5999999999999,
+            "text": " plugins so they have plugins for a git if you want to use some git functionality within a clips"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 916.24,
+            "end": 922.3199999999999,
+            "text": " they have other color themes that you can choose from this default color theme here it isn't the one"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 922.3199999999999,
+            "end": 928.7199999999999,
+            "text": " that I usually use I usually install some other ones that look a little bit better so if you want to"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 928.7199999999999,
+            "end": 935.5999999999999,
+            "text": " look at any of those then you can just do a search here if I just type in color then some stuff will"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 935.6800000000001,
+            "end": 943.12,
+            "text": " come back and also I would give the popular tab a look because if you click on the popular tab then these"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 943.12,
+            "end": 951.28,
+            "text": " are some of the more popular color themes and also like I said some of the plugins that people"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 951.28,
+            "end": 957.84,
+            "text": " frequently use like this so this one is for subversion and they also have this moon rise dark theme"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 957.84,
+            "end": 962.72,
+            "text": " that is likely a little bit different than this dark theme here so I would definitely give all those"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 963.6800000000001,
+            "end": 969.44,
+            "text": " look all those over and try to set this up to the way that you like it but that about doesn't"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 969.44,
+            "end": 974.4,
+            "text": " for this video if you have any questions about this stuff just ask in the comment section below"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 974.4,
+            "end": 981.12,
+            "text": " be sure to subscribe for future videos I may be I'll make some videos on how to debug projects within"
+        },
+        {
+            "number": 12,
+            "title": "Setting up a Python Development Environment in Eclipse",
+            "start": 981.12,
+            "end": 986.64,
+            "text": " a clips and things like that so hopefully you all found this video useful and thank you for watching"
+        }
+    ],
+    "text": " Hey everybody, how's it going? In this video, we will learn how to set up a Python development environment using the Eclipse IDE and the Piedev plugin. So if you've watched my videos before, then you've probably noticed that I do a lot of my Python programming within a text editor called Sublime Text. Now the reason that I use that for my tutorials is because it's nice and clean and there's not a lot of other bells and whistles that are getting in the way and it really allows us just to focus on the code. But an IDE which is an integrated development environment, it does have some advantages over a text editor. So for example, if you want to debug your code, then Eclipse will allow us to set breakpoints and step through line by line in our code and print out variables and step in the functions and a lot of different things that we just can't do in a text editor. So in this video, we will get Eclipse installed and also get a Python environment set up to where we can begin writing Python code. So right now I'm over here on the Eclipse website and so the first thing that we're going to do is install this Eclipse installer. So let's go ahead, I'm going to back so I'm going to download this Eclipse installer. It's going to take us to another download page here and I'm just going to click this download link here and it will take you to a donation page. Eclipse is open source software so if you have the money to make a donation then I'm sure they would appreciate it. But if not then we can just wait for our download to finish. Okay so that download has finished so I'm going to go ahead and open up this Eclipse installer. Okay now first thing when you open up the Eclipse installer, right off the bat you might see this over here that says that it needs an update so let's go ahead and run that update and it'll restart the installer for us. Okay so now we've restarted that installer. Now this is the point where some people get confused because there's not a specific version of Eclipse just for Python right out of the box. So you can see here that we have an Eclipse IDE for Java developers for C and C++, PHP and all these different things. Now a lot of people will just download the Java developers version and then add in all the Python stuff after that on their own and it does come with some it already does come with a Git client and the marketplace and things like that. But really I don't like that extra overhead. So kind of what I like to start with when I'm doing Python development is just to start with the Eclipse platform and you can see here that it says that this package contains the absolute minimal IDE, suitable only as a base for installing other tools and that's what we want to do. We're going to install a Python environment on top of this. So I'm going to go ahead and choose that platform and you can choose the Java version if you'd like and everything will still work just fine. But now that we're in here I'm just going to accept these defaults. It's going to install the Java JVM and then the installation folder you can choose where it installs Eclipse. So I'm just going to choose install here and let this finish. Now once this finishes here I'm just going to go ahead and launch this and when it first pops up it may ask us a couple of things. So for example it's going to ask us to ask us to select a workspace and this is where it will put all of our projects and files. So I'm just going to accept this default location here. And so now we have a new version of Eclipse here. So I'm just going to maximize this and then I'm going to click on go to workbench here. Okay, so now that we're within here now we want to install PIDF. PIDF is a plugin which will allow us to do Python development. So for example right now right out of the box if we go up here and go file new project you can see here that all we have is this general project here there's nothing that is Python specific. So to fix this let's go to help and we want to install new software. Now the new software that I'm going to install is one called Marketplace. Now this is something that allows us to install things in the future a little bit more easily. Now Marketplace comes installed already if you were to choose the Java version but from where we started from just the bare minimum Eclipse platform we need to install the Marketplace. So I'm just going to choose all available sites here for what to work with. And then I'm just going to search for Market and it should find that for us. So it's here under general purpose tools Marketplace client so I'm going to go ahead and choose that and then walk through this installation process and go ahead and accept these terms and choose all the defaults. So now it is installed and it says that we need to restart a Clip so it's probably going to happen a few times while we're doing this. So let's go ahead and do that. So now that we have restarted a Clip we should have the Marketplace installed so now if we click on Help instead of going to install new software let's go ahead and click on this Eclipse Marketplace. Now the Marketplace is just a more visually appealing area to download new software rather than the where we were before where we had to manually look through all those different sites for the Marketplace and things like that. So what we want to install here in the Marketplace is Piedev. Now we can either search for it but it's also very popular so if we just click on this popular time then it should just be the third or fourth one down from the bottom and you can see you can also install whatever else you want here. You can see that there are some color themes, some ways to integrate Eclipse with subversion. So if we scroll down here you can see that Piedev I think it was like the fifth one down. So we can just click Install here and it's going to tell us all the things that we need to install with this. So let's go ahead and click confirm and let this run through. Now I'm going to go ahead and accept these terms and click Finish and now this may take a while to install here. I'm going to go ahead and trust these certificates and click okay. Now once that is finished installing then we'll have to restart Eclipse again so let's go ahead and do that. Okay so now we have Piedev installed so we should be able to go to File, New Project like we did before but now instead of just general here we have this Piedev option and if we go down into here we can see that we can make a Django project we can make a Google App Engine project or just a Piedev project and this is just for your regular Piedthon projects. So I'm going to choose Piedev project and click Next and then I'm just going to call this project name demo underscore project and then we can choose all of the default here. You can see that it's going to put it into our workspace here. We can choose our Python version that we want to use. I'm just going to leave it at 2.7. Now it may choose an interpreter for you but it may say that you don't have an interpreter selected. So what I'm just going to do here is click on Please Configure an interpreter and just let it auto config it's just going to choose my default Python interpreter. So that may have already selected the default interpreter for you but if it didn't then you can just click on that link that I clicked on and click on the quick auto configuration and it should set the default interpreter for you. So for everything else I'm just going to leave the defaults and click Finish and now this is going to pop up and say that this kind of project is associated with the Piedev perspective. You want to open this perspective now. I'm just going to click on Remember My Decision and hit Yes and I usually recommend that you open up the Piedev perspective because it lays out all your windows here and the way that they believe is best for Python development. And if you don't entirely like the layout then you can always customize it yourself later on. So now we have this demo project here and I'm just going to right click on this demo project and go to New and now you can see that we have file that instead of file I'm going to choose Piedev module. So now this is another case where an IDE kind of comes in handy over a text editor because this can set up a lot of stuff for us. So for example if I want to put my module directly inside of a package so I can just do a test underscore package as the name of the package I don't want to put it in and you can see here it's going to say note package not found which means it doesn't exist yet and that they will create it for us. So now the name of my module I'm just going to call this test module and I don't think you need to put the dot pie. Yeah so it says that the name may not contain any dots so it'll put the dot pie extension on for you. So just call it test module or whatever you want to call it and click finish and then it's going to pop up with some preferences here and I'm just going to leave these defaults and click OK and now it's going to ask us if we want to use a template. So if we use the empty template then it's just going to put the time stand by the top of the file but if you're going to write a class or something like that then you can choose the class template and it'll fill in a lot of boilerplate code for you like it'll put the the dunder and it function in for you and and things like that but I'm just going to choose the empty template and you can make your own templates also if you have a specific way that you like to make new files but for now I'm just going to hit empty and you may see this pop up to read documentation for pie dev I'm just going to click on show later. OK so now I have my newly created test module and you can see that it did add in the date and the author here and you can also see over here on the right within our project that when we put this within a package it went ahead and made the init file for us over here and everything like that so it's nice that it went ahead and made all the files that we need in order to make this a package. So now we should be ready to write some code here so if I just do a print hello world now I am in Python two seven still so the print function is going to look like this and now I can just go ahead and run this code and when I run it it's going to ask me if I want to run it as a Python or as a unit test so I'm just going to choose Python click OK and now you can see that it ran our code here and that's showing the output within the console. So really if you want to just a basic Python setup and it clips then you should be done you can go ahead and do whatever it is that you need to do but I'm also going to show you some of my more favorite preferences here so for example the first thing I'm going to do is change the font and make it a little bit bigger and I also like dark themes just because whenever I'm looking at a computer sometimes these really bright themes kind of hurt my eyes after some time so for here for the theme instead of Mac I'm just going to choose dark and for the color and font theme I'm also going to choose well I'll just leave that at default and click apply and see how this looks. OK so that looks good there with the dark theme and now I'm also going to expand the appearance here and go on colors and fonts and for the basic font which will control this font in here I'm going to scroll down and the text font is what you want to change to change the font within your source code editor here so I'm going to edit this and I'm going to use source code pro and I'm going to set this just so you guys can see better I'm going to choose size 18 for now and apply that and click OK and actually I'm going to open up these preferences one more time and show you guys and it looks like this font got set to something else here maybe I don't have source code pro installed on this machine or my clicks are just kind of moving around here funny OK so yeah that's what I wanted there now there are also some pidev specific preferences that we can run so if we look over here in the right we have this pidev option so if I expand this then within editor I'm going to open this up now within here you can specifically choose how you want certain things to look as far as your decorators and numbers and things like that but really the one thing that I like to select when I write first install clips is to go in here to code style and then code 4 matter and I like to automatically set my code to be auto pep 8 compliance I'm going to click this use auto pep 8 for code formatting now if there are any I don't know you don't if you don't know what auto pep 8 is it's not a big deal but it's just a way to kind of check your code for certain and to make your code more consistent and also if there's anything that you want to ignore with auto pep 8 you can look all these up online then you can put in your ignore here so if there's certain errors that you want to skip over then you can do this dash dash ignore within here and set it up that way I'm also going to click here on save actions and it says that the apply save actions I'm going to do an auto format editor contents before saving now what this means is that I don't have to what it's just going to auto format all of the code right before I save the code so now I'm going to go down here to apply and click okay and then click okay here so now for example if I go to write a function and do a test function here and then just pass this and then do a test to function and then go to save it let me put in the pass code here as well and now you can see whenever I save that automatically put in the spacing between these two different functions so I like that auto pep 8 selection if you don't like it then you can turn it off but it's nice whenever you're working on large projects for everybody to have all their spacing and everything like that consistent so that about does it for the basic Python setup within a clip that I wanted to show you guys now if you do want to install more software then I would give the marketplace a look you know a clip has a lot of different plugins so they have plugins for a git if you want to use some git functionality within a clips they have other color themes that you can choose from this default color theme here it isn't the one that I usually use I usually install some other ones that look a little bit better so if you want to look at any of those then you can just do a search here if I just type in color then some stuff will come back and also I would give the popular tab a look because if you click on the popular tab then these are some of the more popular color themes and also like I said some of the plugins that people frequently use like this so this one is for subversion and they also have this moon rise dark theme that is likely a little bit different than this dark theme here so I would definitely give all those look all those over and try to set this up to the way that you like it but that about doesn't for this video if you have any questions about this stuff just ask in the comment section below be sure to subscribe for future videos I may be I'll make some videos on how to debug projects within a clips and things like that so hopefully you all found this video useful and thank you for watching"
+}

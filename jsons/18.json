@@ -1,0 +1,1678 @@
+{
+    "chunks": [
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 0.0,
+            "end": 1.72,
+            "text": " Hey there, how's it going everybody?"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1.72,
+            "end": 4.84,
+            "text": " In this video, we're going to be learning about variable scope and Python."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 4.84,
+            "end": 8.52,
+            "text": " Now understanding how the scope works is one of the more important concepts when working"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 8.52,
+            "end": 11.36,
+            "text": " with the language, because it's something that we're going to need to understand"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 11.36,
+            "end": 13.72,
+            "text": " and just about every program that we write."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 13.72,
+            "end": 18.64,
+            "text": " And understanding this also helps a lot when a variable may not have the value that we expected"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 18.64,
+            "end": 20.36,
+            "text": " and we need to debug our code."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 20.36,
+            "end": 23.84,
+            "text": " Now if you don't know what I mean by variable scope, now this is what determines where"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 23.84,
+            "end": 28.8,
+            "text": " our variables can be accessed from within the program and what values those variables hold"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 28.8,
+            "end": 30.12,
+            "text": " it in different contexts."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 30.12,
+            "end": 34.4,
+            "text": " So let's go ahead and look at some examples to get a better understanding of this."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 34.4,
+            "end": 38.760000000000005,
+            "text": " So there's a common abbreviation for understanding the scoping roles within Python."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 38.760000000000005,
+            "end": 42.04,
+            "text": " And that abbreviation is LEGB."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 42.04,
+            "end": 46.96,
+            "text": " And this stands for local enclosing global and built-in."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 46.96,
+            "end": 52.72,
+            "text": " Now the local is which are variables defined within a function."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 52.72,
+            "end": 57.2,
+            "text": " Now enclosing are variables in the local scope of enclosing functions."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 57.2,
+            "end": 60.28,
+            "text": " And I'm going to go over examples of all these in just a second."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 60.28,
+            "end": 66.0,
+            "text": " And a global are variables defined at the top level of a module or explicitly declared"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 66.0,
+            "end": 68.68,
+            "text": " global using the global keyword."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 68.68,
+            "end": 72.56,
+            "text": " And the built-ins are just names that are pre-assigned in Python."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 72.56,
+            "end": 77.48,
+            "text": " Now the reason that the abbreviation is in this order is because this is the order that determines"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 77.48,
+            "end": 79.44,
+            "text": " what a variable is assigned to."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 79.44,
+            "end": 84.48,
+            "text": " So Python first checks the variables in the local scope and the enclosing scope and the"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 84.48,
+            "end": 87.04,
+            "text": " global and then lastly the built-ins."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 87.04,
+            "end": 89.08000000000001,
+            "text": " So we're going to look at all these in this video."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 89.08000000000001,
+            "end": 93.36000000000001,
+            "text": " But instead of going in this exact order, let's first start off with the global and local"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 93.36000000000001,
+            "end": 96.76,
+            "text": " scope because these are probably the most commonly confused."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 96.76,
+            "end": 103.0,
+            "text": " So let's say that I have a Python module here where I simply set a variable X equal to"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 103.0,
+            "end": 106.16000000000001,
+            "text": " a string global X."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 106.16000000000001,
+            "end": 109.08000000000001,
+            "text": " And let me go ahead and just make this text a little bit bigger here."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 109.08000000000001,
+            "end": 110.08000000000001,
+            "text": " Okay."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 110.08000000000001,
+            "end": 117.0,
+            "text": " Now the variable X here is a global variable because it is in the main body of our file."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 117.12,
+            "end": 125.04,
+            "text": " So now let's make a function here and I'll just call this test and within test I'm going"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 125.04,
+            "end": 127.12,
+            "text": " to create a variable Y."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 127.12,
+            "end": 131.6,
+            "text": " And I'm going to set this equal to the string local Y."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 131.6,
+            "end": 137.0,
+            "text": " Now this Y variable here is a local variable and it's local to this test function."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 137.0,
+            "end": 146.44,
+            "text": " So if I were to print out Y and then outside of this function run that function, they can"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 146.44,
+            "end": 149.12,
+            "text": " see at the bottom here that prints out local Y."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 149.12,
+            "end": 155.07999999999998,
+            "text": " So Python used that L-E-G-B rule when I printed out that Y variable and it said, okay."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 155.07999999999998,
+            "end": 160.76,
+            "text": " So first I'm going to check if I have Y and my local scope which are variables that are"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 160.76,
+            "end": 165.6,
+            "text": " defined within the function and it found that local Y variable and printed it out."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 165.6,
+            "end": 170.0,
+            "text": " So now within this test function I'm going to comment out that print Y."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 170.0,
+            "end": 173.4,
+            "text": " And instead I'm going to also print X here."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 173.44,
+            "end": 176.56,
+            "text": " Now I'm printing X from within the test function."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 176.56,
+            "end": 180.52,
+            "text": " So let's try to imagine what's going on here if I do this."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 180.52,
+            "end": 185.20000000000002,
+            "text": " So if I go ahead and run this then you can see that even though we're within our test"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 185.20000000000002,
+            "end": 191.0,
+            "text": " function it's still printed out that global X and the reason that it printed out global X is"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 191.0,
+            "end": 196.6,
+            "text": " because it said, okay, do I have an X variable in my local scope which means that it's"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 196.6,
+            "end": 199.24,
+            "text": " defined within this test function?"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 199.24,
+            "end": 200.44,
+            "text": " So it doesn't."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 200.44,
+            "end": 205.12,
+            "text": " So now that it doesn't find it there it says do I have anything in my enclosing scope"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 205.12,
+            "end": 208.96,
+            "text": " and we haven't gone over enclosing scope yet but we will in just a minute but I'll just"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 208.96,
+            "end": 212.4,
+            "text": " tell you that it doesn't find an X and that enclosing scope either."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 212.4,
+            "end": 216.56,
+            "text": " And then it checks if it has an X and it's global scope and it does."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 216.56,
+            "end": 221.72,
+            "text": " So it prints out the value that it found in that global scope which was global X."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 221.72,
+            "end": 223.24,
+            "text": " But this doesn't go both ways though."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 223.24,
+            "end": 230.4,
+            "text": " So for example if I come down here after my test function and I say print Y and run this"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 230.84,
+            "end": 235.56,
+            "text": " now you can see that we got an error here and it says that name Y is not defined."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 235.56,
+            "end": 240.52,
+            "text": " Now if you're new to Python then you might think, well I ran the test function here which"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 240.52,
+            "end": 245.76,
+            "text": " should have set that Y variable and now I'm printing the Y variable here but the Y variable"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 245.76,
+            "end": 248.32,
+            "text": " doesn't live outside of that test function."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 248.32,
+            "end": 252.84,
+            "text": " When we print this Y variable out here it doesn't find a Y variable and it's local"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 252.84,
+            "end": 256.08,
+            "text": " scope enclosing scope global or built in."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 256.08,
+            "end": 257.92,
+            "text": " So then it throws that name here."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 258.0,
+            "end": 262.12,
+            "text": " Okay so now instead of printing this Y from outside the test function now let's print"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 262.12,
+            "end": 265.12,
+            "text": " that X variable and let me save that and run it."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 265.12,
+            "end": 268.96000000000004,
+            "text": " So now you can see that sees that X global variable from within the test function and"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 268.96000000000004,
+            "end": 270.12,
+            "text": " from without."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 270.12,
+            "end": 280.32,
+            "text": " Okay so now within the test function here let's change this Y variable here from Y to X and"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 280.32,
+            "end": 283.76,
+            "text": " inside here I'm going to say local X and I'm going to save that."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 283.76,
+            "end": 287.88,
+            "text": " Okay so now before I run this it might not be obvious what"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 287.88,
+            "end": 289.24,
+            "text": " this will print out."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 289.24,
+            "end": 291.24,
+            "text": " So let's go ahead and run it."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 291.24,
+            "end": 297.48,
+            "text": " So when I run that you can see that it ran the test function here came in and printed out"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 297.48,
+            "end": 304.04,
+            "text": " this local X and then this it comes out and prints this X after the test function and"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 304.04,
+            "end": 305.6,
+            "text": " it prints global X."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 305.6,
+            "end": 309.71999999999997,
+            "text": " Now some people might think that the global X variable would have been overwritten"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 309.71999999999997,
+            "end": 313.2,
+            "text": " here within the test function but that's not what happened."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 313.24,
+            "end": 318.47999999999996,
+            "text": " So this just creates a local X variable here that lives only within this function and"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 318.47999999999996,
+            "end": 323.0,
+            "text": " anything outside of that local scope still sees the global X variable."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 323.0,
+            "end": 329.2,
+            "text": " Okay but what if we actually wanted to set a new value for that global X variable from"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 329.2,
+            "end": 331.2,
+            "text": " within this test function."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 331.2,
+            "end": 336.2,
+            "text": " Now to do this we can explicitly tell Python that the X variable we want to work with"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 336.2,
+            "end": 342.24,
+            "text": " is the global X variable and to do this at the top we can just say global X and now it"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 342.32,
+            "end": 344.84000000000003,
+            "text": " knows that we're working with that global X variable."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 344.84000000000003,
+            "end": 350.40000000000003,
+            "text": " So now if I rerun this then you can see that it ran this test function came in and said"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 350.40000000000003,
+            "end": 355.28000000000003,
+            "text": " that we're working with this global X variable set that the local X printed that out which"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 355.28000000000003,
+            "end": 361.56,
+            "text": " was local X and since we explicitly told Python that we wanted to change that global X variable"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 361.56,
+            "end": 366.56,
+            "text": " when we printed it even outside the function it still printed out this local X string."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 366.56,
+            "end": 370.76,
+            "text": " Now having this string set the local X is a little bit misleading now because that's"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 370.8,
+            "end": 375.15999999999997,
+            "text": " no longer just in the local scope it's now in the global scope."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 375.15999999999997,
+            "end": 379.15999999999997,
+            "text": " Now one thing about this global statement is that we don't even have to have a global"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 379.15999999999997,
+            "end": 383.0,
+            "text": " X variable defined before we set it here within our function."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 383.0,
+            "end": 389.71999999999997,
+            "text": " So if I come up here and I comment out this global X variable and then rerun this code"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 389.71999999999997,
+            "end": 393.8,
+            "text": " then you can see when we set this global X within the test function even though it didn't"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 393.8,
+            "end": 398.64,
+            "text": " exist up here that it was still able to find that variable when we printed it out down here"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 398.64,
+            "end": 399.64,
+            "text": " at the bottom."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 399.71999999999997,
+            "end": 402.59999999999997,
+            "text": " That only works when we're setting that as a global variable."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 402.59999999999997,
+            "end": 408.03999999999996,
+            "text": " So for example if I come in here and comment out that global X now we're just setting"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 408.03999999999996,
+            "end": 409.24,
+            "text": " that locally."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 409.24,
+            "end": 414.36,
+            "text": " So now if I run that then you can see that it printed out that local X from within the"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 414.36,
+            "end": 419.32,
+            "text": " test function but this print statement outside of the test function through an error because"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 419.32,
+            "end": 421.71999999999997,
+            "text": " that global variable is no longer set."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 421.71999999999997,
+            "end": 426.84,
+            "text": " Now a lot of the times it can be tempting to learn something new and then overuse it."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 426.84,
+            "end": 431.4,
+            "text": " I wanted to show you the global statement so that you know what it does and how to use it."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 431.4,
+            "end": 435.64,
+            "text": " But honestly I don't think I've ever had the need to use this myself."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 435.64,
+            "end": 439.96,
+            "text": " And if you find yourself using it often then you're probably doing something wrong."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 439.96,
+            "end": 445.47999999999996,
+            "text": " So using the local scope of a function makes it easier to understand and easier to work with."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 445.47999999999996,
+            "end": 449.64,
+            "text": " So you can imagine how difficult it would be to maintain our code if you use these global"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 449.64,
+            "end": 454.67999999999995,
+            "text": " statements and had to worry about variables and your functions overriding values outside"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 454.67999999999995,
+            "end": 455.79999999999995,
+            "text": " of that function."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 455.8,
+            "end": 460.68,
+            "text": " So with the local scope being self-contained it allows us to not have to worry about what's"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 460.68,
+            "end": 462.68,
+            "text": " going on outside of our function."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 462.68,
+            "end": 468.12,
+            "text": " So I wanted to show you how the global statement works but be careful not to overuse it."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 468.12,
+            "end": 473.56,
+            "text": " Okay so now I'm going to go ahead and get rid of this global X statement here."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 473.56,
+            "end": 478.36,
+            "text": " Okay so now all of us have most likely seen functions that take arguments."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 478.36,
+            "end": 483.88,
+            "text": " So let me add an argument here to this test function and I'll just call this variable Z."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 484.44,
+            "end": 488.68,
+            "text": " Now Z is going to be a local variable within this test function also."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 488.68,
+            "end": 492.28,
+            "text": " So it's not going to exist outside of that function either."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 492.28,
+            "end": 497.15999999999997,
+            "text": " It's just like when we set our local X variable within this function."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 497.15999999999997,
+            "end": 503.88,
+            "text": " The only difference is that as a function parameter it can now be assigned values that are passed into"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 503.88,
+            "end": 504.84,
+            "text": " our function."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 504.84,
+            "end": 513.64,
+            "text": " So for example when I call my test function down here now I'm going to pass in local Z this string"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 513.64,
+            "end": 519.88,
+            "text": " and that's going to set that local variable Z equal to this local Z string."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 519.88,
+            "end": 524.52,
+            "text": " And so now within that function instead of printing out this X variable I'm going to print out"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 524.52,
+            "end": 529.08,
+            "text": " Z and I'm just going to comment out this outside print statement here."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 529.08,
+            "end": 533.48,
+            "text": " Now if I run this then you can see that we passed in that local Z string."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 533.48,
+            "end": 539.0,
+            "text": " When we printed Z here it first looked in its local scope and Z is in its local scope"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 539.0,
+            "end": 542.12,
+            "text": " and it found it there so it printed out that local Z string."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 544.36,
+            "end": 548.6,
+            "text": " And just to show you what it does if we try to print that outside of that function here"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 548.6,
+            "end": 554.28,
+            "text": " I'm going to change this with print Z and if I run that and you can see that we got our name"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 554.28,
+            "end": 560.12,
+            "text": " air name Z is not the fine and that's because that C variable is only local to that test function."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 560.12,
+            "end": 563.72,
+            "text": " So now I'll go ahead and comment out that and rerun it."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 563.72,
+            "end": 566.92,
+            "text": " Okay so now let's take a look at the built-in scope."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 566.92,
+            "end": 572.84,
+            "text": " Now this one is pretty easy to understand because it's just names that are pre-assigned in Python."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 572.9200000000001,
+            "end": 581.1600000000001,
+            "text": " So for example, Min is a built-in function in Python that finds the smallest value of an iterable."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 581.96,
+            "end": 590.2,
+            "text": " So for example I can use Min by saying, M equals Min and I can pass in an iterable so in this case"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 590.2,
+            "end": 593.8000000000001,
+            "text": " I'll just pass in 5, 1, 4, 2, 3."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 594.44,
+            "end": 602.52,
+            "text": " And now I'm just going to print M below here and let me comment out where I'm running at test function."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 602.84,
+            "end": 607.88,
+            "text": " Now if I run that then you can see that it prints out one because one is the smallest value in that"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 607.88,
+            "end": 614.36,
+            "text": " iterable. Now we were able to use Min here because it's a built-in function in Python."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 614.36,
+            "end": 621.4,
+            "text": " So if we'd like to view the variables that are within the built-in scope then we can simply say"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 622.12,
+            "end": 629.4000000000001,
+            "text": " import built-ins and then after we import that then I can just print out"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 629.48,
+            "end": 638.28,
+            "text": " the IR on that built-ins module. Now the IR just gets a list of the attributes of a given object."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 638.28,
+            "end": 645.24,
+            "text": " So if I run that and then let me drag this up a little bit here you can see that it returns all of the"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 645.24,
+            "end": 652.52,
+            "text": " built-ins here. A lot of these are exceptions and error names. Then if we scroll down here then"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 653.3199999999999,
+            "end": 663.4,
+            "text": " you can see some others that were more used to. So we have print and min and max and int and list and"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 663.4,
+            "end": 668.76,
+            "text": " range and a few others that you're probably familiar with. Now one thing that you want to be careful with"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 668.76,
+            "end": 675.96,
+            "text": " as far as built-ins go is accidentally overriding them. So this isn't something that Python prevents us from"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 675.96,
+            "end": 682.28,
+            "text": " doing. Now there's reasons for this but basically they're just trusting us with having the power to do that."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 682.28,
+            "end": 689.48,
+            "text": " So for example if I was to create a min function here so let me comment out that printed"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 690.1999999999999,
+            "end": 696.36,
+            "text": " built-ins there. So if I was to create a min function here and then I'm just going to put in a"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 696.36,
+            "end": 702.76,
+            "text": " past statement there. So now before I run this I'm just going to comment out where I use that built-in"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 702.76,
+            "end": 710.4399999999999,
+            "text": " min function here. So now I'm going to run this and you can see that I don't get any errors but now"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 710.44,
+            "end": 715.72,
+            "text": " if I try to use that built-in min function that worked just a second ago so I'm going to un-common"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 715.72,
+            "end": 723.1600000000001,
+            "text": " out that code and run that. Then you can see that it gets an error saying that min doesn't or min"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 723.1600000000001,
+            "end": 729.8000000000001,
+            "text": " takes zero positional arguments but one was given. Now the reason for that is when we ran this"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 729.8000000000001,
+            "end": 736.6800000000001,
+            "text": " min function here Python found our min function in the global scope before it fell back to the built-in"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 736.68,
+            "end": 742.68,
+            "text": " scope so you have to be careful with that. So if I change the name of my global min function here to"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 742.68,
+            "end": 749.9599999999999,
+            "text": " something like my min and rerun that code then that now you can see that it works again because now"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 749.9599999999999,
+            "end": 757.88,
+            "text": " it doesn't find min in that global scope and instead uses the built-in min function just like we expected."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 757.88,
+            "end": 763.88,
+            "text": " Okay so now we're going to take a look at the e-part of that L e g b rule and that stands for"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 763.88,
+            "end": 770.36,
+            "text": " enclosing. Now before we do that let me go ahead and clean up some of this other code here so"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 771.08,
+            "end": 778.4399999999999,
+            "text": " I'm just going to comment out everything except for that global x and that print x there."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 778.4399999999999,
+            "end": 784.04,
+            "text": " Now the reason that we saved the enclosing scope for last is because it's easier to understand once"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 784.04,
+            "end": 790.84,
+            "text": " we understand the local and global scope. So the enclosing scope has to do with nested functions."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 790.9200000000001,
+            "end": 796.6800000000001,
+            "text": " So let's say for example that I have a function within a function. So I'm just going to say"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 797.96,
+            "end": 804.6,
+            "text": " I'm going to make a function called outer here and within here I'm going to set an x variable"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 804.6,
+            "end": 812.6800000000001,
+            "text": " equal to outer x and now I'm going to have a nested function. So within the outer function I'm going to"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 812.6800000000001,
+            "end": 819.64,
+            "text": " call this function inner and within inner I'm going to have another x variable and I'm going to"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 819.64,
+            "end": 828.4399999999999,
+            "text": " set this equal to the string inner x and now I'm going to print out that x variable from within"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 828.4399999999999,
+            "end": 835.4,
+            "text": " the inner function and I'm going to run that inner function and now I'm going to print out"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 835.72,
+            "end": 843.4,
+            "text": " the x variable from within the outer function and now to run all of this I can run that outer"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 843.72,
+            "end": 850.12,
+            "text": " function in the global scope area. So now I'm going to go ahead and run that."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 850.12,
+            "end": 854.36,
+            "text": " Okay so I know that there's a good bit going on there so let's go ahead and walk through this."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 854.36,
+            "end": 862.04,
+            "text": " So we have our outer function here that we ran. So we came in here and we set our local x variable."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 862.04,
+            "end": 870.12,
+            "text": " Now this variable is local to our outer function and now we come in here and run our inner function"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 870.2,
+            "end": 877.48,
+            "text": " and within our inner function we set this x variable and this x variable is local to our inner function"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 877.48,
+            "end": 885.48,
+            "text": " and then we print that x variable. Now it uses our rule L e g b so it looked if it had any"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 885.48,
+            "end": 891.4,
+            "text": " local x variables and it does it has this inner x here and that's why it printed out"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 891.4,
+            "end": 898.28,
+            "text": " inner x here because that is in the local scope and then we printed out x in our outer function here"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 898.28,
+            "end": 905.16,
+            "text": " and it looked if it had any local x variables and it does it has this outer x local variable"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 905.16,
+            "end": 912.04,
+            "text": " and it printed out outer x here. So now let's comment out where we set our x variable within our"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 912.04,
+            "end": 919.88,
+            "text": " inner function. So now if I rerun this then you can see that it printed out outer x both times"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 919.88,
+            "end": 926.6,
+            "text": " and this is what the enclosing scope is. So when we got to the point within our inner function"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 926.6800000000001,
+            "end": 933.24,
+            "text": " where we printed out this x it first checked if it had any x variables local to that inner"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 933.24,
+            "end": 939.4,
+            "text": " function and it doesn't because we just commented it out. So then it checks if it has an x variable"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 939.4,
+            "end": 945.4,
+            "text": " in the local scope of any enclosing functions. So that's why it's called the enclosing scope."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 945.4,
+            "end": 951.72,
+            "text": " So now we're looking in the local scope of any enclosing functions. So our enclosing function here"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 951.8000000000001,
+            "end": 958.44,
+            "text": " is the outer function and we do have an x variable in the local scope of that enclosing function."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 958.44,
+            "end": 963.48,
+            "text": " So that's why it printed out outer x. So you can see that that's kind of similar to our global"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 963.48,
+            "end": 969.88,
+            "text": " and local scope example except now we're inside functions but the same concept kind of applies."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 969.88,
+            "end": 976.0400000000001,
+            "text": " When we set x in our inner function it doesn't affect the x variable in the outer function."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 976.04,
+            "end": 982.5999999999999,
+            "text": " And just like with our global and local scopes if I come out here and comment out this outer x"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 982.5999999999999,
+            "end": 989.4,
+            "text": " and then I'm coming out that inner x and save that and run that then we get an error because this"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 989.4,
+            "end": 996.4399999999999,
+            "text": " printed out x within our inner function because it has that local x variable within the inner function."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 996.4399999999999,
+            "end": 1001.24,
+            "text": " Then when we try to print it outside of that function it checked it's local scope but that's"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1001.24,
+            "end": 1006.44,
+            "text": " commented out and then it's enclosing scope which it doesn't have any enclosing functions"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1006.44,
+            "end": 1011.32,
+            "text": " and then global which there's no global x function and then built in. So it threw an error there."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1011.32,
+            "end": 1015.96,
+            "text": " Okay so now let's go ahead and set that back to how it was where we comment out that"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1015.96,
+            "end": 1022.44,
+            "text": " inner x and uncommon out that outer x and rerun that. Okay so when we looked at our global and local"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1022.44,
+            "end": 1028.44,
+            "text": " variables I showed you how you could use that global statement in order to explicitly tell Python"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1028.52,
+            "end": 1033.48,
+            "text": " that you wanted to work with the global x variable. So you may be wondering if there's a way that you"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1033.48,
+            "end": 1038.68,
+            "text": " can do this with the enclosing scope variables as well and there is a way to do that."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1038.68,
+            "end": 1045.0,
+            "text": " So let's say within our inner function here that we wanted to actually change the x variable"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1045.0,
+            "end": 1051.96,
+            "text": " of our outer function. Now we shouldn't use global because global will affect the global scope."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1051.96,
+            "end": 1058.2,
+            "text": " In this case we'd use the non local statement. So up at the top here I'm going to"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1058.2,
+            "end": 1064.1200000000001,
+            "text": " a top of this inner function. I'm going to say non local x and save that. Now this will allow us"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1064.1200000000001,
+            "end": 1069.56,
+            "text": " to work with the local variables of enclosing functions. So in this case it means that we're now"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1069.56,
+            "end": 1078.3600000000001,
+            "text": " affecting this x variable of the outer function. So now if I uncommine out that inner x and I rerun this"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1078.36,
+            "end": 1085.56,
+            "text": " and now you can see that it prints out inner x twice and that's because when we set our x here to"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1085.56,
+            "end": 1093.56,
+            "text": " inner x within our inner function we were actually affecting that local x of our enclosing function."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1093.56,
+            "end": 1100.6799999999998,
+            "text": " So it prints out inner x within this inner function and also when we print it out here it got overwritten"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1100.6799999999998,
+            "end": 1107.56,
+            "text": " here. So now it prints out inner x twice. Now I can actually see the non local statement being used"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1107.6399999999999,
+            "end": 1113.8,
+            "text": " more often than the global statement because non local can be useful in order to change the state"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1113.8,
+            "end": 1118.52,
+            "text": " of closures and decorators and things like that. Now I'm not going to go into closures and decorators"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1118.52,
+            "end": 1122.6799999999998,
+            "text": " in this video but if you're interested then I do have a video on both of those topics."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1123.72,
+            "end": 1129.08,
+            "text": " And if you watch those then you could probably think of some use cases where using this non local"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1129.08,
+            "end": 1136.12,
+            "text": " statement could be useful. Okay so now just to wrap all of this up let's remove this non"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1136.1999999999998,
+            "end": 1143.8,
+            "text": " local statement here and let's uncommine out our global x variable here at the top and here"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1143.8,
+            "end": 1151.3999999999999,
+            "text": " at the bottom I'm going to uncommine out where we print out that global x variable. So now if I was"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1151.3999999999999,
+            "end": 1158.36,
+            "text": " to run this we're simply setting an x variable in each of these scopes and then printing them out."
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1158.36,
+            "end": 1164.6,
+            "text": " So now that we've gone over the L.E.G. B.R. then you should know exactly what would happen if I was"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1164.6,
+            "end": 1173.6399999999999,
+            "text": " to come in here and comment out where I set the x here within this inner function. So if I run that"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1173.6399999999999,
+            "end": 1178.6,
+            "text": " then you can see that when we printed that it didn't find it in its local scope and instead"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1179.32,
+            "end": 1185.24,
+            "text": " fell back to that enclosing scope. And if I was to comment out where I set the x here within this"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1185.24,
+            "end": 1192.28,
+            "text": " outer function and ran that then you can see that each time we printed all of those x variables"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1192.36,
+            "end": 1198.52,
+            "text": " then it doesn't find either of these in their local scopes or their enclosing scopes and instead"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1198.52,
+            "end": 1204.68,
+            "text": " falls back to that global scope in that global x string. And if it didn't find anything in that global"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1204.68,
+            "end": 1209.6399999999999,
+            "text": " scope then it would look in that list of built-ins that we looked at earlier and if it doesn't"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1209.6399999999999,
+            "end": 1215.8,
+            "text": " find it there then an error is thrown. And also after this video you should know how to use the"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1215.8,
+            "end": 1221.72,
+            "text": " global and non local statements to change the values within those scopes if need be. So I think that's"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1221.8,
+            "end": 1225.72,
+            "text": " going to do it for this video. If you have any questions about what we covered then feel free to ask"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1225.72,
+            "end": 1230.04,
+            "text": " in the comment section below and I'll do my best to answer those. If you all enjoy these tutorials"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1230.04,
+            "end": 1234.1200000000001,
+            "text": " and would like to support them then there are several ways you can do that. These is ways to simply"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1234.1200000000001,
+            "end": 1238.1200000000001,
+            "text": " like the video and give it a thumbs up and also it's a huge help to share these videos with anyone"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1238.1200000000001,
+            "end": 1241.72,
+            "text": " who you think would find them useful. And if you have the means then you can contribute through"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1241.72,
+            "end": 1246.1200000000001,
+            "text": " Patreon and there's a link to that page in the description section below. Be sure to subscribe"
+        },
+        {
+            "number": 18,
+            "title": " Variable Scope - Understanding the LEGB rule and global\u29f8nonlocal statements",
+            "start": 1246.12,
+            "end": 1256.12,
+            "text": " for future videos and thank you all for watching."
+        }
+    ],
+    "text": " Hey there, how's it going everybody? In this video, we're going to be learning about variable scope and Python. Now understanding how the scope works is one of the more important concepts when working with the language, because it's something that we're going to need to understand and just about every program that we write. And understanding this also helps a lot when a variable may not have the value that we expected and we need to debug our code. Now if you don't know what I mean by variable scope, now this is what determines where our variables can be accessed from within the program and what values those variables hold it in different contexts. So let's go ahead and look at some examples to get a better understanding of this. So there's a common abbreviation for understanding the scoping roles within Python. And that abbreviation is LEGB. And this stands for local enclosing global and built-in. Now the local is which are variables defined within a function. Now enclosing are variables in the local scope of enclosing functions. And I'm going to go over examples of all these in just a second. And a global are variables defined at the top level of a module or explicitly declared global using the global keyword. And the built-ins are just names that are pre-assigned in Python. Now the reason that the abbreviation is in this order is because this is the order that determines what a variable is assigned to. So Python first checks the variables in the local scope and the enclosing scope and the global and then lastly the built-ins. So we're going to look at all these in this video. But instead of going in this exact order, let's first start off with the global and local scope because these are probably the most commonly confused. So let's say that I have a Python module here where I simply set a variable X equal to a string global X. And let me go ahead and just make this text a little bit bigger here. Okay. Now the variable X here is a global variable because it is in the main body of our file. So now let's make a function here and I'll just call this test and within test I'm going to create a variable Y. And I'm going to set this equal to the string local Y. Now this Y variable here is a local variable and it's local to this test function. So if I were to print out Y and then outside of this function run that function, they can see at the bottom here that prints out local Y. So Python used that L-E-G-B rule when I printed out that Y variable and it said, okay. So first I'm going to check if I have Y and my local scope which are variables that are defined within the function and it found that local Y variable and printed it out. So now within this test function I'm going to comment out that print Y. And instead I'm going to also print X here. Now I'm printing X from within the test function. So let's try to imagine what's going on here if I do this. So if I go ahead and run this then you can see that even though we're within our test function it's still printed out that global X and the reason that it printed out global X is because it said, okay, do I have an X variable in my local scope which means that it's defined within this test function? So it doesn't. So now that it doesn't find it there it says do I have anything in my enclosing scope and we haven't gone over enclosing scope yet but we will in just a minute but I'll just tell you that it doesn't find an X and that enclosing scope either. And then it checks if it has an X and it's global scope and it does. So it prints out the value that it found in that global scope which was global X. But this doesn't go both ways though. So for example if I come down here after my test function and I say print Y and run this now you can see that we got an error here and it says that name Y is not defined. Now if you're new to Python then you might think, well I ran the test function here which should have set that Y variable and now I'm printing the Y variable here but the Y variable doesn't live outside of that test function. When we print this Y variable out here it doesn't find a Y variable and it's local scope enclosing scope global or built in. So then it throws that name here. Okay so now instead of printing this Y from outside the test function now let's print that X variable and let me save that and run it. So now you can see that sees that X global variable from within the test function and from without. Okay so now within the test function here let's change this Y variable here from Y to X and inside here I'm going to say local X and I'm going to save that. Okay so now before I run this it might not be obvious what this will print out. So let's go ahead and run it. So when I run that you can see that it ran the test function here came in and printed out this local X and then this it comes out and prints this X after the test function and it prints global X. Now some people might think that the global X variable would have been overwritten here within the test function but that's not what happened. So this just creates a local X variable here that lives only within this function and anything outside of that local scope still sees the global X variable. Okay but what if we actually wanted to set a new value for that global X variable from within this test function. Now to do this we can explicitly tell Python that the X variable we want to work with is the global X variable and to do this at the top we can just say global X and now it knows that we're working with that global X variable. So now if I rerun this then you can see that it ran this test function came in and said that we're working with this global X variable set that the local X printed that out which was local X and since we explicitly told Python that we wanted to change that global X variable when we printed it even outside the function it still printed out this local X string. Now having this string set the local X is a little bit misleading now because that's no longer just in the local scope it's now in the global scope. Now one thing about this global statement is that we don't even have to have a global X variable defined before we set it here within our function. So if I come up here and I comment out this global X variable and then rerun this code then you can see when we set this global X within the test function even though it didn't exist up here that it was still able to find that variable when we printed it out down here at the bottom. That only works when we're setting that as a global variable. So for example if I come in here and comment out that global X now we're just setting that locally. So now if I run that then you can see that it printed out that local X from within the test function but this print statement outside of the test function through an error because that global variable is no longer set. Now a lot of the times it can be tempting to learn something new and then overuse it. I wanted to show you the global statement so that you know what it does and how to use it. But honestly I don't think I've ever had the need to use this myself. And if you find yourself using it often then you're probably doing something wrong. So using the local scope of a function makes it easier to understand and easier to work with. So you can imagine how difficult it would be to maintain our code if you use these global statements and had to worry about variables and your functions overriding values outside of that function. So with the local scope being self-contained it allows us to not have to worry about what's going on outside of our function. So I wanted to show you how the global statement works but be careful not to overuse it. Okay so now I'm going to go ahead and get rid of this global X statement here. Okay so now all of us have most likely seen functions that take arguments. So let me add an argument here to this test function and I'll just call this variable Z. Now Z is going to be a local variable within this test function also. So it's not going to exist outside of that function either. It's just like when we set our local X variable within this function. The only difference is that as a function parameter it can now be assigned values that are passed into our function. So for example when I call my test function down here now I'm going to pass in local Z this string and that's going to set that local variable Z equal to this local Z string. And so now within that function instead of printing out this X variable I'm going to print out Z and I'm just going to comment out this outside print statement here. Now if I run this then you can see that we passed in that local Z string. When we printed Z here it first looked in its local scope and Z is in its local scope and it found it there so it printed out that local Z string. And just to show you what it does if we try to print that outside of that function here I'm going to change this with print Z and if I run that and you can see that we got our name air name Z is not the fine and that's because that C variable is only local to that test function. So now I'll go ahead and comment out that and rerun it. Okay so now let's take a look at the built-in scope. Now this one is pretty easy to understand because it's just names that are pre-assigned in Python. So for example, Min is a built-in function in Python that finds the smallest value of an iterable. So for example I can use Min by saying, M equals Min and I can pass in an iterable so in this case I'll just pass in 5, 1, 4, 2, 3. And now I'm just going to print M below here and let me comment out where I'm running at test function. Now if I run that then you can see that it prints out one because one is the smallest value in that iterable. Now we were able to use Min here because it's a built-in function in Python. So if we'd like to view the variables that are within the built-in scope then we can simply say import built-ins and then after we import that then I can just print out the IR on that built-ins module. Now the IR just gets a list of the attributes of a given object. So if I run that and then let me drag this up a little bit here you can see that it returns all of the built-ins here. A lot of these are exceptions and error names. Then if we scroll down here then you can see some others that were more used to. So we have print and min and max and int and list and range and a few others that you're probably familiar with. Now one thing that you want to be careful with as far as built-ins go is accidentally overriding them. So this isn't something that Python prevents us from doing. Now there's reasons for this but basically they're just trusting us with having the power to do that. So for example if I was to create a min function here so let me comment out that printed built-ins there. So if I was to create a min function here and then I'm just going to put in a past statement there. So now before I run this I'm just going to comment out where I use that built-in min function here. So now I'm going to run this and you can see that I don't get any errors but now if I try to use that built-in min function that worked just a second ago so I'm going to un-common out that code and run that. Then you can see that it gets an error saying that min doesn't or min takes zero positional arguments but one was given. Now the reason for that is when we ran this min function here Python found our min function in the global scope before it fell back to the built-in scope so you have to be careful with that. So if I change the name of my global min function here to something like my min and rerun that code then that now you can see that it works again because now it doesn't find min in that global scope and instead uses the built-in min function just like we expected. Okay so now we're going to take a look at the e-part of that L e g b rule and that stands for enclosing. Now before we do that let me go ahead and clean up some of this other code here so I'm just going to comment out everything except for that global x and that print x there. Now the reason that we saved the enclosing scope for last is because it's easier to understand once we understand the local and global scope. So the enclosing scope has to do with nested functions. So let's say for example that I have a function within a function. So I'm just going to say I'm going to make a function called outer here and within here I'm going to set an x variable equal to outer x and now I'm going to have a nested function. So within the outer function I'm going to call this function inner and within inner I'm going to have another x variable and I'm going to set this equal to the string inner x and now I'm going to print out that x variable from within the inner function and I'm going to run that inner function and now I'm going to print out the x variable from within the outer function and now to run all of this I can run that outer function in the global scope area. So now I'm going to go ahead and run that. Okay so I know that there's a good bit going on there so let's go ahead and walk through this. So we have our outer function here that we ran. So we came in here and we set our local x variable. Now this variable is local to our outer function and now we come in here and run our inner function and within our inner function we set this x variable and this x variable is local to our inner function and then we print that x variable. Now it uses our rule L e g b so it looked if it had any local x variables and it does it has this inner x here and that's why it printed out inner x here because that is in the local scope and then we printed out x in our outer function here and it looked if it had any local x variables and it does it has this outer x local variable and it printed out outer x here. So now let's comment out where we set our x variable within our inner function. So now if I rerun this then you can see that it printed out outer x both times and this is what the enclosing scope is. So when we got to the point within our inner function where we printed out this x it first checked if it had any x variables local to that inner function and it doesn't because we just commented it out. So then it checks if it has an x variable in the local scope of any enclosing functions. So that's why it's called the enclosing scope. So now we're looking in the local scope of any enclosing functions. So our enclosing function here is the outer function and we do have an x variable in the local scope of that enclosing function. So that's why it printed out outer x. So you can see that that's kind of similar to our global and local scope example except now we're inside functions but the same concept kind of applies. When we set x in our inner function it doesn't affect the x variable in the outer function. And just like with our global and local scopes if I come out here and comment out this outer x and then I'm coming out that inner x and save that and run that then we get an error because this printed out x within our inner function because it has that local x variable within the inner function. Then when we try to print it outside of that function it checked it's local scope but that's commented out and then it's enclosing scope which it doesn't have any enclosing functions and then global which there's no global x function and then built in. So it threw an error there. Okay so now let's go ahead and set that back to how it was where we comment out that inner x and uncommon out that outer x and rerun that. Okay so when we looked at our global and local variables I showed you how you could use that global statement in order to explicitly tell Python that you wanted to work with the global x variable. So you may be wondering if there's a way that you can do this with the enclosing scope variables as well and there is a way to do that. So let's say within our inner function here that we wanted to actually change the x variable of our outer function. Now we shouldn't use global because global will affect the global scope. In this case we'd use the non local statement. So up at the top here I'm going to a top of this inner function. I'm going to say non local x and save that. Now this will allow us to work with the local variables of enclosing functions. So in this case it means that we're now affecting this x variable of the outer function. So now if I uncommine out that inner x and I rerun this and now you can see that it prints out inner x twice and that's because when we set our x here to inner x within our inner function we were actually affecting that local x of our enclosing function. So it prints out inner x within this inner function and also when we print it out here it got overwritten here. So now it prints out inner x twice. Now I can actually see the non local statement being used more often than the global statement because non local can be useful in order to change the state of closures and decorators and things like that. Now I'm not going to go into closures and decorators in this video but if you're interested then I do have a video on both of those topics. And if you watch those then you could probably think of some use cases where using this non local statement could be useful. Okay so now just to wrap all of this up let's remove this non local statement here and let's uncommine out our global x variable here at the top and here at the bottom I'm going to uncommine out where we print out that global x variable. So now if I was to run this we're simply setting an x variable in each of these scopes and then printing them out. So now that we've gone over the L.E.G. B.R. then you should know exactly what would happen if I was to come in here and comment out where I set the x here within this inner function. So if I run that then you can see that when we printed that it didn't find it in its local scope and instead fell back to that enclosing scope. And if I was to comment out where I set the x here within this outer function and ran that then you can see that each time we printed all of those x variables then it doesn't find either of these in their local scopes or their enclosing scopes and instead falls back to that global scope in that global x string. And if it didn't find anything in that global scope then it would look in that list of built-ins that we looked at earlier and if it doesn't find it there then an error is thrown. And also after this video you should know how to use the global and non local statements to change the values within those scopes if need be. So I think that's going to do it for this video. If you have any questions about what we covered then feel free to ask in the comment section below and I'll do my best to answer those. If you all enjoy these tutorials and would like to support them then there are several ways you can do that. These is ways to simply like the video and give it a thumbs up and also it's a huge help to share these videos with anyone who you think would find them useful. And if you have the means then you can contribute through Patreon and there's a link to that page in the description section below. Be sure to subscribe for future videos and thank you all for watching."
+}

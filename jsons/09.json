@@ -1,0 +1,2868 @@
+{
+    "chunks": [
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 0.0,
+            "end": 1.68,
+            "text": " Hey there, how's it going everybody?"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1.68,
+            "end": 4.08,
+            "text": " And this video will be learning how to import modules."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 4.08,
+            "end": 6.5200000000000005,
+            "text": " We'll start by importing modules that we've written,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 6.5200000000000005,
+            "end": 8.68,
+            "text": " and then we'll explore a bit of the standard library"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 8.68,
+            "end": 10.4,
+            "text": " and how we can import those modules"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 10.4,
+            "end": 12.200000000000001,
+            "text": " to solve a lot of common problems."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 12.200000000000001,
+            "end": 15.56,
+            "text": " So I have a module here called MyModual.py."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 15.56,
+            "end": 18.6,
+            "text": " Now, within this module, we have a print statement"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 18.6,
+            "end": 20.68,
+            "text": " and we'll talk about that in just a minute."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 20.68,
+            "end": 24.04,
+            "text": " We also have this test variable set to test string,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 24.04,
+            "end": 26.92,
+            "text": " and then we have this function called FindIndex."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 26.92,
+            "end": 29.92,
+            "text": " And this FindIndex function takes in two arguments."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 29.92,
+            "end": 33.120000000000005,
+            "text": " It takes in a list to search and a target"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 33.120000000000005,
+            "end": 34.28,
+            "text": " that we're looking for."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 34.28,
+            "end": 36.6,
+            "text": " And we can see that we have some documentation here"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 36.6,
+            "end": 39.68,
+            "text": " that just says that this finds the index of a value"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 39.68,
+            "end": 42.64,
+            "text": " in a sequence, and then it returns that index."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 42.64,
+            "end": 44.32,
+            "text": " But if it doesn't find that value,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 44.32,
+            "end": 46.08,
+            "text": " then it just returns negative one."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 46.08,
+            "end": 47.8,
+            "text": " So let's say that we wrote this function"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 47.8,
+            "end": 50.760000000000005,
+            "text": " and that we want to use this and other modules or scripts."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 50.760000000000005,
+            "end": 53.2,
+            "text": " So what we're going to want to do is import this."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 53.2,
+            "end": 55.760000000000005,
+            "text": " So I have another module over here,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 55.760000000000005,
+            "end": 58.92,
+            "text": " which is just our intro.py file that we've been working with."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 58.92,
+            "end": 59.760000000000005,
+            "text": " Now within this file,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 59.76,
+            "end": 63.92,
+            "text": " we have this courses variable that is just a list of course names."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 63.92,
+            "end": 67.0,
+            "text": " So let's say that we want to use that FindIndex function"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 67.0,
+            "end": 68.44,
+            "text": " from my module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 68.44,
+            "end": 70.84,
+            "text": " Now, I actually created this my module"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 70.84,
+            "end": 73.88,
+            "text": " and the same directory as my intro.py."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 73.88,
+            "end": 77.08,
+            "text": " So that means that we're going to be able to directly import that."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 77.08,
+            "end": 80.6,
+            "text": " Now, when we import a file, it actually runs all of the code"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 80.6,
+            "end": 82.2,
+            "text": " from the module that we import."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 82.2,
+            "end": 85.2,
+            "text": " So that's how it creates all of the functions and variables."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 85.2,
+            "end": 87.64,
+            "text": " But if we have any other code, like print statements"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 87.64,
+            "end": 88.84,
+            "text": " or anything like that,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 88.84,
+            "end": 90.68,
+            "text": " then that will be run as well."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 90.68,
+            "end": 94.0,
+            "text": " So that's why I have the print statement here in my module"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 94.0,
+            "end": 95.88000000000001,
+            "text": " so that we can see when that happens."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 95.88000000000001,
+            "end": 99.48,
+            "text": " So to import this module, we can just come to the top of the file here"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 99.48,
+            "end": 102.0,
+            "text": " and say import my module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 102.0,
+            "end": 104.28,
+            "text": " And again, we can import that directly"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 104.28,
+            "end": 107.60000000000001,
+            "text": " because it's in the same directory as our intro.py file."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 107.60000000000001,
+            "end": 110.2,
+            "text": " And now if we run this with this import,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 110.2,
+            "end": 112.68,
+            "text": " then we can see that it imported successfully"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 112.68,
+            "end": 114.68,
+            "text": " because it printed out that print statement"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 114.68,
+            "end": 116.04,
+            "text": " within that module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 116.04,
+            "end": 119.44000000000001,
+            "text": " OK, so let's say that we want to use that find index function."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 119.44000000000001,
+            "end": 121.72,
+            "text": " Now, when importing modules like this,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 121.72,
+            "end": 124.2,
+            "text": " we just can't call our find index function."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 124.2,
+            "end": 127.12,
+            "text": " We instead have to type the module name first"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 127.12,
+            "end": 130.0,
+            "text": " and then what we want to grab from that module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 130.0,
+            "end": 132.88,
+            "text": " So if we wanted to use that, then we could say,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 132.88,
+            "end": 138.88,
+            "text": " let's say index is equal to my module dot find index."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 138.88,
+            "end": 142.20000000000002,
+            "text": " And now we'll pass in the list that we want to search,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 142.20000000000002,
+            "end": 143.68,
+            "text": " which is courses."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 143.68,
+            "end": 146.16,
+            "text": " And now the target that we're looking for."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 146.16,
+            "end": 149.0,
+            "text": " So we'll go ahead and say that we're looking for math."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 149.0,
+            "end": 153.6,
+            "text": " And now let's print out that index and run that."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 153.6,
+            "end": 155.20000000000002,
+            "text": " So now we can see that that works."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 155.20000000000002,
+            "end": 156.56,
+            "text": " It returned to one."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 156.56,
+            "end": 160.0,
+            "text": " And one is the index of the math value."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 160.0,
+            "end": 163.24,
+            "text": " OK, so if we're using this find index function multiple times"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 163.24,
+            "end": 165.64000000000001,
+            "text": " throughout our script, then it might get a little old"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 165.64000000000001,
+            "end": 170.16,
+            "text": " and take up a lot of room to keep typing my module dot find index"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 170.16,
+            "end": 170.92000000000002,
+            "text": " everywhere."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 170.92,
+            "end": 173.39999999999998,
+            "text": " We can actually specify a name that we want"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 173.39999999999998,
+            "end": 175.48,
+            "text": " to use for our imported module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 175.48,
+            "end": 179.48,
+            "text": " And usually this is used to make the module name shorter."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 179.48,
+            "end": 183.6,
+            "text": " So for example, when we're importing my module here at the top,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 183.6,
+            "end": 187.83999999999997,
+            "text": " we couldn't, instead, say import my module as mm"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 187.83999999999997,
+            "end": 189.76,
+            "text": " or any other name that we come up with."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 189.76,
+            "end": 192.48,
+            "text": " And now when using this import throughout the script,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 192.48,
+            "end": 195.11999999999998,
+            "text": " instead of typing out my module everywhere,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 195.11999999999998,
+            "end": 198.27999999999997,
+            "text": " we can instead just use mm."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 198.27999999999997,
+            "end": 200.11999999999998,
+            "text": " So if I save that and run it,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 200.12,
+            "end": 202.08,
+            "text": " then we'll see that that still works."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 202.08,
+            "end": 205.72,
+            "text": " Now you'll see this a lot with modules like numpy or pandas."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 205.72,
+            "end": 208.16,
+            "text": " So you might see someone who does an import"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 208.16,
+            "end": 212.44,
+            "text": " and they'll do import numpy as mp or something like that."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 212.44,
+            "end": 214.88,
+            "text": " Now you might be wondering if there's a way that we can import"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 214.88,
+            "end": 216.36,
+            "text": " the function itself."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 216.36,
+            "end": 218.12,
+            "text": " And there is a way to do this."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 218.12,
+            "end": 223.84,
+            "text": " So instead, we could say from my module import,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 223.84,
+            "end": 226.28,
+            "text": " and then what we want to import from that module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 226.28,
+            "end": 228.36,
+            "text": " So we want to import find index."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 228.36,
+            "end": 230.28,
+            "text": " So now when we use this throughout the code,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 230.28,
+            "end": 233.68,
+            "text": " now we can just use that find index function anywhere."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 233.68,
+            "end": 235.96,
+            "text": " And that really cuts down on the typing."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 235.96,
+            "end": 239.36,
+            "text": " So now we can save that and run it and see that it still works."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 239.36,
+            "end": 241.28,
+            "text": " Now one thing to note about that approach"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 241.28,
+            "end": 245.08,
+            "text": " is that it only gives us access to that find index function"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 245.08,
+            "end": 247.28000000000003,
+            "text": " and not everything else in the module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 247.28000000000003,
+            "end": 251.24,
+            "text": " So for example, you'll remember that we had this test variable"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 251.24,
+            "end": 253.24,
+            "text": " equal to this test string."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 253.24,
+            "end": 255.68,
+            "text": " So when we do the import this way,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 255.84,
+            "end": 258.56,
+            "text": " now we don't have access to that test variable"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 258.56,
+            "end": 262.2,
+            "text": " since we're only now importing the find index function."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 262.2,
+            "end": 264.36,
+            "text": " Now if we wanted to import that variable,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 264.36,
+            "end": 267.6,
+            "text": " then we would have to include it by putting in a comma"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 267.6,
+            "end": 269.32,
+            "text": " and then specifying what we want."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 269.32,
+            "end": 274.16,
+            "text": " So we want to say from my module import find index comma"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 274.16,
+            "end": 275.36,
+            "text": " and test."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 275.36,
+            "end": 279.8,
+            "text": " So now down below here, we can print out that test variable"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 279.8,
+            "end": 282.4,
+            "text": " and if we run that and we can see that we do have access"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 282.4,
+            "end": 283.8,
+            "text": " to that test variable now."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 283.8,
+            "end": 285.52,
+            "text": " Now when doing the import this way,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 285.52,
+            "end": 287.91999999999996,
+            "text": " we still have access to that as keyword."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 287.91999999999996,
+            "end": 291.12,
+            "text": " So if we wanted to make this even shorter hand,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 291.12,
+            "end": 294.76,
+            "text": " then we can say import find index as fi."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 294.76,
+            "end": 297.2,
+            "text": " And now throughout our code,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 297.2,
+            "end": 300.35999999999996,
+            "text": " we can replace that with fi and run that."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 300.35999999999996,
+            "end": 301.84,
+            "text": " You can see that it still works."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 301.84,
+            "end": 304.47999999999996,
+            "text": " Now at this point, that's not really readable anymore."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 304.47999999999996,
+            "end": 306.08,
+            "text": " So don't rename something like that."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 306.08,
+            "end": 308.2,
+            "text": " Unless it's still readable and makes sense"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 308.2,
+            "end": 309.76,
+            "text": " to others who are reading your code."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 309.76,
+            "end": 312.96,
+            "text": " So now let's go ahead and just undo that change."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 312.96,
+            "end": 315.03999999999996,
+            "text": " Now using this method of importing,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 315.04,
+            "end": 317.84000000000003,
+            "text": " we'd have to add commas and specify each value"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 317.84000000000003,
+            "end": 319.20000000000005,
+            "text": " that we want to import."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 319.20000000000005,
+            "end": 321.84000000000003,
+            "text": " Now there is a way to just import everything"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 321.84000000000003,
+            "end": 323.24,
+            "text": " and I'll show you how to do this."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 323.24,
+            "end": 325.32,
+            "text": " But I have to be honest, I never use this"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 325.32,
+            "end": 327.32000000000005,
+            "text": " and it's pretty frowned upon."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 327.32000000000005,
+            "end": 328.92,
+            "text": " And we'll see why that is."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 328.92,
+            "end": 331.24,
+            "text": " But if we wanted to just import everything"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 331.24,
+            "end": 335.0,
+            "text": " then we could say from my module import star."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 335.0,
+            "end": 338.48,
+            "text": " So if we run this, then we can see that everything still works."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 338.48,
+            "end": 341.04,
+            "text": " We still have access to this find index function"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 341.04,
+            "end": 342.8,
+            "text": " and this test variable."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 342.8,
+            "end": 344.68,
+            "text": " But the reason that this is frowned upon"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 344.68,
+            "end": 348.64,
+            "text": " is because now we can't tell what came from that imported module"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 348.64,
+            "end": 349.84000000000003,
+            "text": " and what didn't."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 349.84000000000003,
+            "end": 352.8,
+            "text": " So if we're having problems with this find index function,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 352.8,
+            "end": 356.2,
+            "text": " then we might try to track down where that function came from"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 356.2,
+            "end": 357.56,
+            "text": " or where it was defined."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 357.56,
+            "end": 360.32,
+            "text": " And with that asterisk, it's just not obvious"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 360.32,
+            "end": 363.28000000000003,
+            "text": " that it came from that module that was imported."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 363.28000000000003,
+            "end": 367.2,
+            "text": " So instead, we'll go back to importing both of those directly."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 367.2,
+            "end": 369.72,
+            "text": " So basically importing everything with that asterisk"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 369.72,
+            "end": 371.8,
+            "text": " just makes it harder to track down problems."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 371.8,
+            "end": 373.44,
+            "text": " So it's better to do it this way."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 373.44,
+            "end": 377.52,
+            "text": " OK, so when we import a module, how does it know where to find this module?"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 377.52,
+            "end": 381.28,
+            "text": " So we didn't pass in a file path or tell Python where to find this module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 381.28,
+            "end": 382.44,
+            "text": " It just found it."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 382.44,
+            "end": 386.08,
+            "text": " So the way that this works is that when we import a module,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 386.08,
+            "end": 387.76,
+            "text": " it checks multiple locations."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 387.76,
+            "end": 392.68,
+            "text": " And the locations that it checks is within a list called cys.path."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 392.68,
+            "end": 396.8,
+            "text": " And we can actually see this list if we import the cys module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 396.8,
+            "end": 398.76,
+            "text": " So I'll import cys."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 398.76,
+            "end": 402.24,
+            "text": " And now down here, we'll comment out these two print statements."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 402.24,
+            "end": 406.92,
+            "text": " And now let's print out that cys.path and run that."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 406.92,
+            "end": 409.56,
+            "text": " So this is the list of directories on my machine"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 409.56,
+            "end": 413.36,
+            "text": " where Python looks for modules when we run an import."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 413.36,
+            "end": 415.40000000000003,
+            "text": " And it looks in this order."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 415.40000000000003,
+            "end": 420.2,
+            "text": " Now this first value here is just the directory where I'm currently"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 420.2,
+            "end": 421.72,
+            "text": " running the script from."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 421.72,
+            "end": 425.0,
+            "text": " And the my module Python file that we were importing"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 425.0,
+            "end": 427.08,
+            "text": " is within that directory also."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 427.08,
+            "end": 428.48,
+            "text": " So that's how it found it."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 428.48,
+            "end": 432.08,
+            "text": " OK, so what directories are added to this cys.path list?"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 432.08,
+            "end": 434.59999999999997,
+            "text": " So directories get added in this order."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 434.59999999999997,
+            "end": 437.91999999999996,
+            "text": " First, the directory containing the script that we're running."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 437.91999999999996,
+            "end": 440.96,
+            "text": " So that is why this directory where we're running the script"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 440.96,
+            "end": 443.28,
+            "text": " is the first value in cys.path."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 443.28,
+            "end": 446.59999999999997,
+            "text": " So you can always import modules from the same directory."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 446.59999999999997,
+            "end": 449.84,
+            "text": " And next it adds directories listed in the Python path"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 449.84,
+            "end": 451.08,
+            "text": " environment variable."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 451.08,
+            "end": 453.84,
+            "text": " And we'll talk more about the Python path environment variable"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 453.84,
+            "end": 455.08,
+            "text": " in just a minute."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 455.08,
+            "end": 459.08,
+            "text": " And then after the Python path, it then adds the standard"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 459.08,
+            "end": 460.52,
+            "text": " library directories."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 460.52,
+            "end": 463.68,
+            "text": " And that's how we can import those modules from the standard"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 463.68,
+            "end": 464.47999999999996,
+            "text": " library."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 464.47999999999996,
+            "end": 469.24,
+            "text": " And lastly, it adds the site packages directory for third party"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 469.24,
+            "end": 469.84,
+            "text": " packages."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 469.84,
+            "end": 471.4,
+            "text": " And we'll look at all of these."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 471.4,
+            "end": 474.12,
+            "text": " So first, let's see what it looks like when the module"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 474.12,
+            "end": 477.12,
+            "text": " that we want to import isn't in the same directory as the"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 477.12,
+            "end": 479.24,
+            "text": " script that we're trying to import it from."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 479.24,
+            "end": 482.32,
+            "text": " So I'm going to move the module that we've been importing"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 482.32,
+            "end": 486.12,
+            "text": " from the same directory into a directory on our desktop."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 486.12,
+            "end": 488.44,
+            "text": " So I've got finder pull-up here."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 488.44,
+            "end": 492.4,
+            "text": " And I'm just going to drag this my module over here"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 492.4,
+            "end": 496.04,
+            "text": " into this my modules directory that is on my desktop."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 496.04,
+            "end": 498.12,
+            "text": " So now that module that we're trying to import"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 498.12,
+            "end": 501.32,
+            "text": " is in a completely different location on our machine."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 501.32,
+            "end": 504.84,
+            "text": " So if we go back to here to our script and now try to run"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 504.84,
+            "end": 507.88,
+            "text": " this, then we can see that we get this error module"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 507.88,
+            "end": 510.84,
+            "text": " not found no module named my module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 510.84,
+            "end": 513.32,
+            "text": " Now there are a couple of approaches that we can take here."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 513.32,
+            "end": 516.44,
+            "text": " First is that we can actually manually add that directory"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 516.44,
+            "end": 518.44,
+            "text": " to our sys.path list."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 518.44,
+            "end": 521.72,
+            "text": " So this sys.path is a list just like any other"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 521.72,
+            "end": 524.32,
+            "text": " that we've been looking at and we can treat it like one."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 524.32,
+            "end": 528.9200000000001,
+            "text": " So before we try to import my module, we could add that"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 528.9200000000001,
+            "end": 531.0,
+            "text": " directory to sys.path."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 531.0,
+            "end": 533.6,
+            "text": " So I'm going to import this here at the top."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 533.6,
+            "end": 535.9200000000001,
+            "text": " Before we try to import that module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 535.9200000000001,
+            "end": 540.44,
+            "text": " And then I'll say sys.path.appin."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 540.44,
+            "end": 543.5600000000001,
+            "text": " And the location on my machine, this is probably going to be"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 543.56,
+            "end": 544.76,
+            "text": " different on yours."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 544.76,
+            "end": 553.4799999999999,
+            "text": " But the location on mine is users.sys.cory.sys.top.sys.my modules."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 553.4799999999999,
+            "end": 556.4399999999999,
+            "text": " And I believe I need a dash here at the beginning as well."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 556.4399999999999,
+            "end": 559.0799999999999,
+            "text": " So if I save that and run it, we can see that when we"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 559.0799999999999,
+            "end": 563.0,
+            "text": " appended that directory to our sys.path that we were now able"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 563.0,
+            "end": 565.4799999999999,
+            "text": " to import that module and run our code."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 565.4799999999999,
+            "end": 568.52,
+            "text": " But this isn't the best looking approach because we're"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 568.52,
+            "end": 571.56,
+            "text": " depending this directory before our other imports."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 571.56,
+            "end": 575.16,
+            "text": " And also if we were to import our module and we had this"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 575.16,
+            "end": 578.28,
+            "text": " manually hard coded in multiple locations, then we have to"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 578.28,
+            "end": 579.56,
+            "text": " change all of those."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 579.56,
+            "end": 584.04,
+            "text": " So instead, we can make this change in the next place sys.path"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 584.04,
+            "end": 584.68,
+            "text": " looks."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 584.68,
+            "end": 588.4399999999999,
+            "text": " And if we remember, that is the Python path environment variable."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 588.4399999999999,
+            "end": 591.3199999999999,
+            "text": " Now changing the environment variables is different on Mac and"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 591.3199999999999,
+            "end": 591.9599999999999,
+            "text": " Windows."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 591.9599999999999,
+            "end": 594.5999999999999,
+            "text": " So we'll show how to do this on both really quick."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 594.5999999999999,
+            "end": 597.2399999999999,
+            "text": " So first we'll see how to do this on a Mac."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 597.2399999999999,
+            "end": 599.56,
+            "text": " And to do this, I'm going to pull up my terminal."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 599.56,
+            "end": 603.3199999999999,
+            "text": " And we can set environment variables by adding them to the dot"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 603.3199999999999,
+            "end": 606.8399999999999,
+            "text": " bash underscore profile file in our home directory."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 606.8399999999999,
+            "end": 609.3199999999999,
+            "text": " And you can edit this file with any text editor."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 609.3199999999999,
+            "end": 612.5999999999999,
+            "text": " But I'm going to use the one built into the terminal here called nano."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 612.5999999999999,
+            "end": 615.0,
+            "text": " Since nano is easy for anyone to use."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 615.0,
+            "end": 619.0,
+            "text": " So we're going to say nano and then a tilde dash just makes sure that we're"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 619.0,
+            "end": 620.8399999999999,
+            "text": " working with our home directory."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 620.8399999999999,
+            "end": 624.1999999999999,
+            "text": " And we'll say dot bash underscore profile."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 624.1999999999999,
+            "end": 626.76,
+            "text": " Now I might have more stuff in this file than you do."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 626.76,
+            "end": 629.4,
+            "text": " These are just personal preferences and customizations."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 629.4,
+            "end": 633.48,
+            "text": " But I'm going to scroll down here to the end of the file and set my Python"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 633.48,
+            "end": 633.8,
+            "text": " path."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 633.8,
+            "end": 636.52,
+            "text": " But you can set this anywhere in this file that you'd like."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 636.52,
+            "end": 641.16,
+            "text": " So we're going to set this by saying export Python path all upper"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 641.16,
+            "end": 643.16,
+            "text": " case and then equals."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 643.16,
+            "end": 646.52,
+            "text": " And now we want to set that location."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 646.52,
+            "end": 651.8,
+            "text": " So I'm just going to come over here and grab that location and paste that in"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 651.8,
+            "end": 652.76,
+            "text": " those quotes."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 652.76,
+            "end": 654.52,
+            "text": " And we wanted to look just like that."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 654.52,
+            "end": 657.48,
+            "text": " No space in between the equals and the path."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 657.5600000000001,
+            "end": 663.96,
+            "text": " So to save that, we can just hit control x and then y to save and then enter to keep the"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 663.96,
+            "end": 665.16,
+            "text": " same file name."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 665.16,
+            "end": 669.72,
+            "text": " And now we can either restart our terminal or run a source command on that file."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 669.72,
+            "end": 673.08,
+            "text": " But I'll just restart the terminal here and pull this up."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 673.08,
+            "end": 678.52,
+            "text": " And now if we run Python, then let's see if we can import that module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 678.52,
+            "end": 680.2,
+            "text": " So import my module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 680.2,
+            "end": 681.72,
+            "text": " And we can see that that worked."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 681.72,
+            "end": 685.0,
+            "text": " And the reason that that worked is because if we import"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 685.08,
+            "end": 692.2,
+            "text": " sys and look at our sys.path, then we can see that after our current directory, that we have"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 692.2,
+            "end": 693.96,
+            "text": " the directory that was added there."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 693.96,
+            "end": 698.68,
+            "text": " And the reason that it's added is because we added it to our Python path environment variable."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 698.68,
+            "end": 703.4,
+            "text": " So now let's take a look at how to set this environment variable on Windows."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 703.4,
+            "end": 707.16,
+            "text": " Now to set this environment variable on Windows, we can click on our start button here."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 707.16,
+            "end": 711.16,
+            "text": " And then right click on computer and go to properties."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 711.16,
+            "end": 715.16,
+            "text": " And from properties, we want to go to advanced system settings."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 715.16,
+            "end": 719.0799999999999,
+            "text": " And from here at the very bottom, we can click on environment variables."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 719.0799999999999,
+            "end": 722.04,
+            "text": " And now we can create a new environment variable."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 722.04,
+            "end": 727.88,
+            "text": " So we'll click new and we'll name this Python path all upper case there."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 727.88,
+            "end": 731.9599999999999,
+            "text": " And then for the location, that's going to be c."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 731.9599999999999,
+            "end": 733.56,
+            "text": " We're going to go to the desktop again."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 733.56,
+            "end": 737.64,
+            "text": " So again, this is a specific to my desktop."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 737.64,
+            "end": 739.88,
+            "text": " But it may be a little bit different on yours."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 739.88,
+            "end": 742.84,
+            "text": " So query MS slash desktop."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 742.84,
+            "end": 747.16,
+            "text": " And then the name of that directory is my dash modules."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 747.16,
+            "end": 750.84,
+            "text": " And again, this Python path is going to be unique to your own machine."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 750.84,
+            "end": 755.56,
+            "text": " So let's hit OK there and OK to save those and exit out of that."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 755.56,
+            "end": 760.92,
+            "text": " And now if we open up our command prompt by going to start run cmd."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 760.92,
+            "end": 763.16,
+            "text": " And then typing in Python."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 763.16,
+            "end": 767.72,
+            "text": " And now we should be able to import that module just by saying import my module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 767.8000000000001,
+            "end": 771.72,
+            "text": " And if we run that, and we can see that it imported that module successfully."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 771.72,
+            "end": 778.12,
+            "text": " Now the reason that worked is because if we import sys and look at our sys.path."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 778.12,
+            "end": 784.28,
+            "text": " And after our current directory, you can see that our directory that we added to our Python path"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 784.28,
+            "end": 786.28,
+            "text": " is the second one that it looks at here."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 786.28,
+            "end": 789.64,
+            "text": " So that is how we add that environment variable on windows."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 789.64,
+            "end": 791.72,
+            "text": " So now I'll switch back to my native OS."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 792.9200000000001,
+            "end": 796.84,
+            "text": " Now I do want to point out that if you're using an editor like sublime text or a"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 797.48,
+            "end": 802.76,
+            "text": " or a piped charm, then these may need to have their environment variables set in a different way."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 802.76,
+            "end": 804.52,
+            "text": " And that's different for every program."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 804.52,
+            "end": 810.0400000000001,
+            "text": " So instead of going through each individual one and showing how you can likely find out how to do that."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 810.0400000000001,
+            "end": 813.5600000000001,
+            "text": " Just by searching for your editor plus Python path."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 813.5600000000001,
+            "end": 816.36,
+            "text": " And there should be plenty of resources showing you how to do that."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 816.36,
+            "end": 819.08,
+            "text": " OK, so going back to this sys.path."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 819.08,
+            "end": 823.88,
+            "text": " Now after the directories in the Python path environment variable that we just looked at."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 824.28,
+            "end": 828.76,
+            "text": " After that, sys.path looks at the standard library directories."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 828.76,
+            "end": 833.32,
+            "text": " Now this is what allows us to import modules directly from the standard library."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 833.32,
+            "end": 837.56,
+            "text": " So when something is part of the standard library, it means that we're able to use it without"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 837.56,
+            "end": 839.48,
+            "text": " installing anything separately."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 839.48,
+            "end": 844.28,
+            "text": " So the standard library is incredibly useful because if you're performing a common task,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 844.28,
+            "end": 847.72,
+            "text": " the most likely someone has already written the functionality."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 847.72,
+            "end": 851.4,
+            "text": " And if we use it from the standard library, then we can be sure that it's been written by some"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 851.48,
+            "end": 856.4399999999999,
+            "text": " the best programmers in the world and has been optimized to be as performant as possible."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 856.4399999999999,
+            "end": 860.12,
+            "text": " Now that's not to say that you shouldn't try to write your own versions of some of these things,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 860.12,
+            "end": 861.48,
+            "text": " just to get some practice."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 861.48,
+            "end": 864.68,
+            "text": " But as far as using any of that functionality in production,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 864.68,
+            "end": 869.0,
+            "text": " it's probably a good idea to use the tried and true standard library."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 869.0,
+            "end": 874.68,
+            "text": " So for example, let's say that we wanted to grab a random value from a list of values."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 874.68,
+            "end": 877.64,
+            "text": " So you could probably write something to do this on your own."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 877.64,
+            "end": 882.68,
+            "text": " But that functionality is already available to us when we use the random module from the standard"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 882.68,
+            "end": 883.4,
+            "text": " library."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 883.4,
+            "end": 885.16,
+            "text": " So let's go ahead and take a look at this."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 885.16,
+            "end": 888.12,
+            "text": " So I'll get rid of everything here just to clean up,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 888.12,
+            "end": 890.12,
+            "text": " except for our courses list."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 890.12,
+            "end": 893.08,
+            "text": " Now this random module is just part of the standard library."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 893.08,
+            "end": 895.72,
+            "text": " And we can just say import random."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 895.72,
+            "end": 898.84,
+            "text": " And if we wanted to grab a random value from our courses list,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 898.84,
+            "end": 904.92,
+            "text": " then we could just say random course is equal to random dot choice."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 904.92,
+            "end": 907.8,
+            "text": " And then pass in our courses list."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 907.8,
+            "end": 912.92,
+            "text": " So now if we print out that random course and run that,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 912.92,
+            "end": 914.68,
+            "text": " and we can see it gave us a random value."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 914.68,
+            "end": 916.52,
+            "text": " And if we run this multiple times,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 916.52,
+            "end": 920.76,
+            "text": " then we can see that it gives us a random value just about every time we run through."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 920.76,
+            "end": 924.04,
+            "text": " Now I'm not going to go through all of the functionality in the standard library,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 924.04,
+            "end": 928.12,
+            "text": " but I will create a future video to go over some of these modules in depth."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 928.12,
+            "end": 931.48,
+            "text": " But right now I just want to give you an idea of what's available to us."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 931.5600000000001,
+            "end": 936.12,
+            "text": " So here are a few more useful standard library modules."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 936.12,
+            "end": 939.4,
+            "text": " So if we need to perform some common mathematical operations,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 939.4,
+            "end": 942.12,
+            "text": " then we can import the math module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 942.12,
+            "end": 944.12,
+            "text": " And now we can do some mathematical calculations."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 944.12,
+            "end": 947.4,
+            "text": " So if we needed to convert 90 degrees into radians,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 947.4,
+            "end": 951.64,
+            "text": " then we could say rads is equal to math dot radians"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 951.64,
+            "end": 953.48,
+            "text": " and pass in 90."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 953.48,
+            "end": 957.8000000000001,
+            "text": " And then if we print rads and run that,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 957.8000000000001,
+            "end": 959.8000000000001,
+            "text": " and we can see that we get that conversion."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 959.88,
+            "end": 962.5999999999999,
+            "text": " And if we wanted to get the sign of that value,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 962.5999999999999,
+            "end": 966.04,
+            "text": " then we could pass those radians into the sign method."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 966.04,
+            "end": 970.04,
+            "text": " So I can say math dot sign, pass in those radians."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 970.04,
+            "end": 974.8399999999999,
+            "text": " And if I run that, then we can see that one is the sign of 90 degrees."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 974.8399999999999,
+            "end": 980.4399999999999,
+            "text": " Okay, and another useful module from the standard library is the eight-time module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 980.4399999999999,
+            "end": 983.56,
+            "text": " Now this allows us to work with dates and times."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 983.56,
+            "end": 987.9599999999999,
+            "text": " And while we're at it, let's also go ahead and import the calendar module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 987.96,
+            "end": 990.6800000000001,
+            "text": " Now these have some similarities, but they're also very different."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 990.6800000000001,
+            "end": 993.4000000000001,
+            "text": " So for example, if I wanted today's date,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 993.4000000000001,
+            "end": 999.64,
+            "text": " then we could just say today is equal to eight-time dot date dot today."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 999.64,
+            "end": 1004.52,
+            "text": " And if we print this out and run that,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1004.52,
+            "end": 1007.1600000000001,
+            "text": " then we can see that that gives us today's date."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1007.1600000000001,
+            "end": 1013.24,
+            "text": " Now with the calendar module, we can ask for example is 2017 a leapier."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1013.24,
+            "end": 1018.12,
+            "text": " So I could print out and say calendar dot is leap."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1018.12,
+            "end": 1023.0,
+            "text": " And pass in 2017, if I run that, we can see that that's false."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1023.0,
+            "end": 1026.6,
+            "text": " But if I instead change that to 2020 and run that,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1026.6,
+            "end": 1028.36,
+            "text": " then you can see that that is true."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1028.36,
+            "end": 1033.08,
+            "text": " And the last standard library module that we'll look at for now is the OS module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1033.08,
+            "end": 1036.1200000000001,
+            "text": " So I will import OS."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1036.1200000000001,
+            "end": 1039.56,
+            "text": " Now this is going to give us access to the underlying operating system."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1039.56,
+            "end": 1042.36,
+            "text": " So for example, if I wanted to see what directory"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1042.36,
+            "end": 1044.44,
+            "text": " we're currently in with this script,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1044.44,
+            "end": 1050.6,
+            "text": " then I could print out OS dot get cwd, which is current working directory."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1050.6,
+            "end": 1055.6399999999999,
+            "text": " So if we run that, and we can see that it prints out the current working directory"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1055.6399999999999,
+            "end": 1057.3999999999999,
+            "text": " where this script is located."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1057.3999999999999,
+            "end": 1059.8799999999999,
+            "text": " Now this OS module has a ton of other functionality."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1059.8799999999999,
+            "end": 1065.48,
+            "text": " It gives us the ability to scan the file system and create files, delete files, and all of that."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1065.48,
+            "end": 1069.48,
+            "text": " So you can see how the standard library modules provide a ton of functionality"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1069.48,
+            "end": 1073.16,
+            "text": " that might be tricky or take forever for us to write ourselves."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1073.16,
+            "end": 1079.48,
+            "text": " So Python comes with a ton of stuff available to us and makes it super easy to get them imported and running."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1079.48,
+            "end": 1085.0,
+            "text": " So another great thing about Python is that these modules are just Python files themselves."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1085.0,
+            "end": 1089.08,
+            "text": " And we can view the location of a module just by printing out its"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1089.08,
+            "end": 1092.84,
+            "text": " dunder file method or its dunder file attribute. I'm sorry."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1092.84,
+            "end": 1099.16,
+            "text": " So if we print out OS dot dunder file and dunder just means two underscores."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1099.16,
+            "end": 1101.24,
+            "text": " And don't worry why those are double underscores."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1101.24,
+            "end": 1103.48,
+            "text": " That'll be a topic for a future video."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1103.48,
+            "end": 1109.5600000000002,
+            "text": " So if we run this, then we can see that it prints out the location of this file on our file system."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1109.5600000000002,
+            "end": 1114.0400000000002,
+            "text": " And if we open up that Python directory where that file lives,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1114.0400000000002,
+            "end": 1116.76,
+            "text": " then we can see the entire standard library."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1116.76,
+            "end": 1121.4,
+            "text": " So I actually have this open right here. So let me open this up real quick."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1121.4,
+            "end": 1126.68,
+            "text": " So I actually have open that Python 36 directory where the entire standard library lives."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1126.76,
+            "end": 1131.0800000000002,
+            "text": " Now I know that this may be a little small over here for you to see on my screen."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1131.96,
+            "end": 1134.92,
+            "text": " But let's go ahead and look through a couple of these files."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1134.92,
+            "end": 1139.88,
+            "text": " So these are all an alphabetical order. So one of the first files in the standard library is actually"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1139.88,
+            "end": 1145.0,
+            "text": " this anti-gravity module. Now this is kind of a joke in the Python community."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1145.0,
+            "end": 1149.16,
+            "text": " So this is a module that you can import called anti-gravity."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1149.16,
+            "end": 1151.88,
+            "text": " That will open up a web comic on your machine."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1151.88,
+            "end": 1154.04,
+            "text": " And even though this is part of the standard library,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1154.04,
+            "end": 1158.04,
+            "text": " we can just open up this module here and see exactly how this is done."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1158.04,
+            "end": 1162.44,
+            "text": " So we can see that basically it just imports this web browser module."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1162.44,
+            "end": 1166.52,
+            "text": " And opens up the web browser to this page here."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1166.52,
+            "end": 1169.6399999999999,
+            "text": " And other people are probably going to be curious what this comic is now."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1169.6399999999999,
+            "end": 1176.84,
+            "text": " So let's go ahead and import that. So back in intro.py, I'll just delete everything and do import"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1176.84,
+            "end": 1179.08,
+            "text": " anti-gravity and run this file."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1179.6399999999999,
+            "end": 1184.28,
+            "text": " Then we can see it just opens up our web browser to this comic."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1184.28,
+            "end": 1187.1599999999999,
+            "text": " And I'll leave this open while we close out here."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1187.1599999999999,
+            "end": 1191.8799999999999,
+            "text": " So if you get a chance, then don't be afraid to go into the standard library and look around"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1191.8799999999999,
+            "end": 1195.72,
+            "text": " at how different things are done. It's a great way to learn."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1195.72,
+            "end": 1198.9199999999998,
+            "text": " Now I'm not going to lie. There's definitely some complicated code in there."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1198.9199999999998,
+            "end": 1202.6,
+            "text": " But you'll be surprised how much you can understand if you just poke around a bit."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1202.6,
+            "end": 1205.0,
+            "text": " Okay, so I think that's going to do it for this video."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1205.0,
+            "end": 1208.2,
+            "text": " So where do we go from here? So so far in this series."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1208.2,
+            "end": 1211.4,
+            "text": " We've covered a lot of the fundamentals in working with Python."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1211.4,
+            "end": 1216.6,
+            "text": " So we've learned about different data types, conditionals, loops, functions, and importing"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1216.6,
+            "end": 1218.92,
+            "text": " modules and a bit of the standard library."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1218.92,
+            "end": 1223.56,
+            "text": " Now I think that just about anyone would agree that no matter what specialty you plan on going"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1223.56,
+            "end": 1229.4,
+            "text": " into for Python, whether it's back in web development, data science, building desktop applications,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1229.4,
+            "end": 1234.04,
+            "text": " no matter what route you decide to take, you're going to need the fundamentals that we've covered"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1234.12,
+            "end": 1238.68,
+            "text": " up until this point. But now that you understand these fundamentals, the next topics that you learn"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1238.68,
+            "end": 1243.08,
+            "text": " are up to you. So you can jump into learning object-oriented programming and Python."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1243.08,
+            "end": 1248.28,
+            "text": " You can learn how to work with files and file data, start learning about a web framework,"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1248.28,
+            "end": 1253.1599999999999,
+            "text": " basically anything that you want. So I'm going to keep adding additional videos onto this playlist"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1253.1599999999999,
+            "end": 1257.32,
+            "text": " that I believe will be a good progression as you continue to learn Python."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1257.32,
+            "end": 1262.6,
+            "text": " But these videos won't be numbered anymore after this video. And the reason for that is that I don't"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1262.76,
+            "end": 1267.1599999999999,
+            "text": " want to give the impression that you have to watch one before understanding the others."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1267.1599999999999,
+            "end": 1271.08,
+            "text": " So I don't want them to be numbered to make you feel like you have to understand"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1271.08,
+            "end": 1275.24,
+            "text": " virtual environments before learning how to work with file objects or something like that."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1275.24,
+            "end": 1278.76,
+            "text": " So you can just skip around depending on what it is that you're wanting to learn."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1278.76,
+            "end": 1282.52,
+            "text": " So I hope that that makes sense. Now if anyone has any questions about what we covered in this"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1282.52,
+            "end": 1286.36,
+            "text": " video, then feel free to ask in the comment section below and I'll do my best to answer those."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1286.36,
+            "end": 1290.36,
+            "text": " If you enjoy these tutorials and would like to support them, then there are several ways you can do that."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1290.4399999999998,
+            "end": 1294.4399999999998,
+            "text": " These ways to simply like the video and give it a thumbs up. And also it's a huge help to share"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1294.4399999999998,
+            "end": 1297.9599999999998,
+            "text": " these videos with anyone who you think would find them useful. And if you have the means, you can"
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1297.9599999999998,
+            "end": 1301.56,
+            "text": " contribute through Patreon and there's a link to that page in the description section below."
+        },
+        {
+            "number": 9,
+            "title": " Import Modules and Exploring The Standard Library",
+            "start": 1301.56,
+            "end": 1304.1999999999998,
+            "text": " Be sure to subscribe for future videos and thank you all for watching."
+        }
+    ],
+    "text": " Hey there, how's it going everybody? And this video will be learning how to import modules. We'll start by importing modules that we've written, and then we'll explore a bit of the standard library and how we can import those modules to solve a lot of common problems. So I have a module here called MyModual.py. Now, within this module, we have a print statement and we'll talk about that in just a minute. We also have this test variable set to test string, and then we have this function called FindIndex. And this FindIndex function takes in two arguments. It takes in a list to search and a target that we're looking for. And we can see that we have some documentation here that just says that this finds the index of a value in a sequence, and then it returns that index. But if it doesn't find that value, then it just returns negative one. So let's say that we wrote this function and that we want to use this and other modules or scripts. So what we're going to want to do is import this. So I have another module over here, which is just our intro.py file that we've been working with. Now within this file, we have this courses variable that is just a list of course names. So let's say that we want to use that FindIndex function from my module. Now, I actually created this my module and the same directory as my intro.py. So that means that we're going to be able to directly import that. Now, when we import a file, it actually runs all of the code from the module that we import. So that's how it creates all of the functions and variables. But if we have any other code, like print statements or anything like that, then that will be run as well. So that's why I have the print statement here in my module so that we can see when that happens. So to import this module, we can just come to the top of the file here and say import my module. And again, we can import that directly because it's in the same directory as our intro.py file. And now if we run this with this import, then we can see that it imported successfully because it printed out that print statement within that module. OK, so let's say that we want to use that find index function. Now, when importing modules like this, we just can't call our find index function. We instead have to type the module name first and then what we want to grab from that module. So if we wanted to use that, then we could say, let's say index is equal to my module dot find index. And now we'll pass in the list that we want to search, which is courses. And now the target that we're looking for. So we'll go ahead and say that we're looking for math. And now let's print out that index and run that. So now we can see that that works. It returned to one. And one is the index of the math value. OK, so if we're using this find index function multiple times throughout our script, then it might get a little old and take up a lot of room to keep typing my module dot find index everywhere. We can actually specify a name that we want to use for our imported module. And usually this is used to make the module name shorter. So for example, when we're importing my module here at the top, we couldn't, instead, say import my module as mm or any other name that we come up with. And now when using this import throughout the script, instead of typing out my module everywhere, we can instead just use mm. So if I save that and run it, then we'll see that that still works. Now you'll see this a lot with modules like numpy or pandas. So you might see someone who does an import and they'll do import numpy as mp or something like that. Now you might be wondering if there's a way that we can import the function itself. And there is a way to do this. So instead, we could say from my module import, and then what we want to import from that module. So we want to import find index. So now when we use this throughout the code, now we can just use that find index function anywhere. And that really cuts down on the typing. So now we can save that and run it and see that it still works. Now one thing to note about that approach is that it only gives us access to that find index function and not everything else in the module. So for example, you'll remember that we had this test variable equal to this test string. So when we do the import this way, now we don't have access to that test variable since we're only now importing the find index function. Now if we wanted to import that variable, then we would have to include it by putting in a comma and then specifying what we want. So we want to say from my module import find index comma and test. So now down below here, we can print out that test variable and if we run that and we can see that we do have access to that test variable now. Now when doing the import this way, we still have access to that as keyword. So if we wanted to make this even shorter hand, then we can say import find index as fi. And now throughout our code, we can replace that with fi and run that. You can see that it still works. Now at this point, that's not really readable anymore. So don't rename something like that. Unless it's still readable and makes sense to others who are reading your code. So now let's go ahead and just undo that change. Now using this method of importing, we'd have to add commas and specify each value that we want to import. Now there is a way to just import everything and I'll show you how to do this. But I have to be honest, I never use this and it's pretty frowned upon. And we'll see why that is. But if we wanted to just import everything then we could say from my module import star. So if we run this, then we can see that everything still works. We still have access to this find index function and this test variable. But the reason that this is frowned upon is because now we can't tell what came from that imported module and what didn't. So if we're having problems with this find index function, then we might try to track down where that function came from or where it was defined. And with that asterisk, it's just not obvious that it came from that module that was imported. So instead, we'll go back to importing both of those directly. So basically importing everything with that asterisk just makes it harder to track down problems. So it's better to do it this way. OK, so when we import a module, how does it know where to find this module? So we didn't pass in a file path or tell Python where to find this module. It just found it. So the way that this works is that when we import a module, it checks multiple locations. And the locations that it checks is within a list called cys.path. And we can actually see this list if we import the cys module. So I'll import cys. And now down here, we'll comment out these two print statements. And now let's print out that cys.path and run that. So this is the list of directories on my machine where Python looks for modules when we run an import. And it looks in this order. Now this first value here is just the directory where I'm currently running the script from. And the my module Python file that we were importing is within that directory also. So that's how it found it. OK, so what directories are added to this cys.path list? So directories get added in this order. First, the directory containing the script that we're running. So that is why this directory where we're running the script is the first value in cys.path. So you can always import modules from the same directory. And next it adds directories listed in the Python path environment variable. And we'll talk more about the Python path environment variable in just a minute. And then after the Python path, it then adds the standard library directories. And that's how we can import those modules from the standard library. And lastly, it adds the site packages directory for third party packages. And we'll look at all of these. So first, let's see what it looks like when the module that we want to import isn't in the same directory as the script that we're trying to import it from. So I'm going to move the module that we've been importing from the same directory into a directory on our desktop. So I've got finder pull-up here. And I'm just going to drag this my module over here into this my modules directory that is on my desktop. So now that module that we're trying to import is in a completely different location on our machine. So if we go back to here to our script and now try to run this, then we can see that we get this error module not found no module named my module. Now there are a couple of approaches that we can take here. First is that we can actually manually add that directory to our sys.path list. So this sys.path is a list just like any other that we've been looking at and we can treat it like one. So before we try to import my module, we could add that directory to sys.path. So I'm going to import this here at the top. Before we try to import that module. And then I'll say sys.path.appin. And the location on my machine, this is probably going to be different on yours. But the location on mine is users.sys.cory.sys.top.sys.my modules. And I believe I need a dash here at the beginning as well. So if I save that and run it, we can see that when we appended that directory to our sys.path that we were now able to import that module and run our code. But this isn't the best looking approach because we're depending this directory before our other imports. And also if we were to import our module and we had this manually hard coded in multiple locations, then we have to change all of those. So instead, we can make this change in the next place sys.path looks. And if we remember, that is the Python path environment variable. Now changing the environment variables is different on Mac and Windows. So we'll show how to do this on both really quick. So first we'll see how to do this on a Mac. And to do this, I'm going to pull up my terminal. And we can set environment variables by adding them to the dot bash underscore profile file in our home directory. And you can edit this file with any text editor. But I'm going to use the one built into the terminal here called nano. Since nano is easy for anyone to use. So we're going to say nano and then a tilde dash just makes sure that we're working with our home directory. And we'll say dot bash underscore profile. Now I might have more stuff in this file than you do. These are just personal preferences and customizations. But I'm going to scroll down here to the end of the file and set my Python path. But you can set this anywhere in this file that you'd like. So we're going to set this by saying export Python path all upper case and then equals. And now we want to set that location. So I'm just going to come over here and grab that location and paste that in those quotes. And we wanted to look just like that. No space in between the equals and the path. So to save that, we can just hit control x and then y to save and then enter to keep the same file name. And now we can either restart our terminal or run a source command on that file. But I'll just restart the terminal here and pull this up. And now if we run Python, then let's see if we can import that module. So import my module. And we can see that that worked. And the reason that that worked is because if we import sys and look at our sys.path, then we can see that after our current directory, that we have the directory that was added there. And the reason that it's added is because we added it to our Python path environment variable. So now let's take a look at how to set this environment variable on Windows. Now to set this environment variable on Windows, we can click on our start button here. And then right click on computer and go to properties. And from properties, we want to go to advanced system settings. And from here at the very bottom, we can click on environment variables. And now we can create a new environment variable. So we'll click new and we'll name this Python path all upper case there. And then for the location, that's going to be c. We're going to go to the desktop again. So again, this is a specific to my desktop. But it may be a little bit different on yours. So query MS slash desktop. And then the name of that directory is my dash modules. And again, this Python path is going to be unique to your own machine. So let's hit OK there and OK to save those and exit out of that. And now if we open up our command prompt by going to start run cmd. And then typing in Python. And now we should be able to import that module just by saying import my module. And if we run that, and we can see that it imported that module successfully. Now the reason that worked is because if we import sys and look at our sys.path. And after our current directory, you can see that our directory that we added to our Python path is the second one that it looks at here. So that is how we add that environment variable on windows. So now I'll switch back to my native OS. Now I do want to point out that if you're using an editor like sublime text or a or a piped charm, then these may need to have their environment variables set in a different way. And that's different for every program. So instead of going through each individual one and showing how you can likely find out how to do that. Just by searching for your editor plus Python path. And there should be plenty of resources showing you how to do that. OK, so going back to this sys.path. Now after the directories in the Python path environment variable that we just looked at. After that, sys.path looks at the standard library directories. Now this is what allows us to import modules directly from the standard library. So when something is part of the standard library, it means that we're able to use it without installing anything separately. So the standard library is incredibly useful because if you're performing a common task, the most likely someone has already written the functionality. And if we use it from the standard library, then we can be sure that it's been written by some the best programmers in the world and has been optimized to be as performant as possible. Now that's not to say that you shouldn't try to write your own versions of some of these things, just to get some practice. But as far as using any of that functionality in production, it's probably a good idea to use the tried and true standard library. So for example, let's say that we wanted to grab a random value from a list of values. So you could probably write something to do this on your own. But that functionality is already available to us when we use the random module from the standard library. So let's go ahead and take a look at this. So I'll get rid of everything here just to clean up, except for our courses list. Now this random module is just part of the standard library. And we can just say import random. And if we wanted to grab a random value from our courses list, then we could just say random course is equal to random dot choice. And then pass in our courses list. So now if we print out that random course and run that, and we can see it gave us a random value. And if we run this multiple times, then we can see that it gives us a random value just about every time we run through. Now I'm not going to go through all of the functionality in the standard library, but I will create a future video to go over some of these modules in depth. But right now I just want to give you an idea of what's available to us. So here are a few more useful standard library modules. So if we need to perform some common mathematical operations, then we can import the math module. And now we can do some mathematical calculations. So if we needed to convert 90 degrees into radians, then we could say rads is equal to math dot radians and pass in 90. And then if we print rads and run that, and we can see that we get that conversion. And if we wanted to get the sign of that value, then we could pass those radians into the sign method. So I can say math dot sign, pass in those radians. And if I run that, then we can see that one is the sign of 90 degrees. Okay, and another useful module from the standard library is the eight-time module. Now this allows us to work with dates and times. And while we're at it, let's also go ahead and import the calendar module. Now these have some similarities, but they're also very different. So for example, if I wanted today's date, then we could just say today is equal to eight-time dot date dot today. And if we print this out and run that, then we can see that that gives us today's date. Now with the calendar module, we can ask for example is 2017 a leapier. So I could print out and say calendar dot is leap. And pass in 2017, if I run that, we can see that that's false. But if I instead change that to 2020 and run that, then you can see that that is true. And the last standard library module that we'll look at for now is the OS module. So I will import OS. Now this is going to give us access to the underlying operating system. So for example, if I wanted to see what directory we're currently in with this script, then I could print out OS dot get cwd, which is current working directory. So if we run that, and we can see that it prints out the current working directory where this script is located. Now this OS module has a ton of other functionality. It gives us the ability to scan the file system and create files, delete files, and all of that. So you can see how the standard library modules provide a ton of functionality that might be tricky or take forever for us to write ourselves. So Python comes with a ton of stuff available to us and makes it super easy to get them imported and running. So another great thing about Python is that these modules are just Python files themselves. And we can view the location of a module just by printing out its dunder file method or its dunder file attribute. I'm sorry. So if we print out OS dot dunder file and dunder just means two underscores. And don't worry why those are double underscores. That'll be a topic for a future video. So if we run this, then we can see that it prints out the location of this file on our file system. And if we open up that Python directory where that file lives, then we can see the entire standard library. So I actually have this open right here. So let me open this up real quick. So I actually have open that Python 36 directory where the entire standard library lives. Now I know that this may be a little small over here for you to see on my screen. But let's go ahead and look through a couple of these files. So these are all an alphabetical order. So one of the first files in the standard library is actually this anti-gravity module. Now this is kind of a joke in the Python community. So this is a module that you can import called anti-gravity. That will open up a web comic on your machine. And even though this is part of the standard library, we can just open up this module here and see exactly how this is done. So we can see that basically it just imports this web browser module. And opens up the web browser to this page here. And other people are probably going to be curious what this comic is now. So let's go ahead and import that. So back in intro.py, I'll just delete everything and do import anti-gravity and run this file. Then we can see it just opens up our web browser to this comic. And I'll leave this open while we close out here. So if you get a chance, then don't be afraid to go into the standard library and look around at how different things are done. It's a great way to learn. Now I'm not going to lie. There's definitely some complicated code in there. But you'll be surprised how much you can understand if you just poke around a bit. Okay, so I think that's going to do it for this video. So where do we go from here? So so far in this series. We've covered a lot of the fundamentals in working with Python. So we've learned about different data types, conditionals, loops, functions, and importing modules and a bit of the standard library. Now I think that just about anyone would agree that no matter what specialty you plan on going into for Python, whether it's back in web development, data science, building desktop applications, no matter what route you decide to take, you're going to need the fundamentals that we've covered up until this point. But now that you understand these fundamentals, the next topics that you learn are up to you. So you can jump into learning object-oriented programming and Python. You can learn how to work with files and file data, start learning about a web framework, basically anything that you want. So I'm going to keep adding additional videos onto this playlist that I believe will be a good progression as you continue to learn Python. But these videos won't be numbered anymore after this video. And the reason for that is that I don't want to give the impression that you have to watch one before understanding the others. So I don't want them to be numbered to make you feel like you have to understand virtual environments before learning how to work with file objects or something like that. So you can just skip around depending on what it is that you're wanting to learn. So I hope that that makes sense. Now if anyone has any questions about what we covered in this video, then feel free to ask in the comment section below and I'll do my best to answer those. If you enjoy these tutorials and would like to support them, then there are several ways you can do that. These ways to simply like the video and give it a thumbs up. And also it's a huge help to share these videos with anyone who you think would find them useful. And if you have the means, you can contribute through Patreon and there's a link to that page in the description section below. Be sure to subscribe for future videos and thank you all for watching."
+}

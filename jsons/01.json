@@ -1,0 +1,2126 @@
+{
+    "chunks": [
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 0.0,
+            "end": 1.52,
+            "text": " Hey there, how's it going everybody?"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 1.52,
+            "end": 3.52,
+            "text": " In this series of videos, we'll be going over the basics"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 3.52,
+            "end": 4.84,
+            "text": " of Python programming."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 4.84,
+            "end": 6.92,
+            "text": " Now I get a lot of messages from people who say that they"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 6.92,
+            "end": 9.6,
+            "text": " enjoy my Python videos, but that they're either just getting"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 9.6,
+            "end": 12.280000000000001,
+            "text": " started out in programming or coming from another language"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 12.280000000000001,
+            "end": 14.68,
+            "text": " and would like a beginner's overview of Python"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 14.68,
+            "end": 17.32,
+            "text": " so that they can better understand the more advanced topics."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 17.32,
+            "end": 18.6,
+            "text": " And that's what we're going to do here."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 18.6,
+            "end": 21.32,
+            "text": " We're going to cover how to get up and running with Python,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 21.32,
+            "end": 23.92,
+            "text": " how to work with the different data types, how to work"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 23.92,
+            "end": 26.6,
+            "text": " with conditionals and loops and iterations,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 26.6,
+            "end": 30.080000000000002,
+            "text": " how to create functions, also importing modules"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 30.080000000000002,
+            "end": 31.880000000000003,
+            "text": " and working with the standard library."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 31.880000000000003,
+            "end": 33.64,
+            "text": " So basically everything that you need to know"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 33.64,
+            "end": 35.96,
+            "text": " in order to have a firm understanding of the Python"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 35.96,
+            "end": 36.96,
+            "text": " fundamentals."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 36.96,
+            "end": 38.24,
+            "text": " Now one thing I do want to point out"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 38.24,
+            "end": 39.800000000000004,
+            "text": " is that throughout these tutorials,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 39.800000000000004,
+            "end": 41.160000000000004,
+            "text": " I'm going to go over a few topics"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 41.160000000000004,
+            "end": 43.92,
+            "text": " that I've already made deep more detailed videos about."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 43.92,
+            "end": 46.28,
+            "text": " And anytime that happens, I'll touch on the basics of that"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 46.28,
+            "end": 48.8,
+            "text": " topic, but then reference the more detailed video"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 48.8,
+            "end": 50.480000000000004,
+            "text": " if you'd like to see more examples."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 50.480000000000004,
+            "end": 52.92,
+            "text": " And that will allow us to move along at a good pace."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 52.92,
+            "end": 54.72,
+            "text": " So let's go ahead and get started."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 54.72,
+            "end": 56.839999999999996,
+            "text": " So first we're going to learn how to install Python"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 56.839999999999996,
+            "end": 58.68,
+            "text": " and set up our development environment."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 58.68,
+            "end": 61.68,
+            "text": " And we're going to look at how to do this on both Mac and Windows."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 61.68,
+            "end": 63.8,
+            "text": " And this is pretty straightforward process."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 63.8,
+            "end": 66.08,
+            "text": " So first we'll look at how to do this on a Mac."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 66.08,
+            "end": 67.4,
+            "text": " But if you're on a Windows machine,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 67.4,
+            "end": 69.6,
+            "text": " then you can look in the description section below."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 69.6,
+            "end": 71.12,
+            "text": " And I'll put a link to the timestamp"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 71.12,
+            "end": 73.68,
+            "text": " where we start the installation for Windows."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 73.68,
+            "end": 76.0,
+            "text": " And that way you can skip ahead if you want."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 76.0,
+            "end": 77.56,
+            "text": " Or if you already have Python installed"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 77.56,
+            "end": 79.75999999999999,
+            "text": " for your operating system, then I'll also put a link"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 79.75999999999999,
+            "end": 81.88,
+            "text": " to the timestamp where both of these installations"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 81.88,
+            "end": 83.75999999999999,
+            "text": " are complete so that you can skip to where"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 83.76,
+            "end": 85.32000000000001,
+            "text": " we're ready to write some code."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 85.32000000000001,
+            "end": 88.52000000000001,
+            "text": " So for a Mac, Python usually comes pre-installed."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 88.52000000000001,
+            "end": 90.76,
+            "text": " To check if Python is pre-installed,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 90.76,
+            "end": 93.60000000000001,
+            "text": " then we can just open up our terminal."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 93.60000000000001,
+            "end": 98.24000000000001,
+            "text": " And within our terminal, we can say Python--version."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 98.24000000000001,
+            "end": 101.68,
+            "text": " Now we can see here that the default Python is Python 27."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 101.68,
+            "end": 103.36000000000001,
+            "text": " Now it used to be more controversial"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 103.36000000000001,
+            "end": 105.12,
+            "text": " as to which version you want to use."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 105.12,
+            "end": 108.0,
+            "text": " But almost everyone is moving over to Python 3."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 108.0,
+            "end": 109.96000000000001,
+            "text": " And if you're learning Python, then you're definitely"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 109.96000000000001,
+            "end": 112.4,
+            "text": " going to want to go with Python 3,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 112.4,
+            "end": 114.72,
+            "text": " unless you have a really good reason to do otherwise."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 114.72,
+            "end": 118.04,
+            "text": " So let's go ahead and install the latest version of Python 3."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 118.04,
+            "end": 120.88000000000001,
+            "text": " So to do this, we're just going to pull up an internet browser."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 120.88000000000001,
+            "end": 123.04,
+            "text": " And we're going to go to the Python website, which"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 123.04,
+            "end": 125.04,
+            "text": " is here at Python.org."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 125.04,
+            "end": 127.60000000000001,
+            "text": " And from here, we can go to downloads."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 127.60000000000001,
+            "end": 129.24,
+            "text": " And we can see that it already detected"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 129.24,
+            "end": 132.52,
+            "text": " that we're on a Mac and has offered up either Python 3"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 132.52,
+            "end": 133.48000000000002,
+            "text": " or Python 2."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 133.48000000000002,
+            "end": 137.4,
+            "text": " And we want to go with the latest version, Python 3.6."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 137.4,
+            "end": 139.56,
+            "text": " So that's going to download a PKG file."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 139.56,
+            "end": 141.52,
+            "text": " And we will click on this to go ahead"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 141.52,
+            "end": 143.20000000000002,
+            "text": " and start the installation."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 143.20000000000002,
+            "end": 144.84,
+            "text": " Now this is a pretty standard walkthrough here."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 144.84,
+            "end": 146.48000000000002,
+            "text": " If you've installed software before,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 146.48000000000002,
+            "end": 148.48000000000002,
+            "text": " then a lot of this will look familiar."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 148.48000000000002,
+            "end": 150.60000000000002,
+            "text": " So we're just going to agree to some terms."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 150.60000000000002,
+            "end": 152.56,
+            "text": " You can change the install location if you want."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 152.56,
+            "end": 154.32000000000002,
+            "text": " I'm just going to leave that as the default."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 154.32000000000002,
+            "end": 158.76000000000002,
+            "text": " And you may need to put in your password to install this."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 158.76000000000002,
+            "end": 160.08,
+            "text": " Now once that's finished installing,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 160.08,
+            "end": 164.68,
+            "text": " it will place a Python 3.6 directory in your applications folder."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 164.68,
+            "end": 167.8,
+            "text": " And if we open up our applications folder"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 167.8,
+            "end": 169.8,
+            "text": " and scroll down here a bit, then you"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 169.8,
+            "end": 172.48000000000002,
+            "text": " can see I have an old version of Python 3.5 here."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 172.48000000000002,
+            "end": 175.0,
+            "text": " But it installed this Python 3.6."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 175.0,
+            "end": 177.36,
+            "text": " And if we open this up and look inside here,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 177.36,
+            "end": 181.04000000000002,
+            "text": " then we can see that we have this ID or IDLE application."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 181.04000000000002,
+            "end": 183.16000000000003,
+            "text": " And we'll come back to that in just a second."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 183.16000000000003,
+            "end": 185.64000000000001,
+            "text": " So now that we have Python 3.6 installed,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 185.64000000000001,
+            "end": 189.96,
+            "text": " let's go back to our terminal and check our Python version"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 189.96,
+            "end": 190.48000000000002,
+            "text": " again."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 190.48000000000002,
+            "end": 194.24,
+            "text": " So if I run that, actually, let me close down the terminal"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 194.24,
+            "end": 196.08,
+            "text": " and open this back up just so that we're sure"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 196.08,
+            "end": 197.92000000000002,
+            "text": " that we're starting with a fresh slate."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 197.92,
+            "end": 200.92,
+            "text": " So now if I run that Python version again,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 200.92,
+            "end": 204.32,
+            "text": " then most likely you're going to see that it still says Python 27."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 204.32,
+            "end": 207.48,
+            "text": " Now the reason is because when we installed Python 3,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 207.48,
+            "end": 211.32,
+            "text": " it actually uses this Python 3 command instead."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 211.32,
+            "end": 215.64,
+            "text": " So if I instead use this Python 3 command and check that version,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 215.64,
+            "end": 219.35999999999999,
+            "text": " then we can see that we get Python 3.6 that we just installed."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 219.35999999999999,
+            "end": 222.88,
+            "text": " Now if we want the Python command to use Python 3,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 222.88,
+            "end": 225.83999999999997,
+            "text": " then one way we can do this is to create an alias."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 225.84,
+            "end": 231.68,
+            "text": " Now to do this, we can add a line to this dot bash profile file."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 231.68,
+            "end": 234.28,
+            "text": " And if you don't know what that is, then don't worry about it too much."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 234.28,
+            "end": 237.36,
+            "text": " This is just going to allow us to associate the Python command"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 237.36,
+            "end": 238.88,
+            "text": " with Python 3."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 238.88,
+            "end": 241.72,
+            "text": " So you can use any editor to edit this file."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 241.72,
+            "end": 243.12,
+            "text": " But since I'm already in the terminal,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 243.12,
+            "end": 244.88,
+            "text": " I'm just going to go ahead and use nano."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 244.88,
+            "end": 247.04,
+            "text": " And nano is pretty easy for beginners."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 247.04,
+            "end": 249.52,
+            "text": " So I will say nano."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 249.52,
+            "end": 251.32,
+            "text": " Now this is in your home directory."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 251.32,
+            "end": 254.52,
+            "text": " So a tilde means your home directory and then a slash."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 254.52,
+            "end": 258.12,
+            "text": " Now this file is called bash underscore profile."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 258.12,
+            "end": 260.08,
+            "text": " So now let's go ahead and open that up."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 260.08,
+            "end": 261.40000000000003,
+            "text": " Now within this file, you might realize"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 261.40000000000003,
+            "end": 263.56,
+            "text": " that I have some more content here than you do."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 263.56,
+            "end": 266.68,
+            "text": " And these are just some personal customizations that I have."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 266.68,
+            "end": 268.36,
+            "text": " But don't worry about any of this."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 268.36,
+            "end": 274.32,
+            "text": " If I go to the bottom here and let me make this just a little bit larger here."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 274.32,
+            "end": 277.64,
+            "text": " Now you should see that whenever you installed Python 3,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 277.64,
+            "end": 280.40000000000003,
+            "text": " that it actually added a few lines here at the bottom."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 280.40000000000003,
+            "end": 282.68,
+            "text": " And you should have these lines also."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 282.68,
+            "end": 286.28000000000003,
+            "text": " Now setting this path variable, like it's doing here,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 286.28000000000003,
+            "end": 289.72,
+            "text": " is what allows the Python 3 command to work."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 289.72,
+            "end": 295.08,
+            "text": " So we'll move down here below to the bottom and add an alias."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 295.08,
+            "end": 301.84000000000003,
+            "text": " Now to do this, all we have to do is say alias Python equals Python 3."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 301.84000000000003,
+            "end": 303.92,
+            "text": " And you want to make sure it looks exactly like this."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 303.92,
+            "end": 306.96000000000004,
+            "text": " No space between the equals or anything like that."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 306.96000000000004,
+            "end": 310.36,
+            "text": " So now to save this, we can just hit control X to close,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 310.36,
+            "end": 316.12,
+            "text": " hit Y to say that we want to save it, and then hit enter to keep that same file name."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 316.12,
+            "end": 320.68,
+            "text": " So now if we quit out of our terminal and open this back up."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 320.68,
+            "end": 323.44,
+            "text": " And now let's check that Python version again."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 323.44,
+            "end": 325.92,
+            "text": " So I'm going to do Python dash dash version."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 325.92,
+            "end": 329.24,
+            "text": " And now we can see that it's using Python 3.6."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 329.24,
+            "end": 331.36,
+            "text": " Now I probably should have mentioned this earlier,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 331.36,
+            "end": 334.24,
+            "text": " but you do not have to create that Python alias."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 334.24,
+            "end": 339.32,
+            "text": " If you wanted to, you could just use that Python 3 command to run all of your scripts."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 339.32,
+            "end": 341.84,
+            "text": " But I like to use this Python command."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 341.84,
+            "end": 344.84,
+            "text": " So that's why I personally like to create the alias."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 344.84,
+            "end": 349.48,
+            "text": " Okay, so now let's walk through how we install Python 3 for windows."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 349.48,
+            "end": 352.92,
+            "text": " Now, if you're on a Mac and want to skip through this part,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 352.92,
+            "end": 355.68,
+            "text": " and you can click on the timestamp in the description below,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 355.68,
+            "end": 358.88,
+            "text": " that skips forward to when both of these installations are complete."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 358.88,
+            "end": 362.44,
+            "text": " But this install for windows actually doesn't take very long at all."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 362.44,
+            "end": 365.0,
+            "text": " Okay, so to check if Python is already installed,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 365.0,
+            "end": 369.0,
+            "text": " we can open up our command prompt by going down here to start."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 369.0,
+            "end": 373.04,
+            "text": " And then search for CMD and let's open up that."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 373.04,
+            "end": 375.84,
+            "text": " And I'm going to make this font a little bit bigger so that we can see here."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 375.84,
+            "end": 379.08,
+            "text": " I think I can click on properties and font."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 379.08,
+            "end": 381.88,
+            "text": " And we'll go with something a little bit larger there."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 381.88,
+            "end": 384.68,
+            "text": " Okay, now to see if we have access to Python,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 384.68,
+            "end": 388.52,
+            "text": " we can just type in Python dash dash version."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 388.52,
+            "end": 392.0,
+            "text": " And most likely you'll see that this is not yet installed and get this Python"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 392.0,
+            "end": 393.6,
+            "text": " is not recognized air."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 393.6,
+            "end": 397.0,
+            "text": " So to install this, we can just open up an internet browser"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 397.04,
+            "end": 400.68,
+            "text": " and go to the Python website, which is python.org."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 400.68,
+            "end": 403.6,
+            "text": " And from here, we can click on downloads."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 403.6,
+            "end": 407.72,
+            "text": " And from this page, you can see that it's already detected that we are on windows"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 407.72,
+            "end": 410.88,
+            "text": " and has offered up either Python 3 or Python 2."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 410.88,
+            "end": 413.32,
+            "text": " Now, if you're learning Python, then you're definitely going to go"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 413.32,
+            "end": 414.96,
+            "text": " want to go with Python 3,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 414.96,
+            "end": 417.32,
+            "text": " unless you have a really good reason to do otherwise."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 417.32,
+            "end": 421.56,
+            "text": " So let's go ahead and go with this download of Python 3.6."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 421.56,
+            "end": 424.68,
+            "text": " So let's go ahead and run this download."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 424.68,
+            "end": 426.4,
+            "text": " And we should get this pop up."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 426.44,
+            "end": 428.2,
+            "text": " So I'm going to go ahead and run that."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 428.2,
+            "end": 429.64,
+            "text": " Now, this is an important step here."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 429.64,
+            "end": 434.67999999999995,
+            "text": " One thing that you're going to want to do is click this option to add Python 3.6"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 434.67999999999995,
+            "end": 435.64,
+            "text": " to your path."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 435.64,
+            "end": 440.47999999999996,
+            "text": " This will allow us to get by without going into the advanced system settings"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 440.47999999999996,
+            "end": 442.35999999999996,
+            "text": " and setting this path manually."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 442.35999999999996,
+            "end": 445.88,
+            "text": " And adding that to your path will allow the Python command to work within the"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 445.88,
+            "end": 446.91999999999996,
+            "text": " command prompt."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 446.91999999999996,
+            "end": 450.88,
+            "text": " So with that selected, now let's go ahead and just click through this installation."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 453.56,
+            "end": 455.23999999999995,
+            "text": " And it says that setup was successful."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 455.24,
+            "end": 460.16,
+            "text": " So now that Python is installed, let's come down here to our command prompt"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 460.16,
+            "end": 461.32,
+            "text": " and open it back up."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 461.32,
+            "end": 464.2,
+            "text": " Actually, let's close this one down and start from scratch."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 464.2,
+            "end": 468.92,
+            "text": " So we'll open this back up, type in CMD and open up that command prompt again."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 468.92,
+            "end": 472.2,
+            "text": " And now we can make sure that that installed by typing in Python"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 472.2,
+            "end": 474.6,
+            "text": " and then dash dash version."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 474.6,
+            "end": 477.64,
+            "text": " And you can see here that it says that we're working with Python 3.6."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 477.64,
+            "end": 478.64,
+            "text": " So that's good."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 478.64,
+            "end": 482.92,
+            "text": " Now, if we come down here and click on start and all programs,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 483.0,
+            "end": 486.56,
+            "text": " and we'll see that we have this Python 3.6 folder here that was installed"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 486.56,
+            "end": 487.52000000000004,
+            "text": " with Python."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 487.52000000000004,
+            "end": 491.88,
+            "text": " Within this folder, we can see that we have a program called idle."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 491.88,
+            "end": 494.92,
+            "text": " And I'm going to come back to this idle program in just a second."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 494.92,
+            "end": 498.12,
+            "text": " So when I mention this program, then just remember that you can find it here"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 498.12,
+            "end": 500.76,
+            "text": " within this Python 3.6 folder."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 500.76,
+            "end": 503.16,
+            "text": " So that is how we install Python for Windows."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 503.16,
+            "end": 507.04,
+            "text": " Now, I'm going to switch back to my native operating system on the Mac."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 507.04,
+            "end": 511.12,
+            "text": " But from this point on, Python is going to work the same for both operating"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 511.12,
+            "end": 511.68,
+            "text": " systems."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 511.68,
+            "end": 513.88,
+            "text": " So everyone is going to be able to follow along."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 513.88,
+            "end": 517.16,
+            "text": " OK, so now I'm just going to go ahead and minimize that."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 517.16,
+            "end": 522.04,
+            "text": " OK, so now that we have Python installed, now we can begin and go ahead"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 522.04,
+            "end": 527.08,
+            "text": " and write our first bit of code by opening up either our terminal or our command prompt."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 527.08,
+            "end": 531.08,
+            "text": " And I'll just close this installation window down in the back here and center this."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 531.08,
+            "end": 535.92,
+            "text": " OK, so now within the terminal or command prompt, if we just type in Python,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 535.92,
+            "end": 539.12,
+            "text": " then this will open what's called an interactive prompt."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 539.12,
+            "end": 543.44,
+            "text": " And we can see that it shows that we're using Python 3.6."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 543.44,
+            "end": 547.4,
+            "text": " Now, the interactive prompt allows us to write one line of Python at a time."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 547.4,
+            "end": 555.08,
+            "text": " So for example, for a Hello World application, then we could simply write print Hello World."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 555.08,
+            "end": 556.88,
+            "text": " And we can see that it prints that out."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 556.88,
+            "end": 558.64,
+            "text": " And we can also set variables."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 558.64,
+            "end": 563.24,
+            "text": " So I could say X is equal to equal to 10."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 563.24,
+            "end": 567.24,
+            "text": " And if I print out X, then we can see that we get 10."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 567.24,
+            "end": 570.5600000000001,
+            "text": " Now this interactive prompt is OK for testing Python commands,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 570.5600000000001,
+            "end": 574.24,
+            "text": " but we really want to have a Python file where we can write multiple lines"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 574.24,
+            "end": 575.8,
+            "text": " and run an entire script."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 575.8,
+            "end": 577.96,
+            "text": " So let's exit this interactive prompt."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 577.96,
+            "end": 582.04,
+            "text": " And we can do that by typing exit and then opening close parentheses."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 582.04,
+            "end": 586.72,
+            "text": " So to create a Python file, we're going to need some kind of plain text editor."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 586.72,
+            "end": 590.44,
+            "text": " When we downloaded Python, it came with an editor called idle."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 590.44,
+            "end": 592.76,
+            "text": " So let's open up that idle program."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 592.76,
+            "end": 596.6,
+            "text": " So again, on Windows, that's in the Python 3.6 folder"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 596.6,
+            "end": 597.96,
+            "text": " that we opened up earlier."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 597.96,
+            "end": 601.32,
+            "text": " And on the Mac, it's just down here in our applications."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 601.32,
+            "end": 603.36,
+            "text": " And we can go ahead and open this up."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 603.36,
+            "end": 606.48,
+            "text": " So I'm going to go ahead and make the font a little bit bigger here"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 606.48,
+            "end": 609.44,
+            "text": " by going to my preferences just so that everyone can see."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 609.44,
+            "end": 612.32,
+            "text": " And I'll bump this up to 18 or so."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 612.32,
+            "end": 613.72,
+            "text": " OK, I think that's good."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 613.72,
+            "end": 617.76,
+            "text": " Now by default, when we open up idle, this is just another interactive prompt"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 617.76,
+            "end": 619.72,
+            "text": " where we can write one line at a time."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 619.72,
+            "end": 622.28,
+            "text": " And you can usually tell when you're at an interactive prompt"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 622.28,
+            "end": 624.9200000000001,
+            "text": " because of these three arrows here."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 625.0,
+            "end": 630.8,
+            "text": " So to create an actual file, we can click on file and new file."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 630.8,
+            "end": 634.4399999999999,
+            "text": " Now this will create a new file where we can write multiple lines of Python"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 634.4399999999999,
+            "end": 635.92,
+            "text": " and actually make a script."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 635.92,
+            "end": 640.0,
+            "text": " So for our first script, let's just print out hello world like we did before."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 640.0,
+            "end": 642.1999999999999,
+            "text": " We can do that by calling the print function"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 642.1999999999999,
+            "end": 644.56,
+            "text": " and then these opening and closing parentheses"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 644.56,
+            "end": 649.36,
+            "text": " and then either single or double quotes and then typing in hello world."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 649.36,
+            "end": 650.92,
+            "text": " Now we're going to want to save this file."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 650.92,
+            "end": 655.4399999999999,
+            "text": " So we can save this by clicking on file and then save."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 655.4399999999999,
+            "end": 658.1999999999999,
+            "text": " And I'm going to call this intro.py."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 658.1999999999999,
+            "end": 661.4799999999999,
+            "text": " And I'm just going to save this to my desktop."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 661.4799999999999,
+            "end": 664.28,
+            "text": " So now I'll go ahead and save that."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 664.28,
+            "end": 666.76,
+            "text": " So now to run the Python file that we just created,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 666.76,
+            "end": 669.52,
+            "text": " we can go back to our terminal or our command prompt."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 669.52,
+            "end": 673.0,
+            "text": " And from here, we can type in Python."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 673.0,
+            "end": 676.16,
+            "text": " And then we want to type in the name of the file that we want to run."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 676.16,
+            "end": 679.56,
+            "text": " Now this is relative to the directory that we're currently in."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 679.56,
+            "end": 683.3599999999999,
+            "text": " So if we're in our home folder and you saved it to your desktop,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 683.3599999999999,
+            "end": 685.52,
+            "text": " then that should be in desktop."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 685.52,
+            "end": 688.64,
+            "text": " And then the name of that file is intro.py."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 688.64,
+            "end": 692.4,
+            "text": " So if we run that, then you can see that it printed out hello world."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 692.4,
+            "end": 695.0,
+            "text": " So we just ran our first Python program."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 695.0,
+            "end": 697.8,
+            "text": " Now I still have this Python file up over here."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 697.8,
+            "end": 702.3599999999999,
+            "text": " And real quick, let me show you how to do a single inline comment and Python."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 702.3599999999999,
+            "end": 705.64,
+            "text": " Because I'll be using these inline comments throughout these tutorials"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 705.64,
+            "end": 707.4,
+            "text": " and don't want them to throw you off."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 707.4,
+            "end": 711.68,
+            "text": " So in my script here, if I wanted to write a description of what's going on,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 711.68,
+            "end": 713.4,
+            "text": " then I could add a comment."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 713.4,
+            "end": 717.64,
+            "text": " And to do this, we can just start up here at the top line."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 717.64,
+            "end": 719.9599999999999,
+            "text": " And I'm going to go ahead and write a comment of what we're doing."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 719.9599999999999,
+            "end": 723.6,
+            "text": " So it starts with the Pound sign and then our comment."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 723.6,
+            "end": 727.56,
+            "text": " So I'll just say print a welcome message."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 727.56,
+            "end": 732.56,
+            "text": " Now if I go ahead and save that file and then run this again from my desktop,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 732.56,
+            "end": 735.1999999999999,
+            "text": " then you can see that it didn't do anything to our script."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 735.1999999999999,
+            "end": 737.28,
+            "text": " It still just prints out hello world."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 737.3199999999999,
+            "end": 742.0799999999999,
+            "text": " So when we actually run our Python programs, these comments are ignored."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 742.0799999999999,
+            "end": 746.72,
+            "text": " It's only there for the developer and the programmer to actually see what's going on."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 746.72,
+            "end": 749.64,
+            "text": " Now you don't need anything fancy to run these Python scripts."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 749.64,
+            "end": 752.92,
+            "text": " So if you wanted to, then you could follow through all of my videos"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 752.92,
+            "end": 756.3199999999999,
+            "text": " using this idle application like we have running here."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 756.3199999999999,
+            "end": 759.4399999999999,
+            "text": " And then running the script from the command line."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 759.4399999999999,
+            "end": 762.4,
+            "text": " But if you plan on doing a lot of Python programming,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 762.4,
+            "end": 765.16,
+            "text": " then you'll likely want to upgrade to a better editor."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 765.16,
+            "end": 768.56,
+            "text": " Now you can use any kind of plain text text editor that you want."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 768.56,
+            "end": 773.0799999999999,
+            "text": " You can even use some command line editors like VIM or EMAX if you'd like."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 773.0799999999999,
+            "end": 778.24,
+            "text": " Some of the most popular editors and I have some of these pulled up and the browser here."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 778.24,
+            "end": 783.24,
+            "text": " So one very popular editor is sublime text and that's at sublimetext.com."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 783.24,
+            "end": 788.0799999999999,
+            "text": " Another popular text editor is Adam and that's at Adam.io."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 788.0799999999999,
+            "end": 794.0799999999999,
+            "text": " And a very popular IDE is the JetBrains pie charm IDE."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 794.08,
+            "end": 800.2,
+            "text": " So sublimetext and Adam are text editors, but with a lot of extra functionality built in."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 800.2,
+            "end": 803.08,
+            "text": " And pie charm is a full blown IDE."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 803.08,
+            "end": 807.48,
+            "text": " And that will give you a lot of extra features that you might not find in other editors"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 807.48,
+            "end": 811.72,
+            "text": " like the ability to debug a running application and things like that."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 811.72,
+            "end": 815.24,
+            "text": " Now in this series of videos, I'm going to be using sublime text."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 815.24,
+            "end": 819.0400000000001,
+            "text": " Now I have a full video on how I set up and customize my sublime text."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 819.0400000000001,
+            "end": 823.36,
+            "text": " And I also have a full video on how to set up and customize Adam."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 823.4,
+            "end": 827.6,
+            "text": " So if you want to use either of those editors, then I highly recommend watching those videos."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 827.6,
+            "end": 830.6800000000001,
+            "text": " And I'll leave links to those in the description section below."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 830.6800000000001,
+            "end": 835.08,
+            "text": " Now one nice thing about using one of these editors is that you can run Python"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 835.08,
+            "end": 837.04,
+            "text": " from directly within the editor."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 837.04,
+            "end": 842.24,
+            "text": " So I have the same intro.py file that we just created pulled up here in sublime text."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 842.24,
+            "end": 849.76,
+            "text": " And I can run this by going to tools and build where we could have just used that keyboard shortcut."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 849.8,
+            "end": 853.96,
+            "text": " But you can see that if we run that, then we get the same hello world output"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 853.96,
+            "end": 857.24,
+            "text": " that we got when we ran this file from our command line."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 857.24,
+            "end": 861.0,
+            "text": " So to follow along with these videos, you can use the idle application"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 861.0,
+            "end": 865.76,
+            "text": " and use the command line to run those scripts, or you can set up one of these other text editors."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 865.76,
+            "end": 867.88,
+            "text": " The choice is completely up to you."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 867.88,
+            "end": 869.96,
+            "text": " Okay, so I think that is going to do it for this video."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 869.96,
+            "end": 874.08,
+            "text": " In this video, we walked through how to install Python on both Mac and Windows."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 874.08,
+            "end": 878.52,
+            "text": " We looked at how to run Python interactively within the terminal or command line."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 878.56,
+            "end": 882.92,
+            "text": " And we also saw how to create a Python file and execute that script."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 882.92,
+            "end": 886.52,
+            "text": " So in the next video, we'll start learning about variables and data types."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 886.52,
+            "end": 891.04,
+            "text": " And specifically, we're going to look at the string data type and everything that we can do with those."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 891.04,
+            "end": 893.52,
+            "text": " But if anyone has any questions about what we covered in this video,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 893.52,
+            "end": 897.1999999999999,
+            "text": " then feel free to ask in the comment section below and I'll do my best to answer those."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 897.1999999999999,
+            "end": 899.84,
+            "text": " Now, if you enjoy these tutorials and would like to support them,"
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 899.84,
+            "end": 901.4,
+            "text": " then there are several ways you can do that."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 901.4,
+            "end": 904.28,
+            "text": " These easiest ways to simply like the video and give it a thumbs up."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 904.28,
+            "end": 908.0799999999999,
+            "text": " And also, it's a huge help to share these videos with anyone who you think would find them useful."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 908.12,
+            "end": 910.5200000000001,
+            "text": " And if you have the means, you can contribute through Patreon."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 910.5200000000001,
+            "end": 913.12,
+            "text": " And there's a link to that page in the description section below."
+        },
+        {
+            "number": 1,
+            "title": " Install and Setup for Mac and Windows",
+            "start": 913.12,
+            "end": 915.84,
+            "text": " Be sure to subscribe for future videos and thank you all for watching."
+        }
+    ],
+    "text": " Hey there, how's it going everybody? In this series of videos, we'll be going over the basics of Python programming. Now I get a lot of messages from people who say that they enjoy my Python videos, but that they're either just getting started out in programming or coming from another language and would like a beginner's overview of Python so that they can better understand the more advanced topics. And that's what we're going to do here. We're going to cover how to get up and running with Python, how to work with the different data types, how to work with conditionals and loops and iterations, how to create functions, also importing modules and working with the standard library. So basically everything that you need to know in order to have a firm understanding of the Python fundamentals. Now one thing I do want to point out is that throughout these tutorials, I'm going to go over a few topics that I've already made deep more detailed videos about. And anytime that happens, I'll touch on the basics of that topic, but then reference the more detailed video if you'd like to see more examples. And that will allow us to move along at a good pace. So let's go ahead and get started. So first we're going to learn how to install Python and set up our development environment. And we're going to look at how to do this on both Mac and Windows. And this is pretty straightforward process. So first we'll look at how to do this on a Mac. But if you're on a Windows machine, then you can look in the description section below. And I'll put a link to the timestamp where we start the installation for Windows. And that way you can skip ahead if you want. Or if you already have Python installed for your operating system, then I'll also put a link to the timestamp where both of these installations are complete so that you can skip to where we're ready to write some code. So for a Mac, Python usually comes pre-installed. To check if Python is pre-installed, then we can just open up our terminal. And within our terminal, we can say Python--version. Now we can see here that the default Python is Python 27. Now it used to be more controversial as to which version you want to use. But almost everyone is moving over to Python 3. And if you're learning Python, then you're definitely going to want to go with Python 3, unless you have a really good reason to do otherwise. So let's go ahead and install the latest version of Python 3. So to do this, we're just going to pull up an internet browser. And we're going to go to the Python website, which is here at Python.org. And from here, we can go to downloads. And we can see that it already detected that we're on a Mac and has offered up either Python 3 or Python 2. And we want to go with the latest version, Python 3.6. So that's going to download a PKG file. And we will click on this to go ahead and start the installation. Now this is a pretty standard walkthrough here. If you've installed software before, then a lot of this will look familiar. So we're just going to agree to some terms. You can change the install location if you want. I'm just going to leave that as the default. And you may need to put in your password to install this. Now once that's finished installing, it will place a Python 3.6 directory in your applications folder. And if we open up our applications folder and scroll down here a bit, then you can see I have an old version of Python 3.5 here. But it installed this Python 3.6. And if we open this up and look inside here, then we can see that we have this ID or IDLE application. And we'll come back to that in just a second. So now that we have Python 3.6 installed, let's go back to our terminal and check our Python version again. So if I run that, actually, let me close down the terminal and open this back up just so that we're sure that we're starting with a fresh slate. So now if I run that Python version again, then most likely you're going to see that it still says Python 27. Now the reason is because when we installed Python 3, it actually uses this Python 3 command instead. So if I instead use this Python 3 command and check that version, then we can see that we get Python 3.6 that we just installed. Now if we want the Python command to use Python 3, then one way we can do this is to create an alias. Now to do this, we can add a line to this dot bash profile file. And if you don't know what that is, then don't worry about it too much. This is just going to allow us to associate the Python command with Python 3. So you can use any editor to edit this file. But since I'm already in the terminal, I'm just going to go ahead and use nano. And nano is pretty easy for beginners. So I will say nano. Now this is in your home directory. So a tilde means your home directory and then a slash. Now this file is called bash underscore profile. So now let's go ahead and open that up. Now within this file, you might realize that I have some more content here than you do. And these are just some personal customizations that I have. But don't worry about any of this. If I go to the bottom here and let me make this just a little bit larger here. Now you should see that whenever you installed Python 3, that it actually added a few lines here at the bottom. And you should have these lines also. Now setting this path variable, like it's doing here, is what allows the Python 3 command to work. So we'll move down here below to the bottom and add an alias. Now to do this, all we have to do is say alias Python equals Python 3. And you want to make sure it looks exactly like this. No space between the equals or anything like that. So now to save this, we can just hit control X to close, hit Y to say that we want to save it, and then hit enter to keep that same file name. So now if we quit out of our terminal and open this back up. And now let's check that Python version again. So I'm going to do Python dash dash version. And now we can see that it's using Python 3.6. Now I probably should have mentioned this earlier, but you do not have to create that Python alias. If you wanted to, you could just use that Python 3 command to run all of your scripts. But I like to use this Python command. So that's why I personally like to create the alias. Okay, so now let's walk through how we install Python 3 for windows. Now, if you're on a Mac and want to skip through this part, and you can click on the timestamp in the description below, that skips forward to when both of these installations are complete. But this install for windows actually doesn't take very long at all. Okay, so to check if Python is already installed, we can open up our command prompt by going down here to start. And then search for CMD and let's open up that. And I'm going to make this font a little bit bigger so that we can see here. I think I can click on properties and font. And we'll go with something a little bit larger there. Okay, now to see if we have access to Python, we can just type in Python dash dash version. And most likely you'll see that this is not yet installed and get this Python is not recognized air. So to install this, we can just open up an internet browser and go to the Python website, which is python.org. And from here, we can click on downloads. And from this page, you can see that it's already detected that we are on windows and has offered up either Python 3 or Python 2. Now, if you're learning Python, then you're definitely going to go want to go with Python 3, unless you have a really good reason to do otherwise. So let's go ahead and go with this download of Python 3.6. So let's go ahead and run this download. And we should get this pop up. So I'm going to go ahead and run that. Now, this is an important step here. One thing that you're going to want to do is click this option to add Python 3.6 to your path. This will allow us to get by without going into the advanced system settings and setting this path manually. And adding that to your path will allow the Python command to work within the command prompt. So with that selected, now let's go ahead and just click through this installation. And it says that setup was successful. So now that Python is installed, let's come down here to our command prompt and open it back up. Actually, let's close this one down and start from scratch. So we'll open this back up, type in CMD and open up that command prompt again. And now we can make sure that that installed by typing in Python and then dash dash version. And you can see here that it says that we're working with Python 3.6. So that's good. Now, if we come down here and click on start and all programs, and we'll see that we have this Python 3.6 folder here that was installed with Python. Within this folder, we can see that we have a program called idle. And I'm going to come back to this idle program in just a second. So when I mention this program, then just remember that you can find it here within this Python 3.6 folder. So that is how we install Python for Windows. Now, I'm going to switch back to my native operating system on the Mac. But from this point on, Python is going to work the same for both operating systems. So everyone is going to be able to follow along. OK, so now I'm just going to go ahead and minimize that. OK, so now that we have Python installed, now we can begin and go ahead and write our first bit of code by opening up either our terminal or our command prompt. And I'll just close this installation window down in the back here and center this. OK, so now within the terminal or command prompt, if we just type in Python, then this will open what's called an interactive prompt. And we can see that it shows that we're using Python 3.6. Now, the interactive prompt allows us to write one line of Python at a time. So for example, for a Hello World application, then we could simply write print Hello World. And we can see that it prints that out. And we can also set variables. So I could say X is equal to equal to 10. And if I print out X, then we can see that we get 10. Now this interactive prompt is OK for testing Python commands, but we really want to have a Python file where we can write multiple lines and run an entire script. So let's exit this interactive prompt. And we can do that by typing exit and then opening close parentheses. So to create a Python file, we're going to need some kind of plain text editor. When we downloaded Python, it came with an editor called idle. So let's open up that idle program. So again, on Windows, that's in the Python 3.6 folder that we opened up earlier. And on the Mac, it's just down here in our applications. And we can go ahead and open this up. So I'm going to go ahead and make the font a little bit bigger here by going to my preferences just so that everyone can see. And I'll bump this up to 18 or so. OK, I think that's good. Now by default, when we open up idle, this is just another interactive prompt where we can write one line at a time. And you can usually tell when you're at an interactive prompt because of these three arrows here. So to create an actual file, we can click on file and new file. Now this will create a new file where we can write multiple lines of Python and actually make a script. So for our first script, let's just print out hello world like we did before. We can do that by calling the print function and then these opening and closing parentheses and then either single or double quotes and then typing in hello world. Now we're going to want to save this file. So we can save this by clicking on file and then save. And I'm going to call this intro.py. And I'm just going to save this to my desktop. So now I'll go ahead and save that. So now to run the Python file that we just created, we can go back to our terminal or our command prompt. And from here, we can type in Python. And then we want to type in the name of the file that we want to run. Now this is relative to the directory that we're currently in. So if we're in our home folder and you saved it to your desktop, then that should be in desktop. And then the name of that file is intro.py. So if we run that, then you can see that it printed out hello world. So we just ran our first Python program. Now I still have this Python file up over here. And real quick, let me show you how to do a single inline comment and Python. Because I'll be using these inline comments throughout these tutorials and don't want them to throw you off. So in my script here, if I wanted to write a description of what's going on, then I could add a comment. And to do this, we can just start up here at the top line. And I'm going to go ahead and write a comment of what we're doing. So it starts with the Pound sign and then our comment. So I'll just say print a welcome message. Now if I go ahead and save that file and then run this again from my desktop, then you can see that it didn't do anything to our script. It still just prints out hello world. So when we actually run our Python programs, these comments are ignored. It's only there for the developer and the programmer to actually see what's going on. Now you don't need anything fancy to run these Python scripts. So if you wanted to, then you could follow through all of my videos using this idle application like we have running here. And then running the script from the command line. But if you plan on doing a lot of Python programming, then you'll likely want to upgrade to a better editor. Now you can use any kind of plain text text editor that you want. You can even use some command line editors like VIM or EMAX if you'd like. Some of the most popular editors and I have some of these pulled up and the browser here. So one very popular editor is sublime text and that's at sublimetext.com. Another popular text editor is Adam and that's at Adam.io. And a very popular IDE is the JetBrains pie charm IDE. So sublimetext and Adam are text editors, but with a lot of extra functionality built in. And pie charm is a full blown IDE. And that will give you a lot of extra features that you might not find in other editors like the ability to debug a running application and things like that. Now in this series of videos, I'm going to be using sublime text. Now I have a full video on how I set up and customize my sublime text. And I also have a full video on how to set up and customize Adam. So if you want to use either of those editors, then I highly recommend watching those videos. And I'll leave links to those in the description section below. Now one nice thing about using one of these editors is that you can run Python from directly within the editor. So I have the same intro.py file that we just created pulled up here in sublime text. And I can run this by going to tools and build where we could have just used that keyboard shortcut. But you can see that if we run that, then we get the same hello world output that we got when we ran this file from our command line. So to follow along with these videos, you can use the idle application and use the command line to run those scripts, or you can set up one of these other text editors. The choice is completely up to you. Okay, so I think that is going to do it for this video. In this video, we walked through how to install Python on both Mac and Windows. We looked at how to run Python interactively within the terminal or command line. And we also saw how to create a Python file and execute that script. So in the next video, we'll start learning about variables and data types. And specifically, we're going to look at the string data type and everything that we can do with those. But if anyone has any questions about what we covered in this video, then feel free to ask in the comment section below and I'll do my best to answer those. Now, if you enjoy these tutorials and would like to support them, then there are several ways you can do that. These easiest ways to simply like the video and give it a thumbs up. And also, it's a huge help to share these videos with anyone who you think would find them useful. And if you have the means, you can contribute through Patreon. And there's a link to that page in the description section below. Be sure to subscribe for future videos and thank you all for watching."
+}

@@ -1,0 +1,2238 @@
+{
+    "chunks": [
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 0.0,
+            "end": 1.72,
+            "text": " Hey there, how's it going everybody?"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1.72,
+            "end": 5.24,
+            "text": " In this video, I'd like to walk through how to set up a Python development environment"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 5.24,
+            "end": 6.48,
+            "text": " in Sublime Text."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 6.48,
+            "end": 11.6,
+            "text": " Now I get a lot of requests to show how I have my development environment set up and also"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 11.6,
+            "end": 16.56,
+            "text": " what packages I have installed and what settings I use and also how I run Python from"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 16.56,
+            "end": 18.04,
+            "text": " within Sublime Text."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 18.04,
+            "end": 22.48,
+            "text": " Now I've actually done a basic walkthrough of setting up Sublime Text in a previous"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 22.48,
+            "end": 27.16,
+            "text": " video, but that's actually more geared towards web development back when my full time job"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 27.16,
+            "end": 29.48,
+            "text": " was doing front-end JavaScript work."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 29.48,
+            "end": 33.24,
+            "text": " Now that video is also pretty old now and there are a few things that are now done"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 33.24,
+            "end": 34.24,
+            "text": " differently."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 34.24,
+            "end": 38.24,
+            "text": " So I'm just going to completely uninstall Sublime Text and walk through the entire process"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 38.24,
+            "end": 39.24,
+            "text": " from scratch."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 39.24,
+            "end": 44.6,
+            "text": " And this time instead, focusing on setting up an environment for Python development."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 44.6,
+            "end": 46.88,
+            "text": " So with that said, let's go ahead and get started."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 46.88,
+            "end": 51.96,
+            "text": " So I've already completely deleted Sublime Text from my machine and now I'm over here"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 51.96,
+            "end": 55.08,
+            "text": " at the Sublime Text 3 download page."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 55.12,
+            "end": 59.72,
+            "text": " Now the first thing usually people ask me about Sublime Text is whether or not it is"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 59.72,
+            "end": 60.72,
+            "text": " free."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 60.72,
+            "end": 66.36,
+            "text": " And you can see here on their download page, that Sublime Text may be downloaded and"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 66.36,
+            "end": 68.28,
+            "text": " evaluated for free."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 68.28,
+            "end": 72.52,
+            "text": " However, a license must be purchased for continued use and there's currently no enforced"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 72.52,
+            "end": 74.36,
+            "text": " time limit for the evaluation."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 74.36,
+            "end": 78.84,
+            "text": " So basically what that means is that Sublime Text is free to download and use for an"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 78.84,
+            "end": 80.64,
+            "text": " unlimited amount of time."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 80.64,
+            "end": 84.52,
+            "text": " But if you don't purchase a license, then you will occasionally get a notice asking you"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 84.52,
+            "end": 85.92,
+            "text": " to make a purchase."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 85.92,
+            "end": 89.8,
+            "text": " So I've personally bought a license, but it's not 100% necessary."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 89.8,
+            "end": 92.08,
+            "text": " So you don't need one to do this walk through."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 92.08,
+            "end": 95.56,
+            "text": " It's walk through this video or to use Sublime Text for as long as you want."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 95.56,
+            "end": 97.64,
+            "text": " Okay, so let's go ahead and download Sublime Text."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 97.64,
+            "end": 101.96,
+            "text": " So I'm going to download this for my operating system and I'm on a Mac."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 101.96,
+            "end": 105.16,
+            "text": " But if you're on Windows or Linux, then you'll want to install the version for your"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 105.16,
+            "end": 106.16,
+            "text": " system."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 106.16,
+            "end": 108.56,
+            "text": " Okay, so now that is finished downloading."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 108.56,
+            "end": 111.75999999999999,
+            "text": " I'm going to go ahead and open this."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 111.76,
+            "end": 116.2,
+            "text": " And on a Mac, I just have to drag this into my applications folder."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 116.2,
+            "end": 120.04,
+            "text": " But on another operating system, you might have to walk through a quick installation."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 120.04,
+            "end": 124.88000000000001,
+            "text": " Okay, so now let's go ahead and open up that fresh installation of Sublime Text."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 124.88000000000001,
+            "end": 130.96,
+            "text": " Now I have a sample Python module here that I'm going to use just so we have something"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 130.96,
+            "end": 133.64000000000001,
+            "text": " to run within Sublime."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 133.64000000000001,
+            "end": 137.16,
+            "text": " So let me go ahead and drag this over real quick."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 137.72,
+            "end": 144.16,
+            "text": " Okay, now I'll just go ahead and maximize this here and open up this test module."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 144.16,
+            "end": 147.56,
+            "text": " So this is a sample class that I use for my object-oriented series."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 147.56,
+            "end": 150.28,
+            "text": " Now if you don't know what this code is doing, then don't worry about it."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 150.28,
+            "end": 154.35999999999999,
+            "text": " I just wanted something that we can run within Sublime and also something with classes and"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 154.35999999999999,
+            "end": 158.07999999999998,
+            "text": " functions so that we can see the difference between the different color schemes."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 158.07999999999998,
+            "end": 162.07999999999998,
+            "text": " So let me go ahead and make this big enough so that everyone can see here."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 162.07999999999998,
+            "end": 167.12,
+            "text": " Okay, so at this point, you can run Python programs using the automatic build system."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 167.36,
+            "end": 171.56,
+            "text": " So if I wanted to run this code, then I could just come up here to tools."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 171.56,
+            "end": 175.16,
+            "text": " And if I wanted to see the build systems, then I could just hover over that."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 175.16,
+            "end": 177.20000000000002,
+            "text": " And you can see that it's set to automatic."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 177.20000000000002,
+            "end": 181.24,
+            "text": " Now I don't really use the automatic build system anymore, but we'll get to that later."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 181.24,
+            "end": 186.8,
+            "text": " Now if you wanted to try to run this Python code, then you could just come down here to build."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 186.8,
+            "end": 191.44,
+            "text": " And if you're on a Mac, then you can see that the shortcut for that is command B."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 191.44,
+            "end": 193.48000000000002,
+            "text": " So I'm going to go ahead and run that."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 193.72,
+            "end": 198.44,
+            "text": " Now with this automatic build system, mine has some weird characters here at the top."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 198.44,
+            "end": 201.2,
+            "text": " And that's because it has a conflict with one of my not files."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 201.2,
+            "end": 205.2,
+            "text": " You can just ignore that because you're probably not going to have anything like that."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 205.2,
+            "end": 208.64,
+            "text": " But it does run the code from our file here at the bottom."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 208.64,
+            "end": 214.72,
+            "text": " And like I said, yours will most likely just run the print statements without all that other junk at the top."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 214.72,
+            "end": 218.16,
+            "text": " But I'll talk more about build systems towards the end of this video."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 218.16,
+            "end": 223.44,
+            "text": " Okay, so this is just a basic fresh installation of Sublime Text where we can run some simple code."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 223.92,
+            "end": 227.4,
+            "text": " So let's go ahead and customize this a bit and add some extra functionality."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 227.4,
+            "end": 232.07999999999998,
+            "text": " So I'll show you how I set this up and how you're used to seeing this in my videos."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 232.07999999999998,
+            "end": 234.96,
+            "text": " So first of all, we're going to want to install package control."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 234.96,
+            "end": 240.68,
+            "text": " Now it used to be that you had to do this manually and copy and paste a long command into your Sublime Text terminal."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 240.68,
+            "end": 243.4,
+            "text": " But after one of the updates, I'm not sure which one."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 243.4,
+            "end": 247.12,
+            "text": " But they added the ability to do this directly through Sublime Text."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 247.12,
+            "end": 252.88,
+            "text": " And I'm sure that they did this because package control is so popular and they wanted to make this as easy as possible."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 253.12,
+            "end": 259.12,
+            "text": " So package control allows us to install third party packages that add functionality to Sublime Text."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 259.12,
+            "end": 266.12,
+            "text": " So we can open our command palette by going to tools and then clicking here on command palette."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 266.12,
+            "end": 270.04,
+            "text": " And the shortcut on the Mac you can see here is command shift P."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 270.04,
+            "end": 273.36,
+            "text": " And I'll probably use that shortcut for the rest of this video."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 273.36,
+            "end": 278.0,
+            "text": " Now once we have that command palette open, then let's just type in install."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 278.0,
+            "end": 281.6,
+            "text": " And you can see that the top option here is install package control."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 281.6,
+            "end": 283.68,
+            "text": " So let's go ahead and click on that."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 283.68,
+            "end": 292.04,
+            "text": " And if we wait for just a second there, then it should pop up with this package control was successfully installed pop up."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 292.04,
+            "end": 293.08000000000004,
+            "text": " Once that is finished."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 293.08000000000004,
+            "end": 295.12,
+            "text": " So let's go ahead and exit out of that."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 295.12,
+            "end": 299.20000000000005,
+            "text": " Okay, so after you get that notification, we should be able to install packages."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 299.20000000000005,
+            "end": 302.8,
+            "text": " So let's open up that same command palette as before."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 302.8,
+            "end": 305.36,
+            "text": " So on Mac that was command shift P."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 305.36,
+            "end": 308.04,
+            "text": " And now let's just type in install."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 308.12,
+            "end": 310.96000000000004,
+            "text": " And you can see that the first option here is install package."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 310.96000000000004,
+            "end": 312.68,
+            "text": " So I'm going to go ahead and select that."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 313.16,
+            "end": 318.40000000000003,
+            "text": " So the first packages that I'm going to want to install are my themes and color schemes that I use."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 318.40000000000003,
+            "end": 322.92,
+            "text": " Now if you explore around different packages, then you might notice color schemes and themes."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 322.92,
+            "end": 329.44,
+            "text": " The difference between a color scheme and a theme is that the color schemes change the color of your syntax and things like that."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 329.44,
+            "end": 333.52000000000004,
+            "text": " And the theme changes the entire look and interface of Sublime Text."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 333.52000000000004,
+            "end": 337.6,
+            "text": " So if you like this interface, but just want to change the color of your code,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 337.72,
+            "end": 339.64000000000004,
+            "text": " then you could try different color schemes."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 339.64000000000004,
+            "end": 343.16,
+            "text": " But I've been using the same theme and color scheme for some time now."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 343.16,
+            "end": 344.40000000000003,
+            "text": " And I really like that."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 344.40000000000003,
+            "end": 347.28000000000003,
+            "text": " And you can look around at different ones to see what you like."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 347.28000000000003,
+            "end": 352.88,
+            "text": " But a color scheme that I like is called pre-done and the theme that I like is called material."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 352.88,
+            "end": 355.28000000000003,
+            "text": " So I'm going to go ahead and install both of those."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 355.28000000000003,
+            "end": 358.96000000000004,
+            "text": " So to install pre-done, I'm just going to type in pre-done here."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 358.96000000000004,
+            "end": 361.88,
+            "text": " And you'll see that that pops up as the first option."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 361.88,
+            "end": 364.6,
+            "text": " So I'm just going to go ahead and click on that to install it."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 364.6,
+            "end": 368.64000000000004,
+            "text": " And if you look in the bottom left, you can see that it says that it's installing pre-done."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 368.64000000000004,
+            "end": 371.24,
+            "text": " So most of these packages install pretty quickly."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 371.24,
+            "end": 375.64000000000004,
+            "text": " Now after you install a package, then some of them pop up with these read-me files,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 375.64000000000004,
+            "end": 377.64000000000004,
+            "text": " giving you more information."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 377.64000000000004,
+            "end": 386.68,
+            "text": " So you can see here that this theme popped up a read-me and gives us some activation instructions and additional recommended settings and things like that."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 386.68,
+            "end": 391.48,
+            "text": " Now I'm only going to be using the pre-done color scheme and not the entire theme."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 391.56,
+            "end": 397.8,
+            "text": " So to install the theme that I'm going to open up my command palette again and install another package."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 397.8,
+            "end": 400.76,
+            "text": " And this is called material theme."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 400.76,
+            "end": 406.12,
+            "text": " So if I just type in material, it doesn't pop up all the way, but material theme is the one that we want."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 406.12,
+            "end": 408.68,
+            "text": " And now that's the top one here. So I'm going to go ahead and install that."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 409.72,
+            "end": 412.28000000000003,
+            "text": " Okay, so that material theme has finished installing."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 412.28000000000003,
+            "end": 418.12,
+            "text": " And it usually pops up another read-me file just like the pre-done read-me, but for some reason it didn't this time."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 418.2,
+            "end": 422.36,
+            "text": " But that's okay because I'm going to show you all the settings that I personally use."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 422.36,
+            "end": 430.04,
+            "text": " And I've kind of mixed and matched the recommended settings for both of these packages and also have some additional settings that I personally like to have set as well."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 430.04,
+            "end": 435.48,
+            "text": " And I have these available on my GitHub page and I'll put a link to this in the description section below."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 435.48,
+            "end": 439.8,
+            "text": " A lot of people have been asking me to put more things up on my personal GitHub page lately,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 439.8,
+            "end": 442.36,
+            "text": " so I'm going to try to start putting everything up there."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 442.36,
+            "end": 447.32,
+            "text": " So if I pull up my GitHub page here, I've already got it pulled up here within Chrome."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 447.4,
+            "end": 453.8,
+            "text": " And so my sublime text settings are a little buried down here in my dot files and knit folder."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 453.8,
+            "end": 457.88,
+            "text": " But like I said, I'll have a link to this page directly in the description section."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 458.52,
+            "end": 462.68,
+            "text": " So the first settings that I'm going to change here are my general sublime text settings."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 462.68,
+            "end": 468.12,
+            "text": " And these are located within this preferences dot sublime settings file here."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 468.12,
+            "end": 470.03999999999996,
+            "text": " So I'm going to go ahead and click on that."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 470.03999999999996,
+            "end": 476.28,
+            "text": " And I'll go over these in a minute, but for now I'm just going to go ahead and copy all of these and place these into"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 476.35999999999996,
+            "end": 478.35999999999996,
+            "text": " sublime. So I'm going to copy those."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 478.35999999999996,
+            "end": 484.67999999999995,
+            "text": " And now within sublime text, I'm going to click up here on sublime and then preferences and then settings."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 484.67999999999995,
+            "end": 490.91999999999996,
+            "text": " Now that's how you get there on a Mac. I believe on Windows, those preferences might be under the file."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 490.91999999999996,
+            "end": 496.52,
+            "text": " But I'm not entirely sure. Now when I open up the sublime settings, it opens up two different files here."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 496.52,
+            "end": 501.4,
+            "text": " And this confuses some people. So on the left, we have our default settings."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 501.4,
+            "end": 503.88,
+            "text": " And on the right, we have our user settings."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 503.96,
+            "end": 509.15999999999997,
+            "text": " Now you only want to make changes to the user settings because the default settings can get overwritten"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 509.15999999999997,
+            "end": 514.28,
+            "text": " when we do updates and things like that. So within my user settings over here on the right,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 514.28,
+            "end": 519.72,
+            "text": " I'm going to go ahead and erase everything and then just paste in what I copied over from my"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 519.72,
+            "end": 525.32,
+            "text": " GitHub page. Okay. So now when I save these settings, then you're going to see the theme change the"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 525.32,
+            "end": 531.16,
+            "text": " entire interface. So if I save that, then you can see that that entire interface looks different now."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 531.3199999999999,
+            "end": 536.92,
+            "text": " Now usually after I make a lot of changes to any settings, I usually like to restart sublime text"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 536.92,
+            "end": 541.7199999999999,
+            "text": " just to make sure that all those changes take effect. So let's go ahead and quit out of sublime"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 541.7199999999999,
+            "end": 548.68,
+            "text": " text and then open this backup. And we may need to quit out of these settings and reopen those"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 548.68,
+            "end": 554.36,
+            "text": " when we open sublime text back up to. Okay. So now let's go over some of these settings that I set."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 554.36,
+            "end": 558.52,
+            "text": " And like I said, these are my personal preferences. So you can tweak these anyway you like."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 559.48,
+            "end": 564.92,
+            "text": " Now a few of these are suggested settings that came with the packages. So for example here,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 564.92,
+            "end": 570.4399999999999,
+            "text": " we have the theme is set to material theme and I like the darker theme for that. And the color scheme,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 570.4399999999999,
+            "end": 575.48,
+            "text": " like I said, is that pre-dont theme. And then these are just some additional theme settings that I"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 575.48,
+            "end": 581.56,
+            "text": " like to have set here. The graphite color and the compact sidebar. Now for the font face,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 581.56,
+            "end": 587.0,
+            "text": " I use source probe pro. And that is available for free on Google fonts. And I'll leave a link to"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 587.0,
+            "end": 592.04,
+            "text": " that in the description section below as well. Now I have the font size set really large because"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 592.04,
+            "end": 597.0,
+            "text": " I do these videos. But when I'm working on personal projects, I usually take that down a bit."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 597.0,
+            "end": 602.36,
+            "text": " Okay. So I'm not going to go over all of these, but let's see if any of these really pop out to me here."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 603.16,
+            "end": 609.8,
+            "text": " So this skull prep passed the end. I like to have that set to true. Because if that's not set to true,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 609.8,
+            "end": 614.76,
+            "text": " then once you get to the end of a file, then it doesn't let you scroll past it kind of like over here."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 614.84,
+            "end": 619.8,
+            "text": " With that set to true, it just lets you scroll past and I find that useful. Also here I have my"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 619.8,
+            "end": 626.6,
+            "text": " Translate tabs to spaces set to true. And that's just so everything stays consistent, even when I use tabs."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 627.0,
+            "end": 633.48,
+            "text": " Now I've got my show definitions and show errors and line set to false because I don't really"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 633.48,
+            "end": 637.96,
+            "text": " like things popping up and getting getting in my way when I'm coding. Now if you want more of an"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 637.96,
+            "end": 643.64,
+            "text": " IDE type of feel, then maybe you want those set to true. Okay. So that's a quick look."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 643.64,
+            "end": 647.48,
+            "text": " I'm going to set up my sublime settings. Now you can always go over here to the default settings"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 647.48,
+            "end": 651.88,
+            "text": " and look at everything that is available for you. And also they have a lot of good comments here"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 651.88,
+            "end": 657.64,
+            "text": " that show you what those options mean. So if you want to read through there, then you can figure"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 657.64,
+            "end": 663.8000000000001,
+            "text": " out if you want to change some of these around to your own personal preferences. Okay. So now let's go ahead"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 663.88,
+            "end": 669.56,
+            "text": " and get moving along and installing some more packages. And some of these we're going to move"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 669.56,
+            "end": 674.52,
+            "text": " through fairly quickly. So I'm going to close that down. And now I'm going to open up my"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 674.52,
+            "end": 679.8,
+            "text": " Compact command palette again. And like I said before, you can click on tools and command palette"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 679.8,
+            "end": 685.3199999999999,
+            "text": " or you can use that keyboard shortcut. Now I'm going to type in and install package. Now one"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 685.3199999999999,
+            "end": 691.56,
+            "text": " package I like is called bracket highlighter. If I type in bracket, we can see it down here bracket"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 691.64,
+            "end": 696.1999999999999,
+            "text": " highlighter. I'm going to install that. And after that finishes installing, it'll pop up a small"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 696.1999999999999,
+            "end": 702.04,
+            "text": " read me. Now basically what this does is it helps you keep track of where certain brackets begin and"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 702.04,
+            "end": 709.9599999999999,
+            "text": " end. So if I have a set of brackets up here that spans multiple lines, then you'll see when I click"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 709.9599999999999,
+            "end": 716.04,
+            "text": " on the opening or closing brace, it'll show you the other brace over here and the gutter where"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 716.04,
+            "end": 720.52,
+            "text": " that begins or ends. And it's extremely useful in languages that use a lot of braces like"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 720.52,
+            "end": 726.76,
+            "text": " JavaScript. But I find it useful in Python from time to time too, especially since it underlines"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 726.76,
+            "end": 732.4399999999999,
+            "text": " the other bracket. So you can more easily see if you haven't closed something off properly or not."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 732.4399999999999,
+            "end": 737.24,
+            "text": " So now let's go ahead and get rid of those and install another package."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 738.1999999999999,
+            "end": 745.64,
+            "text": " Now another package that I find useful is sidebar enhancements. Now if I do a secondary click over here"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 745.64,
+            "end": 752.12,
+            "text": " in my sidebar without this installed, then you can see that the options are pretty limited. We just have"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 752.12,
+            "end": 757.48,
+            "text": " new file, new folder, things like that. So now let's install sidebar enhancements."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 760.52,
+            "end": 765.4,
+            "text": " And once that's finished installing, if I click over here and do a secondary click in my sidebar"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 765.4,
+            "end": 771.24,
+            "text": " now, then you'll see that we have a lot more options for searching and opening files and things like that."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 771.24,
+            "end": 777.4,
+            "text": " And I find these new options very useful. Okay, so now let's install a package that's a very"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 777.4,
+            "end": 784.44,
+            "text": " Python specific. So this adds a lot of Python functionality to sublime text. Now this will allow you"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 784.44,
+            "end": 791.32,
+            "text": " to set up code lending and auto formatting, the ability to jump to function definitions and things like that."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 791.32,
+            "end": 798.76,
+            "text": " Now this package is called, let me click install package. And this package is called anaconda."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 798.84,
+            "end": 803.4,
+            "text": " So I'm going to go ahead and install that. Now this is different from the anaconda Python"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 803.4,
+            "end": 809.24,
+            "text": " distribution from continual analytics. This is just a sublime text package with the same name."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 809.24,
+            "end": 813.8,
+            "text": " So let's install that and I'll show you a few of the specific settings that I use with that"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 813.8,
+            "end": 819.24,
+            "text": " anaconda package. Now if you're ever unsure if you're installing the correct package or not,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 819.24,
+            "end": 824.6,
+            "text": " then a lot of these have links to the GitHub pages as well. So you can always go to those pages"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 824.76,
+            "end": 828.28,
+            "text": " to make sure that you're installing what you think you're installing. Okay, so now that we have"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 828.28,
+            "end": 832.84,
+            "text": " this installed, let me show you some of the settings that I use specifically with this package. Now I'm"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 832.84,
+            "end": 840.6800000000001,
+            "text": " going to pull back up my GitHub page here and if I go back a page, then you can see that I have anaconda"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 840.6800000000001,
+            "end": 845.48,
+            "text": " sublime settings here as well. So I'm going to go ahead and click on that. Now there's a lot less"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 845.48,
+            "end": 850.36,
+            "text": " personal settings that I have here than my general sublime settings. So I'm just going to go ahead"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 850.36,
+            "end": 856.36,
+            "text": " and do the same thing and copy these. And now we want to access the anaconda settings within"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 856.36,
+            "end": 864.36,
+            "text": " sublime text. Now to get here we can go to sublime preferences, package settings, anaconda,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 864.36,
+            "end": 870.6800000000001,
+            "text": " and then within anaconda I'll go to settings. Actually I'm going to open up settings default."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 870.6800000000001,
+            "end": 876.6,
+            "text": " And then I'm also going to go to that same place preferences, package settings, anaconda,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 876.6800000000001,
+            "end": 881.08,
+            "text": " and I'm also going to open up the settings user. Now I'm going to go ahead and set some"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 881.08,
+            "end": 887.0,
+            "text": "lime text into split screen modes that we can see both of these and on amack that is command option"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 887.0,
+            "end": 892.6,
+            "text": " 2. And I'm sorry I'm not sure what that keyboard shortcut is on Windows. Now just like with our"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 892.6,
+            "end": 898.2,
+            "text": " general settings, we don't want to change the default settings. We only want to change our user settings"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 898.2,
+            "end": 904.12,
+            "text": " because the default settings can be overwritten when we do updates and the user settings will always"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 904.12,
+            "end": 908.68,
+            "text": " remain what we put in that file. So we want to make our changes to the user settings."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 908.68,
+            "end": 913.48,
+            "text": " So the user settings are currently blank. So I'm going to go ahead and paste in what I got from"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 913.48,
+            "end": 918.12,
+            "text": " the GitHub file and then I'm going to go ahead and save those. Now just a quick side note. If you"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 918.12,
+            "end": 923.32,
+            "text": " want to change settings for any other packages, then the same place that we located the anaconda"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 923.32,
+            "end": 927.64,
+            "text": " settings, that's where you can locate settings for other packages as well. And those were within"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 927.64,
+            "end": 932.52,
+            "text": " package settings. But anaconda are the ones that we're going to change right now. Now just like my"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 932.52,
+            "end": 937.64,
+            "text": " general settings, when I save a lot of changes to the settings, I usually like to restart sublime"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 937.64,
+            "end": 942.92,
+            "text": " text just to make sure that everything takes effect correctly. I don't think you have to always do that,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 942.92,
+            "end": 948.1999999999999,
+            "text": " but I do it just in case. Okay, so we just restarted that. Now let's go ahead and take a look at the"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 948.1999999999999,
+            "end": 954.36,
+            "text": " settings. Now there isn't a whole lot here. Basically, I'm saying that I want auto formatting turned"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 954.36,
+            "end": 960.04,
+            "text": " on and what this does is it will auto format your code to be Pepeate compliant if possible."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 960.4399999999999,
+            "end": 967.0799999999999,
+            "text": " I like this because it keeps my code consistent. So for example, if I go here to my test module"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 967.0799999999999,
+            "end": 975.16,
+            "text": " and I put some extra lines here between the methods and the properties and then I save this."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 975.16,
+            "end": 981.9599999999999,
+            "text": " Then you can see as soon as I save it, it formatted back to the proper Pepeate compliant settings there."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 982.36,
+            "end": 987.56,
+            "text": " Okay, so back to the settings. I also have some auto formatting ignores in here."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 988.52,
+            "end": 996.3599999999999,
+            "text": " Now I actually don't remember what E309 is, but I do remember that the E501 is for maximum line length"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 996.3599999999999,
+            "end": 1001.9599999999999,
+            "text": " allowed. Now I should probably keep my lines shorter when coding, but I go over that limit a lot,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1001.9599999999999,
+            "end": 1007.4,
+            "text": " and I don't like warnings to pop up all the time. So if you have any auto formatting or Pepeate"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1007.4,
+            "end": 1012.1199999999999,
+            "text": " warnings that you want to ignore, then you can just put those within the auto formatting nor and the"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1012.1199999999999,
+            "end": 1017.4,
+            "text": " Pepeating nor. Now really other than that, I just have some linear settings here that are turned off."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1017.48,
+            "end": 1021.9599999999999,
+            "text": " Now the reason that I have those turned off is because it already marks the errors in the gutter,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1021.9599999999999,
+            "end": 1026.84,
+            "text": " and that's good enough for me, and also this is less intrusive with these turned off."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1027.72,
+            "end": 1034.2,
+            "text": " So what I mean that it marks those in the gutter. So let's say for example, that I make a for loop"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1034.2,
+            "end": 1040.2,
+            "text": " here. So I'll just do four numb in and then do a list of one, two, three, four. And I'm going to"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1040.2,
+            "end": 1045.72,
+            "text": " forget to put a colon here, and then I'm just going to print and instead of printing numb,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1045.8,
+            "end": 1050.04,
+            "text": " I'm going to print in, so I'm going to have the wrong variable name there, and I'll save that."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1050.04,
+            "end": 1055.72,
+            "text": " So you can see with the linting that this anaconda package provides that it pops up with a ball here"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1055.72,
+            "end": 1061.88,
+            "text": " in the gutter telling me that something looks wrong. Now if I click anywhere in this line and look"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1061.88,
+            "end": 1065.64,
+            "text": " at the bottom left, I'm sorry if this is a little small for your screen. I don't know how to make this"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1066.3600000000001,
+            "end": 1072.3600000000001,
+            "text": " larger, but down here it says invalid syntax. Now after looking at that line for a little bit,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1072.36,
+            "end": 1077.32,
+            "text": " then you'll probably notice that the colon is missing. So we'll go ahead and add that in and save it."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1077.8,
+            "end": 1083.08,
+            "text": " And now the warning that pops up down here is that we're supposed to have another line in between"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1083.08,
+            "end": 1089.08,
+            "text": " our class and the rest of the code. So let's go ahead and save that. Now we have one more ball over here"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1089.08,
+            "end": 1095.3999999999999,
+            "text": " in the gutter, and if I click on that line, then it says undefined name in. So then we'll realize that"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1095.3999999999999,
+            "end": 1100.28,
+            "text": " instead of in, that's supposed to be numb. And then when I save that, you can see that the rest of"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1100.28,
+            "end": 1105.48,
+            "text": " those go away. So it's nice having that linter watching everything in the background because we all"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1105.48,
+            "end": 1110.12,
+            "text": " make dumb mistakes like that, and it's nice to have something that points those out. Now the reason"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1110.12,
+            "end": 1117.0,
+            "text": " that I opened the default settings for anaconda here is just like with the general sublime settings,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1117.8799999999999,
+            "end": 1123.24,
+            "text": " it's nice to be able to look through all of the options that you have available, and also all"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1123.24,
+            "end": 1129.8,
+            "text": " of the documentation of what each of these options do. So you can read through and know exactly"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1129.8,
+            "end": 1134.9199999999998,
+            "text": " what changes will do what. And like I said, these are just my personal preferences. So I'd recommend"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1134.9199999999998,
+            "end": 1140.76,
+            "text": " you come in and kind of read around and try some different things for yourself and set this up how"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1140.76,
+            "end": 1145.8,
+            "text": " you prefer to have it set up in your sublime text. Okay, so now that we're done with those settings,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1145.8,
+            "end": 1152.28,
+            "text": " I'm going to go ahead and make this non-split screen again. And to do that, I hit command option"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1152.28,
+            "end": 1158.28,
+            "text": " and one to make this one pane. And now I'm going to go ahead and close down all of the other windows"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1158.28,
+            "end": 1164.04,
+            "text": " or tabs that we have open here and just have my test module here. Now as far as the packages that I"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1164.04,
+            "end": 1169.72,
+            "text": " install, that's basically it. Now I also mentioned that I'd go over build systems real quick, and I think"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1169.72,
+            "end": 1174.36,
+            "text": " that if you're going to be working on multiple projects, then you should become more familiar with how"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1174.36,
+            "end": 1179.96,
+            "text": " these work. Now like I said before, this is currently set up as the automatic build system,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1179.96,
+            "end": 1185.32,
+            "text": " which runs your script with a default Python on your machine. But if you want to use different versions"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1185.32,
+            "end": 1190.2,
+            "text": " of Python or virtual environments, then you'll need to set up multiple build systems. Now I'm not"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1190.2,
+            "end": 1194.9199999999998,
+            "text": " going to go in depth about build systems in this video because I have a video specifically about"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1194.9199999999998,
+            "end": 1199.32,
+            "text": " build systems. And I'll link to that in the description section below. But I will show the quick"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1199.32,
+            "end": 1206.04,
+            "text": " process of how to set up a basic Python version 2 and Python version 3 build system. Now I also have"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1206.04,
+            "end": 1211.1599999999999,
+            "text": " these available on my GitHub page as well. So I'm going to go ahead and pull those up and go back."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1211.24,
+            "end": 1218.92,
+            "text": " And you can see that I have a Python sublime build system for Python 2 7 and one also for Python"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1218.92,
+            "end": 1224.6000000000001,
+            "text": " 3 5. I'm going to open these both up in their own tabs. So you can see these files are very small"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1224.6000000000001,
+            "end": 1232.68,
+            "text": " and this one has the path to Python 2 7 and this one has the path to Python 3 5. Now like I said,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1232.68,
+            "end": 1237.48,
+            "text": " I'm not going to go in depth as to what these build systems do. I have a separate video on that."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1237.56,
+            "end": 1242.92,
+            "text": " But for now, I'm just going to go ahead and copy this code from this Python 2 build system."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1242.92,
+            "end": 1248.52,
+            "text": " And now within sublime text, I'm going to go up here to tools and build system and then down here"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1248.52,
+            "end": 1255.24,
+            "text": " to new build system. And now within here, I'm just going to paste the code that I grabbed from"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1255.24,
+            "end": 1262.92,
+            "text": " that GitHub page. Now within here, I'll go ahead and save this and I'm going to save this as Python"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1262.92,
+            "end": 1269.16,
+            "text": " 2 7 dot sublime build. Now be sure that you leave that sublime build extension on there."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1269.16,
+            "end": 1273.0,
+            "text": " You don't want to accidentally remove that. So I'm going to go ahead and save that."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1273.8000000000002,
+            "end": 1277.96,
+            "text": " Now this pop up that I just received here. Now these are what you'll get from time to time."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1277.96,
+            "end": 1282.92,
+            "text": " If you haven't purchased a license for sublime text. So like I said, you can use sublime text for an"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1282.92,
+            "end": 1287.96,
+            "text": " unlimited amount of time. But if you don't purchase a license, then you'll get these popups from time to time."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1287.96,
+            "end": 1292.2,
+            "text": " So for now, I'm just going to go ahead and hit cancel on that. Okay. So now we just created our"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1292.28,
+            "end": 1299.24,
+            "text": " Python 2 7 build system. Now let's do the same thing for Python 3 5. So I'm going to open up my"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1300.3600000000001,
+            "end": 1305.72,
+            "text": " GitHub page here and copy those settings for the Python 3 5 build system."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1305.72,
+            "end": 1309.48,
+            "text": " Then I'm just going to go through the same process. I'm going to go to tools build system,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1310.1200000000001,
+            "end": 1317.64,
+            "text": " new build system and paste all of that code in there and save that. Now be careful not to overwrite"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1317.72,
+            "end": 1325.16,
+            "text": " the sublime build extension. We just want to call this Python 3.5 and save that. So now that we've saved"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1325.16,
+            "end": 1333.64,
+            "text": " these build systems, then we can go to tools build system. And now we have this Python 2 7 and Python"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1333.64,
+            "end": 1340.6000000000001,
+            "text": " 3 5 build system in here. So if I choose this Python 3 5 build system, and now if I run my code here"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1340.6000000000001,
+            "end": 1346.92,
+            "text": " within sublime text, now you could have gone to tools and build, but I just use the keyboard"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1347.0800000000002,
+            "end": 1352.8400000000001,
+            "text": " shortcut for that. You can see that now when we run our code, now we're running this user local bin"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1352.8400000000001,
+            "end": 1359.0800000000002,
+            "text": " Python 3 5 and when we print out the version, it says 3 5. And then it also runs the rest of our code"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1359.0800000000002,
+            "end": 1363.72,
+            "text": " down here at the bottom. Now like I said, I do have a full video on those build system. So I would"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1363.72,
+            "end": 1369.0800000000002,
+            "text": " suggest watching that if you need to use Python from a specific virtual environment or anything like"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1369.0800000000002,
+            "end": 1374.76,
+            "text": " that. Okay. So that basically does it for how I set up my Python development environment. Now one"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1374.84,
+            "end": 1378.84,
+            "text": " more thing, if you do experiment around with different packages and you don't like one that"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1378.84,
+            "end": 1384.12,
+            "text": " you've installed, then you can easily remove a package by opening up your command palette. So I'm"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1384.12,
+            "end": 1390.2,
+            "text": " going to do that with command shift P. And instead of installing a package, if you type remove,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1390.2,
+            "end": 1394.76,
+            "text": " then you can see remove package down here as well. And if I click on remove package, it'll show"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1394.76,
+            "end": 1399.32,
+            "text": " you all the packages that you've installed. And you can remove any of those that you try out and"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1399.32,
+            "end": 1404.44,
+            "text": " end up not liking. Okay. So I think that's going to do it for this video. Now this is everything"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1404.52,
+            "end": 1409.0800000000002,
+            "text": " specific to my Python development environment. Now if you look at the GitHub page that I linked,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1409.0800000000002,
+            "end": 1413.48,
+            "text": " then you'll see that I also have some personalized keyboard shortcuts in there as well."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1413.48,
+            "end": 1418.1200000000001,
+            "text": " But I thought that those were, you know, so personal preference that no one would be too interested in"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1418.1200000000001,
+            "end": 1424.92,
+            "text": " those. But if you'd like to see those shortcuts, then you can view those, you know, at the same"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1424.92,
+            "end": 1430.3600000000001,
+            "text": " GitHub page that I have linked. So if you'd like to see some more videos on optimizing sublime text,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1430.4399999999998,
+            "end": 1434.4399999999998,
+            "text": " then you can view my playlist on my channel. And I'll put a link to that in the description section"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1434.4399999999998,
+            "end": 1438.76,
+            "text": " below. And if you're doing anything with web development related, then you can watch my older"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1438.76,
+            "end": 1443.1599999999999,
+            "text": " sublime text set up video. And I go over some additional packages that are good for, you know,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1443.1599999999999,
+            "end": 1449.8799999999999,
+            "text": " lending HTML, CSS, JavaScript, and things like that. Now I also have a video on how to set up the"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1449.8799999999999,
+            "end": 1455.8799999999999,
+            "text": " SHUBL command line command in order to open the files and folders and sublime text from your"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1455.96,
+            "end": 1461.0800000000002,
+            "text": " command line. And I find that extremely useful. And you can find those in the playlist that I just mentioned."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1461.0800000000002,
+            "end": 1465.5600000000002,
+            "text": " So I hope that people found this useful. One of the most popular questions on the channel is,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1465.5600000000002,
+            "end": 1470.7600000000002,
+            "text": " you know, what editor I'm using and how I set it up to run Python code. So I hope now everyone"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1470.7600000000002,
+            "end": 1475.64,
+            "text": " gets there set up exactly how they like. Now I've also had a lot of questions of people asking"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1475.64,
+            "end": 1481.64,
+            "text": " me for my opinion on Adam, which is another editor that is becoming popular. Now I do like Adam,"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1481.72,
+            "end": 1485.72,
+            "text": " and some good things is that, you know, it's completely free. It's made by the people of GitHub."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1485.72,
+            "end": 1490.76,
+            "text": " And it has a lot of support. Now I've also put together a video on setting up by Python development"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1490.76,
+            "end": 1496.6000000000001,
+            "text": " environment within Adam. Also, so that if anyone is interested in using that editor, then they can see"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1496.6000000000001,
+            "end": 1500.44,
+            "text": " how that's done. And I'll put a link to that in the description section below as well."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1500.44,
+            "end": 1505.4,
+            "text": " Now if anyone is wondering if I would recommend sublime text or Adam, then I would really just say"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1505.4,
+            "end": 1510.2800000000002,
+            "text": " that it depends. Now I think Adam is more user friendly if you're just getting started out."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1510.36,
+            "end": 1515.08,
+            "text": " Now if you don't want to purchase a blind text, then I would say that Adam is a good option."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1515.08,
+            "end": 1520.2,
+            "text": " But I've been using sublime text for so long now that I'm more used to it and find myself"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1520.2,
+            "end": 1525.24,
+            "text": " always going back to it. So, you know, really the choice is just up to you. Okay, so I think that"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1525.24,
+            "end": 1529.72,
+            "text": " about does it. If anyone has any questions about what we covered in this video, then feel free to ask"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1529.72,
+            "end": 1533.08,
+            "text": " in the comments section below and I'll do my best to answer those. Now if you enjoy these"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1533.08,
+            "end": 1537.24,
+            "text": " tutorials and would like to support them, then there are several ways you can do that. Now the easiest"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1537.32,
+            "end": 1541.48,
+            "text": " way is to simply like the video and give it a thumbs up. And also it's a huge help to share these"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1541.48,
+            "end": 1545.24,
+            "text": " videos with anyone who you think would find them useful. And if you have the memes, then you can"
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1545.24,
+            "end": 1549.24,
+            "text": " contribute through Patreon and there's a link to that page in the description section below."
+        },
+        {
+            "number": 10,
+            "title": "Setting up a Python Development Environment in Sublime Text",
+            "start": 1549.24,
+            "end": 1554.2,
+            "text": " Be sure to subscribe for future videos and thank you all for watching."
+        }
+    ],
+    "text": " Hey there, how's it going everybody? In this video, I'd like to walk through how to set up a Python development environment in Sublime Text. Now I get a lot of requests to show how I have my development environment set up and also what packages I have installed and what settings I use and also how I run Python from within Sublime Text. Now I've actually done a basic walkthrough of setting up Sublime Text in a previous video, but that's actually more geared towards web development back when my full time job was doing front-end JavaScript work. Now that video is also pretty old now and there are a few things that are now done differently. So I'm just going to completely uninstall Sublime Text and walk through the entire process from scratch. And this time instead, focusing on setting up an environment for Python development. So with that said, let's go ahead and get started. So I've already completely deleted Sublime Text from my machine and now I'm over here at the Sublime Text 3 download page. Now the first thing usually people ask me about Sublime Text is whether or not it is free. And you can see here on their download page, that Sublime Text may be downloaded and evaluated for free. However, a license must be purchased for continued use and there's currently no enforced time limit for the evaluation. So basically what that means is that Sublime Text is free to download and use for an unlimited amount of time. But if you don't purchase a license, then you will occasionally get a notice asking you to make a purchase. So I've personally bought a license, but it's not 100% necessary. So you don't need one to do this walk through. It's walk through this video or to use Sublime Text for as long as you want. Okay, so let's go ahead and download Sublime Text. So I'm going to download this for my operating system and I'm on a Mac. But if you're on Windows or Linux, then you'll want to install the version for your system. Okay, so now that is finished downloading. I'm going to go ahead and open this. And on a Mac, I just have to drag this into my applications folder. But on another operating system, you might have to walk through a quick installation. Okay, so now let's go ahead and open up that fresh installation of Sublime Text. Now I have a sample Python module here that I'm going to use just so we have something to run within Sublime. So let me go ahead and drag this over real quick. Okay, now I'll just go ahead and maximize this here and open up this test module. So this is a sample class that I use for my object-oriented series. Now if you don't know what this code is doing, then don't worry about it. I just wanted something that we can run within Sublime and also something with classes and functions so that we can see the difference between the different color schemes. So let me go ahead and make this big enough so that everyone can see here. Okay, so at this point, you can run Python programs using the automatic build system. So if I wanted to run this code, then I could just come up here to tools. And if I wanted to see the build systems, then I could just hover over that. And you can see that it's set to automatic. Now I don't really use the automatic build system anymore, but we'll get to that later. Now if you wanted to try to run this Python code, then you could just come down here to build. And if you're on a Mac, then you can see that the shortcut for that is command B. So I'm going to go ahead and run that. Now with this automatic build system, mine has some weird characters here at the top. And that's because it has a conflict with one of my not files. You can just ignore that because you're probably not going to have anything like that. But it does run the code from our file here at the bottom. And like I said, yours will most likely just run the print statements without all that other junk at the top. But I'll talk more about build systems towards the end of this video. Okay, so this is just a basic fresh installation of Sublime Text where we can run some simple code. So let's go ahead and customize this a bit and add some extra functionality. So I'll show you how I set this up and how you're used to seeing this in my videos. So first of all, we're going to want to install package control. Now it used to be that you had to do this manually and copy and paste a long command into your Sublime Text terminal. But after one of the updates, I'm not sure which one. But they added the ability to do this directly through Sublime Text. And I'm sure that they did this because package control is so popular and they wanted to make this as easy as possible. So package control allows us to install third party packages that add functionality to Sublime Text. So we can open our command palette by going to tools and then clicking here on command palette. And the shortcut on the Mac you can see here is command shift P. And I'll probably use that shortcut for the rest of this video. Now once we have that command palette open, then let's just type in install. And you can see that the top option here is install package control. So let's go ahead and click on that. And if we wait for just a second there, then it should pop up with this package control was successfully installed pop up. Once that is finished. So let's go ahead and exit out of that. Okay, so after you get that notification, we should be able to install packages. So let's open up that same command palette as before. So on Mac that was command shift P. And now let's just type in install. And you can see that the first option here is install package. So I'm going to go ahead and select that. So the first packages that I'm going to want to install are my themes and color schemes that I use. Now if you explore around different packages, then you might notice color schemes and themes. The difference between a color scheme and a theme is that the color schemes change the color of your syntax and things like that. And the theme changes the entire look and interface of Sublime Text. So if you like this interface, but just want to change the color of your code, then you could try different color schemes. But I've been using the same theme and color scheme for some time now. And I really like that. And you can look around at different ones to see what you like. But a color scheme that I like is called pre-done and the theme that I like is called material. So I'm going to go ahead and install both of those. So to install pre-done, I'm just going to type in pre-done here. And you'll see that that pops up as the first option. So I'm just going to go ahead and click on that to install it. And if you look in the bottom left, you can see that it says that it's installing pre-done. So most of these packages install pretty quickly. Now after you install a package, then some of them pop up with these read-me files, giving you more information. So you can see here that this theme popped up a read-me and gives us some activation instructions and additional recommended settings and things like that. Now I'm only going to be using the pre-done color scheme and not the entire theme. So to install the theme that I'm going to open up my command palette again and install another package. And this is called material theme. So if I just type in material, it doesn't pop up all the way, but material theme is the one that we want. And now that's the top one here. So I'm going to go ahead and install that. Okay, so that material theme has finished installing. And it usually pops up another read-me file just like the pre-done read-me, but for some reason it didn't this time. But that's okay because I'm going to show you all the settings that I personally use. And I've kind of mixed and matched the recommended settings for both of these packages and also have some additional settings that I personally like to have set as well. And I have these available on my GitHub page and I'll put a link to this in the description section below. A lot of people have been asking me to put more things up on my personal GitHub page lately, so I'm going to try to start putting everything up there. So if I pull up my GitHub page here, I've already got it pulled up here within Chrome. And so my sublime text settings are a little buried down here in my dot files and knit folder. But like I said, I'll have a link to this page directly in the description section. So the first settings that I'm going to change here are my general sublime text settings. And these are located within this preferences dot sublime settings file here. So I'm going to go ahead and click on that. And I'll go over these in a minute, but for now I'm just going to go ahead and copy all of these and place these into sublime. So I'm going to copy those. And now within sublime text, I'm going to click up here on sublime and then preferences and then settings. Now that's how you get there on a Mac. I believe on Windows, those preferences might be under the file. But I'm not entirely sure. Now when I open up the sublime settings, it opens up two different files here. And this confuses some people. So on the left, we have our default settings. And on the right, we have our user settings. Now you only want to make changes to the user settings because the default settings can get overwritten when we do updates and things like that. So within my user settings over here on the right, I'm going to go ahead and erase everything and then just paste in what I copied over from my GitHub page. Okay. So now when I save these settings, then you're going to see the theme change the entire interface. So if I save that, then you can see that that entire interface looks different now. Now usually after I make a lot of changes to any settings, I usually like to restart sublime text just to make sure that all those changes take effect. So let's go ahead and quit out of sublime text and then open this backup. And we may need to quit out of these settings and reopen those when we open sublime text back up to. Okay. So now let's go over some of these settings that I set. And like I said, these are my personal preferences. So you can tweak these anyway you like. Now a few of these are suggested settings that came with the packages. So for example here, we have the theme is set to material theme and I like the darker theme for that. And the color scheme, like I said, is that pre-dont theme. And then these are just some additional theme settings that I like to have set here. The graphite color and the compact sidebar. Now for the font face, I use source probe pro. And that is available for free on Google fonts. And I'll leave a link to that in the description section below as well. Now I have the font size set really large because I do these videos. But when I'm working on personal projects, I usually take that down a bit. Okay. So I'm not going to go over all of these, but let's see if any of these really pop out to me here. So this skull prep passed the end. I like to have that set to true. Because if that's not set to true, then once you get to the end of a file, then it doesn't let you scroll past it kind of like over here. With that set to true, it just lets you scroll past and I find that useful. Also here I have my Translate tabs to spaces set to true. And that's just so everything stays consistent, even when I use tabs. Now I've got my show definitions and show errors and line set to false because I don't really like things popping up and getting getting in my way when I'm coding. Now if you want more of an IDE type of feel, then maybe you want those set to true. Okay. So that's a quick look. I'm going to set up my sublime settings. Now you can always go over here to the default settings and look at everything that is available for you. And also they have a lot of good comments here that show you what those options mean. So if you want to read through there, then you can figure out if you want to change some of these around to your own personal preferences. Okay. So now let's go ahead and get moving along and installing some more packages. And some of these we're going to move through fairly quickly. So I'm going to close that down. And now I'm going to open up my Compact command palette again. And like I said before, you can click on tools and command palette or you can use that keyboard shortcut. Now I'm going to type in and install package. Now one package I like is called bracket highlighter. If I type in bracket, we can see it down here bracket highlighter. I'm going to install that. And after that finishes installing, it'll pop up a small read me. Now basically what this does is it helps you keep track of where certain brackets begin and end. So if I have a set of brackets up here that spans multiple lines, then you'll see when I click on the opening or closing brace, it'll show you the other brace over here and the gutter where that begins or ends. And it's extremely useful in languages that use a lot of braces like JavaScript. But I find it useful in Python from time to time too, especially since it underlines the other bracket. So you can more easily see if you haven't closed something off properly or not. So now let's go ahead and get rid of those and install another package. Now another package that I find useful is sidebar enhancements. Now if I do a secondary click over here in my sidebar without this installed, then you can see that the options are pretty limited. We just have new file, new folder, things like that. So now let's install sidebar enhancements. And once that's finished installing, if I click over here and do a secondary click in my sidebar now, then you'll see that we have a lot more options for searching and opening files and things like that. And I find these new options very useful. Okay, so now let's install a package that's a very Python specific. So this adds a lot of Python functionality to sublime text. Now this will allow you to set up code lending and auto formatting, the ability to jump to function definitions and things like that. Now this package is called, let me click install package. And this package is called anaconda. So I'm going to go ahead and install that. Now this is different from the anaconda Python distribution from continual analytics. This is just a sublime text package with the same name. So let's install that and I'll show you a few of the specific settings that I use with that anaconda package. Now if you're ever unsure if you're installing the correct package or not, then a lot of these have links to the GitHub pages as well. So you can always go to those pages to make sure that you're installing what you think you're installing. Okay, so now that we have this installed, let me show you some of the settings that I use specifically with this package. Now I'm going to pull back up my GitHub page here and if I go back a page, then you can see that I have anaconda sublime settings here as well. So I'm going to go ahead and click on that. Now there's a lot less personal settings that I have here than my general sublime settings. So I'm just going to go ahead and do the same thing and copy these. And now we want to access the anaconda settings within sublime text. Now to get here we can go to sublime preferences, package settings, anaconda, and then within anaconda I'll go to settings. Actually I'm going to open up settings default. And then I'm also going to go to that same place preferences, package settings, anaconda, and I'm also going to open up the settings user. Now I'm going to go ahead and set somelime text into split screen modes that we can see both of these and on amack that is command option 2. And I'm sorry I'm not sure what that keyboard shortcut is on Windows. Now just like with our general settings, we don't want to change the default settings. We only want to change our user settings because the default settings can be overwritten when we do updates and the user settings will always remain what we put in that file. So we want to make our changes to the user settings. So the user settings are currently blank. So I'm going to go ahead and paste in what I got from the GitHub file and then I'm going to go ahead and save those. Now just a quick side note. If you want to change settings for any other packages, then the same place that we located the anaconda settings, that's where you can locate settings for other packages as well. And those were within package settings. But anaconda are the ones that we're going to change right now. Now just like my general settings, when I save a lot of changes to the settings, I usually like to restart sublime text just to make sure that everything takes effect correctly. I don't think you have to always do that, but I do it just in case. Okay, so we just restarted that. Now let's go ahead and take a look at the settings. Now there isn't a whole lot here. Basically, I'm saying that I want auto formatting turned on and what this does is it will auto format your code to be Pepeate compliant if possible. I like this because it keeps my code consistent. So for example, if I go here to my test module and I put some extra lines here between the methods and the properties and then I save this. Then you can see as soon as I save it, it formatted back to the proper Pepeate compliant settings there. Okay, so back to the settings. I also have some auto formatting ignores in here. Now I actually don't remember what E309 is, but I do remember that the E501 is for maximum line length allowed. Now I should probably keep my lines shorter when coding, but I go over that limit a lot, and I don't like warnings to pop up all the time. So if you have any auto formatting or Pepeate warnings that you want to ignore, then you can just put those within the auto formatting nor and the Pepeating nor. Now really other than that, I just have some linear settings here that are turned off. Now the reason that I have those turned off is because it already marks the errors in the gutter, and that's good enough for me, and also this is less intrusive with these turned off. So what I mean that it marks those in the gutter. So let's say for example, that I make a for loop here. So I'll just do four numb in and then do a list of one, two, three, four. And I'm going to forget to put a colon here, and then I'm just going to print and instead of printing numb, I'm going to print in, so I'm going to have the wrong variable name there, and I'll save that. So you can see with the linting that this anaconda package provides that it pops up with a ball here in the gutter telling me that something looks wrong. Now if I click anywhere in this line and look at the bottom left, I'm sorry if this is a little small for your screen. I don't know how to make this larger, but down here it says invalid syntax. Now after looking at that line for a little bit, then you'll probably notice that the colon is missing. So we'll go ahead and add that in and save it. And now the warning that pops up down here is that we're supposed to have another line in between our class and the rest of the code. So let's go ahead and save that. Now we have one more ball over here in the gutter, and if I click on that line, then it says undefined name in. So then we'll realize that instead of in, that's supposed to be numb. And then when I save that, you can see that the rest of those go away. So it's nice having that linter watching everything in the background because we all make dumb mistakes like that, and it's nice to have something that points those out. Now the reason that I opened the default settings for anaconda here is just like with the general sublime settings, it's nice to be able to look through all of the options that you have available, and also all of the documentation of what each of these options do. So you can read through and know exactly what changes will do what. And like I said, these are just my personal preferences. So I'd recommend you come in and kind of read around and try some different things for yourself and set this up how you prefer to have it set up in your sublime text. Okay, so now that we're done with those settings, I'm going to go ahead and make this non-split screen again. And to do that, I hit command option and one to make this one pane. And now I'm going to go ahead and close down all of the other windows or tabs that we have open here and just have my test module here. Now as far as the packages that I install, that's basically it. Now I also mentioned that I'd go over build systems real quick, and I think that if you're going to be working on multiple projects, then you should become more familiar with how these work. Now like I said before, this is currently set up as the automatic build system, which runs your script with a default Python on your machine. But if you want to use different versions of Python or virtual environments, then you'll need to set up multiple build systems. Now I'm not going to go in depth about build systems in this video because I have a video specifically about build systems. And I'll link to that in the description section below. But I will show the quick process of how to set up a basic Python version 2 and Python version 3 build system. Now I also have these available on my GitHub page as well. So I'm going to go ahead and pull those up and go back. And you can see that I have a Python sublime build system for Python 2 7 and one also for Python 3 5. I'm going to open these both up in their own tabs. So you can see these files are very small and this one has the path to Python 2 7 and this one has the path to Python 3 5. Now like I said, I'm not going to go in depth as to what these build systems do. I have a separate video on that. But for now, I'm just going to go ahead and copy this code from this Python 2 build system. And now within sublime text, I'm going to go up here to tools and build system and then down here to new build system. And now within here, I'm just going to paste the code that I grabbed from that GitHub page. Now within here, I'll go ahead and save this and I'm going to save this as Python 2 7 dot sublime build. Now be sure that you leave that sublime build extension on there. You don't want to accidentally remove that. So I'm going to go ahead and save that. Now this pop up that I just received here. Now these are what you'll get from time to time. If you haven't purchased a license for sublime text. So like I said, you can use sublime text for an unlimited amount of time. But if you don't purchase a license, then you'll get these popups from time to time. So for now, I'm just going to go ahead and hit cancel on that. Okay. So now we just created our Python 2 7 build system. Now let's do the same thing for Python 3 5. So I'm going to open up my GitHub page here and copy those settings for the Python 3 5 build system. Then I'm just going to go through the same process. I'm going to go to tools build system, new build system and paste all of that code in there and save that. Now be careful not to overwrite the sublime build extension. We just want to call this Python 3.5 and save that. So now that we've saved these build systems, then we can go to tools build system. And now we have this Python 2 7 and Python 3 5 build system in here. So if I choose this Python 3 5 build system, and now if I run my code here within sublime text, now you could have gone to tools and build, but I just use the keyboard shortcut for that. You can see that now when we run our code, now we're running this user local bin Python 3 5 and when we print out the version, it says 3 5. And then it also runs the rest of our code down here at the bottom. Now like I said, I do have a full video on those build system. So I would suggest watching that if you need to use Python from a specific virtual environment or anything like that. Okay. So that basically does it for how I set up my Python development environment. Now one more thing, if you do experiment around with different packages and you don't like one that you've installed, then you can easily remove a package by opening up your command palette. So I'm going to do that with command shift P. And instead of installing a package, if you type remove, then you can see remove package down here as well. And if I click on remove package, it'll show you all the packages that you've installed. And you can remove any of those that you try out and end up not liking. Okay. So I think that's going to do it for this video. Now this is everything specific to my Python development environment. Now if you look at the GitHub page that I linked, then you'll see that I also have some personalized keyboard shortcuts in there as well. But I thought that those were, you know, so personal preference that no one would be too interested in those. But if you'd like to see those shortcuts, then you can view those, you know, at the same GitHub page that I have linked. So if you'd like to see some more videos on optimizing sublime text, then you can view my playlist on my channel. And I'll put a link to that in the description section below. And if you're doing anything with web development related, then you can watch my older sublime text set up video. And I go over some additional packages that are good for, you know, lending HTML, CSS, JavaScript, and things like that. Now I also have a video on how to set up the SHUBL command line command in order to open the files and folders and sublime text from your command line. And I find that extremely useful. And you can find those in the playlist that I just mentioned. So I hope that people found this useful. One of the most popular questions on the channel is, you know, what editor I'm using and how I set it up to run Python code. So I hope now everyone gets there set up exactly how they like. Now I've also had a lot of questions of people asking me for my opinion on Adam, which is another editor that is becoming popular. Now I do like Adam, and some good things is that, you know, it's completely free. It's made by the people of GitHub. And it has a lot of support. Now I've also put together a video on setting up by Python development environment within Adam. Also, so that if anyone is interested in using that editor, then they can see how that's done. And I'll put a link to that in the description section below as well. Now if anyone is wondering if I would recommend sublime text or Adam, then I would really just say that it depends. Now I think Adam is more user friendly if you're just getting started out. Now if you don't want to purchase a blind text, then I would say that Adam is a good option. But I've been using sublime text for so long now that I'm more used to it and find myself always going back to it. So, you know, really the choice is just up to you. Okay, so I think that about does it. If anyone has any questions about what we covered in this video, then feel free to ask in the comments section below and I'll do my best to answer those. Now if you enjoy these tutorials and would like to support them, then there are several ways you can do that. Now the easiest way is to simply like the video and give it a thumbs up. And also it's a huge help to share these videos with anyone who you think would find them useful. And if you have the memes, then you can contribute through Patreon and there's a link to that page in the description section below. Be sure to subscribe for future videos and thank you all for watching."
+}

@@ -1,0 +1,1307 @@
+{
+    "chunks": [
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 0.0,
+            "end": 1.68,
+            "text": " Hey there, how's it going everybody?"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 1.68,
+            "end": 5.08,
+            "text": " In this video, we'll be learning how to work with numeric data in Python."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 5.08,
+            "end": 8.64,
+            "text": " And numbers are most commonly represented with integers and floats."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 8.64,
+            "end": 12.64,
+            "text": " And the difference between an integer and a float is that an integer is a whole number"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 12.64,
+            "end": 14.36,
+            "text": " and a float is a decimal."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 14.36,
+            "end": 18.96,
+            "text": " So to see an example of this, let's create a variable called num and let's just set this"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 18.96,
+            "end": 20.84,
+            "text": " equal to three."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 20.84,
+            "end": 27.04,
+            "text": " Now Python has a built-in function called type where we can see the data type of an object."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 27.04,
+            "end": 33.56,
+            "text": " So if we print out the type of num and run this, and we can see that it returns that"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 33.56,
+            "end": 36.28,
+            "text": " that is of the class integer."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 36.28,
+            "end": 43.2,
+            "text": " Now if we were to set this number instead to 3.14 and now rerun this, and we can see that"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 43.2,
+            "end": 46.64,
+            "text": " now the type of number is a float."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 46.64,
+            "end": 49.68,
+            "text": " So that's the main difference between an integer and a float."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 49.68,
+            "end": 54.6,
+            "text": " Now when working with numeric data, it's common that you'll need to use some basic arithmetic."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 54.6,
+            "end": 59.480000000000004,
+            "text": " So let me grab some comments from my snippets here just so that we have a reference for"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 59.480000000000004,
+            "end": 60.760000000000005,
+            "text": " everything that we can do."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 60.760000000000005,
+            "end": 64.56,
+            "text": " So I'll copy these arithmetic operators and paste these in."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 64.56,
+            "end": 67.08,
+            "text": " And now let's go ahead and just run through each of these."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 67.08,
+            "end": 71.16,
+            "text": " So the first four, we've likely already seen a lot in our familiar with."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 71.16,
+            "end": 77.24000000000001,
+            "text": " So for example, addition, if we print it out 3 plus 2, and we can expect that that's"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 77.24000000000001,
+            "end": 84.04,
+            "text": " equal to 5, if we print out 3 minus 2, that should be 1, 3 times 2 should be equal to"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 84.04,
+            "end": 88.44000000000001,
+            "text": " 6, and 3 divided by 2 should be equal to 1.5."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 88.44000000000001,
+            "end": 92.56,
+            "text": " Now for division to behave this way, this is actually new in Python 3."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 92.56,
+            "end": 98.12,
+            "text": " If you run in Python 2, then this will actually equal 1 because it drops the decimal."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 98.12,
+            "end": 102.28,
+            "text": " But in Python 3, that gives us the right answer of 1.5."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 102.28,
+            "end": 106.24000000000001,
+            "text": " Now if we don't want to drop that decimal, then we do have a float division and"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 106.24000000000001,
+            "end": 110.16000000000001,
+            "text": " float division can be performed by adding two division signs."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 110.16,
+            "end": 115.64,
+            "text": " So if I run this, and now we can see it drops that decimal and it's equal to 1."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 115.64,
+            "end": 119.88,
+            "text": " So if you ever see these two division signs, then that is this Florida vision."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 119.88,
+            "end": 124.2,
+            "text": " Now if you wanted to work with exponents and powers, and we can use these two multiplication"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 124.2,
+            "end": 125.2,
+            "text": " signs."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 125.2,
+            "end": 131.92,
+            "text": " So if we wanted to print 3 to the second power, then we could just say 3 with these two multiplication"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 131.92,
+            "end": 132.92,
+            "text": " signs."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 132.92,
+            "end": 138.0,
+            "text": " And if I print that, then we can see that that equals 9 because 3 squared is equal to 9."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 138.0,
+            "end": 143.32,
+            "text": " Now this last operator here is called a Modulo operator, and it gives us the remainder"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 143.32,
+            "end": 145.04,
+            "text": " after a division."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 145.04,
+            "end": 153.08,
+            "text": " So 3 mod 2 will have a remainder of 1 because 2 goes into 3 once with 1 left over."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 153.08,
+            "end": 159.84,
+            "text": " So if we say 3 mod 2 and run that, then we can see that that is equal to 1."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 159.84,
+            "end": 164.6,
+            "text": " Now a common use case for this is to tell if a number is even or odd."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 164.6,
+            "end": 169.35999999999999,
+            "text": " Now the reason for this is because every time you divide a number by 2, there are only"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 169.35999999999999,
+            "end": 170.79999999999998,
+            "text": " two possible reminders."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 170.79999999999998,
+            "end": 173.0,
+            "text": " It's either going to be 0 or 1."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 173.0,
+            "end": 179.16,
+            "text": " So for example, if we look at a few more examples here, so let me just print out a few more"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 179.16,
+            "end": 185.35999999999999,
+            "text": " module operators, and I'll do 2 mod 2, 3 mod 2, 4 mod 2, and 5 mod 2."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 185.35999999999999,
+            "end": 190.88,
+            "text": " So if we run this, then we can see that 2 goes into 2 once with no reminders, that's"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 190.88,
+            "end": 192.6,
+            "text": " what we get is 0."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 192.6,
+            "end": 196.04,
+            "text": " 2 goes into 3 once with 1 as a remainder."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 196.04,
+            "end": 204.44,
+            "text": " So 2 goes into 4 twice with no remainder, and 2 goes into 5 twice with 1 as a remainder."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 204.44,
+            "end": 209.04,
+            "text": " So we can see from this pattern that if you do a mod 2 on any number and there is no"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 209.04,
+            "end": 211.56,
+            "text": " remainder, then that number is even."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 211.56,
+            "end": 216.76,
+            "text": " If you do a mod 2 on any number and the remainder is 1, then that number is odd."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 216.76,
+            "end": 220.84,
+            "text": " And that's a pretty common check that you'll use a lot throughout Python programming."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 220.84,
+            "end": 224.12,
+            "text": " Okay, so now let's look at the order of operations."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 224.12,
+            "end": 228.88,
+            "text": " Just like we would expect, we can also use parentheses to change the order of operations"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 228.88,
+            "end": 231.2,
+            "text": " just like with normal arithmetic."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 231.2,
+            "end": 239.8,
+            "text": " So for example, if we were to say, let's see, 3 times 2 plus 1, and with the normal order"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 239.8,
+            "end": 245.88,
+            "text": " of operations, we would multiply 3 and 2, which would give us 6, and then we would add"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 245.88,
+            "end": 247.64000000000001,
+            "text": " 1, which would give us 7."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 247.64,
+            "end": 252.23999999999998,
+            "text": " So if we run that, then we can see that we got 7 as our answer."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 252.23999999999998,
+            "end": 258.47999999999996,
+            "text": " But if I put a parentheses here around this 2 plus 1, then now with normal arithmetic, the"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 258.47999999999996,
+            "end": 262.91999999999996,
+            "text": " way that this would work is that it should first add up these numbers and the parentheses,"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 262.91999999999996,
+            "end": 264.52,
+            "text": " which would give us 3."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 264.52,
+            "end": 267.59999999999997,
+            "text": " And then 3 times 3 should give us 9."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 267.59999999999997,
+            "end": 272.08,
+            "text": " So now if we run this, then we can see that we got 9, so the order of operations does"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 272.08,
+            "end": 274.64,
+            "text": " work correctly within Python, like we would expect."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 274.88,
+            "end": 279.32,
+            "text": " Okay, so now let's look at another common operation that you'll see a lot, and that is"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 279.32,
+            "end": 281.24,
+            "text": " incrementing a variable."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 281.24,
+            "end": 287.0,
+            "text": " So if I make a variable here called num, and I set this equal to 1, then what are some"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 287.0,
+            "end": 290.03999999999996,
+            "text": " ways that we can increment that value by 1?"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 290.03999999999996,
+            "end": 296.47999999999996,
+            "text": " Well, one way that we could do this is to say that num is equal to num plus 1, and if we"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 296.47999999999996,
+            "end": 302.91999999999996,
+            "text": " print out that num, that we can see that it did increment it by 1, and now it's equal to 2."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 302.92,
+            "end": 307.08000000000004,
+            "text": " But incrementing values is such a common operation that there is a short hand for this."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 307.08000000000004,
+            "end": 311.44,
+            "text": " So instead, we can just say num plus equals 1."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 311.44,
+            "end": 316.16,
+            "text": " So if we run that, then we can see that it still incremented that value up to 2."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 316.16,
+            "end": 319.24,
+            "text": " And you can use this syntax with the other operations as well."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 319.24,
+            "end": 326.24,
+            "text": " So instead, if we were to say num times equals 10, and run this, then we can see that we"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 326.24,
+            "end": 331.52000000000004,
+            "text": " got 10 because it took our original number and multiplied 1 by 10."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 331.64,
+            "end": 334.12,
+            "text": " Okay, so a couple more things here."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 334.12,
+            "end": 338.4,
+            "text": " We also have some built-in functions available to us to work with numbers."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 338.4,
+            "end": 341.88,
+            "text": " And one of these is ABS for absolute value."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 341.88,
+            "end": 345.84,
+            "text": " And basically, this will just remove the sign from any negative numbers."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 345.84,
+            "end": 352.32,
+            "text": " So if I took the absolute value of negative 3, and I'll just clean up a couple of lines"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 352.32,
+            "end": 353.32,
+            "text": " there, okay."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 353.32,
+            "end": 358.76,
+            "text": " So if we were to print out the absolute value of negative 3 and run that, and we can see"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 358.76,
+            "end": 362.15999999999997,
+            "text": " down here that we just got the absolute value, which is 3."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 362.15999999999997,
+            "end": 365.24,
+            "text": " Now another built-in function that we have is round."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 365.24,
+            "end": 369.88,
+            "text": " And by default, this will round our values to the nearest integer value."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 369.88,
+            "end": 379.48,
+            "text": " So if we said print the round of 3.75 and run that, then we can see that 3.75"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 379.48,
+            "end": 381.08,
+            "text": " rounded up to 4."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 381.08,
+            "end": 385.24,
+            "text": " And we can also pass a second argument into our round function that tells"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 385.24,
+            "end": 387.64,
+            "text": " that how many digits that we want to round to."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 387.64,
+            "end": 395.84000000000003,
+            "text": " So if I put in a comma here and pass in a 1 as a second argument, and now run this."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 395.84000000000003,
+            "end": 400.28000000000003,
+            "text": " And what we're saying is that we want to round to the first digit after the decimal."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 400.28000000000003,
+            "end": 403.0,
+            "text": " So we can see that that rounded to 3.8."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 403.0,
+            "end": 408.88,
+            "text": " Okay, so another common thing that you need to do when working with numbers is to use comparisons."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 408.88,
+            "end": 414.08,
+            "text": " Now we want to know if two values are equal, greater than, less than, and all of that."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 414.08,
+            "end": 416.68,
+            "text": " So to test this, we can use comparison operators."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 416.68,
+            "end": 421.4,
+            "text": " And I have some comments over here in my snippets with the comparison operators as well."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 421.4,
+            "end": 426.8,
+            "text": " And I'm just going to paste over the arithmetic operators that we've already gone over and"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 426.8,
+            "end": 427.8,
+            "text": " paste those in."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 427.8,
+            "end": 432.56,
+            "text": " Now, these comparisons are going to return booleans, which are true false values."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 432.56,
+            "end": 436.88,
+            "text": " We'll be learning more about booleans in a future video when we go over conditionals."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 436.88,
+            "end": 439.0,
+            "text": " But we'll see them here for the first time."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 439.0,
+            "end": 444.88,
+            "text": " So let's say I have two variables here, and we'll just call these two variables num1 and"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 444.88,
+            "end": 450.56,
+            "text": " set that equal to 3, and we'll do num2 is equal to 2."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 450.56,
+            "end": 453.4,
+            "text": " So now let's run through all of these comparisons."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 453.4,
+            "end": 458.28,
+            "text": " So first, let's say that we wanted to check if these two variables were equal."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 458.28,
+            "end": 464.84,
+            "text": " So I could say num1, and you can see up here that the equals comparison is double equals."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 464.84,
+            "end": 469.32,
+            "text": " Now you don't want to use the single equals because the single equals is this assignment here."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 469.32,
+            "end": 471.35999999999996,
+            "text": " So the double equals is comparison."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 471.35999999999996,
+            "end": 473.44,
+            "text": " The single equals is assignment."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 473.44,
+            "end": 475.28,
+            "text": " So we want to compare."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 475.28,
+            "end": 477.88,
+            "text": " Is num1 equal to num2."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 477.88,
+            "end": 482.55999999999995,
+            "text": " And if we run that, and we can see that it returns false because those two values are not"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 482.55999999999995,
+            "end": 483.55999999999995,
+            "text": " equal."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 483.55999999999995,
+            "end": 488.55999999999995,
+            "text": " Now if I wanted to check if they weren't equal, then I could use the exclamation point"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 488.55999999999995,
+            "end": 490.4,
+            "text": " before the equals sign here."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 490.4,
+            "end": 492.15999999999997,
+            "text": " exclamation point equals."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 492.15999999999997,
+            "end": 496.71999999999997,
+            "text": " And if we run that, then we can see that we got true because these two values are not"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 496.71999999999997,
+            "end": 497.71999999999997,
+            "text": " equal."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 497.71999999999997,
+            "end": 503.96,
+            "text": " Now I can check if num1 is greater than num2 by using the greater than sign."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 503.96,
+            "end": 506.2,
+            "text": " So I can save that and run it."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 506.2,
+            "end": 512.16,
+            "text": " And we can see that we got true because num1 is 3, num2 is 2, so 3 is greater than 2."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 512.16,
+            "end": 515.72,
+            "text": " And if you wanted to check less than, then you can just use the less than sign."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 515.72,
+            "end": 518.36,
+            "text": " So if we run that, you can see we got false."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 518.44,
+            "end": 520.92,
+            "text": " And you can also use the equal signs with these as well."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 520.92,
+            "end": 525.12,
+            "text": " So if I wanted to check if this was greater than or equal to, then we could run that."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 525.12,
+            "end": 527.0,
+            "text": " We can see that it's true."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 527.0,
+            "end": 531.4,
+            "text": " And if we want to check less than or equal to, then we can use those as well."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 531.4,
+            "end": 533.36,
+            "text": " And if we print that, we can see that we got false."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 533.36,
+            "end": 535.6800000000001,
+            "text": " Okay, so now we're going to look at one more thing."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 535.6800000000001,
+            "end": 539.04,
+            "text": " I'm just going to delete these in order to get some more room."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 539.04,
+            "end": 541.96,
+            "text": " Now I will have these comments up on my GitHub page."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 541.96,
+            "end": 546.12,
+            "text": " If you want to reference to the arithmetic operators and the comparisons that we just looked"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 546.12,
+            "end": 547.12,
+            "text": " at."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 547.16,
+            "end": 550.12,
+            "text": " So in the last video, we learned about strings."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 550.12,
+            "end": 554.32,
+            "text": " Now it's possible that you have something that looks like a number, but it could actually"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 554.32,
+            "end": 555.52,
+            "text": " be a string."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 555.52,
+            "end": 558.92,
+            "text": " So let's look at a problem that we can run into if that's the case."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 558.92,
+            "end": 560.32,
+            "text": " And then we'll see how to solve it."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 560.32,
+            "end": 563.4,
+            "text": " So let's say that you have some variables that look like numbers."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 563.4,
+            "end": 567.88,
+            "text": " So maybe we read these in from a text file or got them from a website or something like"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 567.88,
+            "end": 568.88,
+            "text": " that."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 568.88,
+            "end": 572.48,
+            "text": " So just to give an example, let's recreate our num1."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 572.48,
+            "end": 576.6800000000001,
+            "text": " But this time we're going to set these equal in a single quotes here."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 576.6800000000001,
+            "end": 578.48,
+            "text": " We'll set this to 100."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 578.48,
+            "end": 583.44,
+            "text": " And num2 will set equal to inside single quotes 200."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 583.44,
+            "end": 586.36,
+            "text": " So I explicitly set these equal to strings."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 586.36,
+            "end": 588.44,
+            "text": " So it's obvious to us that there's strings."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 588.44,
+            "end": 592.64,
+            "text": " But it might not be so obvious to us if we got these values from somewhere else."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 592.64,
+            "end": 595.84,
+            "text": " So now let's say that we want to add these values together."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 595.84,
+            "end": 602.84,
+            "text": " So if I was to say print num1 plus num2."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 602.84,
+            "end": 608.0,
+            "text": " And if we run this, then we can see that this isn't the result that we thought it would"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 608.0,
+            "end": 609.0,
+            "text": " be."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 609.0,
+            "end": 614.2,
+            "text": " Now if you remember from our string video, when we add strings together, it just concatenates"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 614.2,
+            "end": 615.52,
+            "text": " those together."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 615.52,
+            "end": 618.64,
+            "text": " So this is what we would expect with strings."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 618.64,
+            "end": 621.6,
+            "text": " But with numbers, we would expect this to be 300."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 621.6,
+            "end": 626.36,
+            "text": " So in order to turn these into integers, we're going to have to do something called casting."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 626.36,
+            "end": 629.0,
+            "text": " And casting is super easy and Python."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 629.0,
+            "end": 634.6,
+            "text": " So to cast these values from string to integers, then we'll just add a couple of lines here."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 634.6,
+            "end": 637.28,
+            "text": " And I will copy these."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 637.28,
+            "end": 641.88,
+            "text": " And we'll just say that num1 equals int num1."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 641.88,
+            "end": 644.0400000000001,
+            "text": " So we just cast it that to an integer."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 644.0400000000001,
+            "end": 647.5600000000001,
+            "text": " And we can do the same thing here with num2."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 647.5600000000001,
+            "end": 649.64,
+            "text": " So now if we save that and run it."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 649.64,
+            "end": 651.8,
+            "text": " And we can see that we got 300."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 651.8,
+            "end": 654.88,
+            "text": " So if you have an integer, that's actually a string."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 654.88,
+            "end": 660.28,
+            "text": " And you want to cast that to an integer, then you can wrap that string in this int function"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 660.28,
+            "end": 663.04,
+            "text": " or this int class here to create an integer."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 663.04,
+            "end": 664.92,
+            "text": " So I think that is going to do it for this video."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 664.92,
+            "end": 669.0,
+            "text": " I hope that now you feel comfortable working with integers and floating point values."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 669.0,
+            "end": 673.16,
+            "text": " And in the next video, we'll be learning about lists, sets, and tuples, which basically"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 673.16,
+            "end": 678.8,
+            "text": " allow us to hold sequences of data and is extremely useful to learn how to use properly."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 678.8,
+            "end": 682.12,
+            "text": " But if anyone has any questions about what we cover in this video, then feel free to ask"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 682.12,
+            "end": 683.12,
+            "text": " in the comment section below."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 683.12,
+            "end": 684.7199999999999,
+            "text": " And I'll do my best to answer those."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 684.7199999999999,
+            "end": 687.16,
+            "text": " If you enjoy these tutorials, I'm going to like to support them."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 687.16,
+            "end": 688.68,
+            "text": " Then there are several ways you can do that."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 688.68,
+            "end": 691.3599999999999,
+            "text": " These are ways to simply like the video and give it a thumbs up."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 691.3599999999999,
+            "end": 694.3599999999999,
+            "text": " And also it's a huge help to share these videos with anyone who you think would find them"
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 694.3599999999999,
+            "end": 695.3599999999999,
+            "text": " useful."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 695.3599999999999,
+            "end": 697.3199999999999,
+            "text": " And if you have the means, you can contribute through Patreon."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 697.3199999999999,
+            "end": 699.76,
+            "text": " And there's a link to that page in the description section below."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 699.76,
+            "end": 701.4399999999999,
+            "text": " Be sure to subscribe for future videos."
+        },
+        {
+            "number": 3,
+            "title": " Integers and Floats - Working with Numeric Data",
+            "start": 701.4399999999999,
+            "end": 702.28,
+            "text": " And thank you all for watching."
+        }
+    ],
+    "text": " Hey there, how's it going everybody? In this video, we'll be learning how to work with numeric data in Python. And numbers are most commonly represented with integers and floats. And the difference between an integer and a float is that an integer is a whole number and a float is a decimal. So to see an example of this, let's create a variable called num and let's just set this equal to three. Now Python has a built-in function called type where we can see the data type of an object. So if we print out the type of num and run this, and we can see that it returns that that is of the class integer. Now if we were to set this number instead to 3.14 and now rerun this, and we can see that now the type of number is a float. So that's the main difference between an integer and a float. Now when working with numeric data, it's common that you'll need to use some basic arithmetic. So let me grab some comments from my snippets here just so that we have a reference for everything that we can do. So I'll copy these arithmetic operators and paste these in. And now let's go ahead and just run through each of these. So the first four, we've likely already seen a lot in our familiar with. So for example, addition, if we print it out 3 plus 2, and we can expect that that's equal to 5, if we print out 3 minus 2, that should be 1, 3 times 2 should be equal to 6, and 3 divided by 2 should be equal to 1.5. Now for division to behave this way, this is actually new in Python 3. If you run in Python 2, then this will actually equal 1 because it drops the decimal. But in Python 3, that gives us the right answer of 1.5. Now if we don't want to drop that decimal, then we do have a float division and float division can be performed by adding two division signs. So if I run this, and now we can see it drops that decimal and it's equal to 1. So if you ever see these two division signs, then that is this Florida vision. Now if you wanted to work with exponents and powers, and we can use these two multiplication signs. So if we wanted to print 3 to the second power, then we could just say 3 with these two multiplication signs. And if I print that, then we can see that that equals 9 because 3 squared is equal to 9. Now this last operator here is called a Modulo operator, and it gives us the remainder after a division. So 3 mod 2 will have a remainder of 1 because 2 goes into 3 once with 1 left over. So if we say 3 mod 2 and run that, then we can see that that is equal to 1. Now a common use case for this is to tell if a number is even or odd. Now the reason for this is because every time you divide a number by 2, there are only two possible reminders. It's either going to be 0 or 1. So for example, if we look at a few more examples here, so let me just print out a few more module operators, and I'll do 2 mod 2, 3 mod 2, 4 mod 2, and 5 mod 2. So if we run this, then we can see that 2 goes into 2 once with no reminders, that's what we get is 0. 2 goes into 3 once with 1 as a remainder. So 2 goes into 4 twice with no remainder, and 2 goes into 5 twice with 1 as a remainder. So we can see from this pattern that if you do a mod 2 on any number and there is no remainder, then that number is even. If you do a mod 2 on any number and the remainder is 1, then that number is odd. And that's a pretty common check that you'll use a lot throughout Python programming. Okay, so now let's look at the order of operations. Just like we would expect, we can also use parentheses to change the order of operations just like with normal arithmetic. So for example, if we were to say, let's see, 3 times 2 plus 1, and with the normal order of operations, we would multiply 3 and 2, which would give us 6, and then we would add 1, which would give us 7. So if we run that, then we can see that we got 7 as our answer. But if I put a parentheses here around this 2 plus 1, then now with normal arithmetic, the way that this would work is that it should first add up these numbers and the parentheses, which would give us 3. And then 3 times 3 should give us 9. So now if we run this, then we can see that we got 9, so the order of operations does work correctly within Python, like we would expect. Okay, so now let's look at another common operation that you'll see a lot, and that is incrementing a variable. So if I make a variable here called num, and I set this equal to 1, then what are some ways that we can increment that value by 1? Well, one way that we could do this is to say that num is equal to num plus 1, and if we print out that num, that we can see that it did increment it by 1, and now it's equal to 2. But incrementing values is such a common operation that there is a short hand for this. So instead, we can just say num plus equals 1. So if we run that, then we can see that it still incremented that value up to 2. And you can use this syntax with the other operations as well. So instead, if we were to say num times equals 10, and run this, then we can see that we got 10 because it took our original number and multiplied 1 by 10. Okay, so a couple more things here. We also have some built-in functions available to us to work with numbers. And one of these is ABS for absolute value. And basically, this will just remove the sign from any negative numbers. So if I took the absolute value of negative 3, and I'll just clean up a couple of lines there, okay. So if we were to print out the absolute value of negative 3 and run that, and we can see down here that we just got the absolute value, which is 3. Now another built-in function that we have is round. And by default, this will round our values to the nearest integer value. So if we said print the round of 3.75 and run that, then we can see that 3.75 rounded up to 4. And we can also pass a second argument into our round function that tells that how many digits that we want to round to. So if I put in a comma here and pass in a 1 as a second argument, and now run this. And what we're saying is that we want to round to the first digit after the decimal. So we can see that that rounded to 3.8. Okay, so another common thing that you need to do when working with numbers is to use comparisons. Now we want to know if two values are equal, greater than, less than, and all of that. So to test this, we can use comparison operators. And I have some comments over here in my snippets with the comparison operators as well. And I'm just going to paste over the arithmetic operators that we've already gone over and paste those in. Now, these comparisons are going to return booleans, which are true false values. We'll be learning more about booleans in a future video when we go over conditionals. But we'll see them here for the first time. So let's say I have two variables here, and we'll just call these two variables num1 and set that equal to 3, and we'll do num2 is equal to 2. So now let's run through all of these comparisons. So first, let's say that we wanted to check if these two variables were equal. So I could say num1, and you can see up here that the equals comparison is double equals. Now you don't want to use the single equals because the single equals is this assignment here. So the double equals is comparison. The single equals is assignment. So we want to compare. Is num1 equal to num2. And if we run that, and we can see that it returns false because those two values are not equal. Now if I wanted to check if they weren't equal, then I could use the exclamation point before the equals sign here. exclamation point equals. And if we run that, then we can see that we got true because these two values are not equal. Now I can check if num1 is greater than num2 by using the greater than sign. So I can save that and run it. And we can see that we got true because num1 is 3, num2 is 2, so 3 is greater than 2. And if you wanted to check less than, then you can just use the less than sign. So if we run that, you can see we got false. And you can also use the equal signs with these as well. So if I wanted to check if this was greater than or equal to, then we could run that. We can see that it's true. And if we want to check less than or equal to, then we can use those as well. And if we print that, we can see that we got false. Okay, so now we're going to look at one more thing. I'm just going to delete these in order to get some more room. Now I will have these comments up on my GitHub page. If you want to reference to the arithmetic operators and the comparisons that we just looked at. So in the last video, we learned about strings. Now it's possible that you have something that looks like a number, but it could actually be a string. So let's look at a problem that we can run into if that's the case. And then we'll see how to solve it. So let's say that you have some variables that look like numbers. So maybe we read these in from a text file or got them from a website or something like that. So just to give an example, let's recreate our num1. But this time we're going to set these equal in a single quotes here. We'll set this to 100. And num2 will set equal to inside single quotes 200. So I explicitly set these equal to strings. So it's obvious to us that there's strings. But it might not be so obvious to us if we got these values from somewhere else. So now let's say that we want to add these values together. So if I was to say print num1 plus num2. And if we run this, then we can see that this isn't the result that we thought it would be. Now if you remember from our string video, when we add strings together, it just concatenates those together. So this is what we would expect with strings. But with numbers, we would expect this to be 300. So in order to turn these into integers, we're going to have to do something called casting. And casting is super easy and Python. So to cast these values from string to integers, then we'll just add a couple of lines here. And I will copy these. And we'll just say that num1 equals int num1. So we just cast it that to an integer. And we can do the same thing here with num2. So now if we save that and run it. And we can see that we got 300. So if you have an integer, that's actually a string. And you want to cast that to an integer, then you can wrap that string in this int function or this int class here to create an integer. So I think that is going to do it for this video. I hope that now you feel comfortable working with integers and floating point values. And in the next video, we'll be learning about lists, sets, and tuples, which basically allow us to hold sequences of data and is extremely useful to learn how to use properly. But if anyone has any questions about what we cover in this video, then feel free to ask in the comment section below. And I'll do my best to answer those. If you enjoy these tutorials, I'm going to like to support them. Then there are several ways you can do that. These are ways to simply like the video and give it a thumbs up. And also it's a huge help to share these videos with anyone who you think would find them useful. And if you have the means, you can contribute through Patreon. And there's a link to that page in the description section below. Be sure to subscribe for future videos. And thank you all for watching."
+}
